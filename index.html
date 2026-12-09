@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'none'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>LS AGI Brasil | Soluções para órgãos públicos e empresas</title>
-<meta name="description" content="LS AGI Brasil: plataforma de soluções para órgãos públicos e empresas, começando pela contratação pública. CicloGov para o órgão, LS Licitante para quem vende ao governo e um mapa de soluções em construção.">
+<meta name="description" content="LS AGI Brasil: plataforma de soluções para órgãos públicos e empresas, começando pela contratação pública. CicloGov para o órgão, LS Licitante para quem vende ao governo, páginas de cada produto e um mapa de soluções em construção.">
 <link rel="canonical" href="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="LS AGI Brasil | Soluções para órgãos públicos e empresas">
@@ -18,6 +18,7 @@
 <link rel="preload" href="assets/fontes/serifa-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fontes/plex-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/produtos.css">
 <script src="assets/site.js" defer></script>
 </head>
 <body>
@@ -29,7 +30,7 @@
     <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav id="menu" class="menu" aria-label="Seções">
       <a href="#plataforma">Plataforma</a>
-      <a href="#suites">Em operação</a>
+      <a href="#produtos">Produtos</a>
       <a href="#mapa">Mapa de soluções</a>
       <a href="#estagio">Onde estamos</a>
       <a href="#fundador">Fundador</a>
@@ -48,7 +49,7 @@
       <p class="lead">A LS AGI Brasil transforma obrigações legais, dados públicos e rotinas repetitivas em software que deixa prova do que foi feito. Começamos pela contratação pública, onde o fundador trabalha há anos, e daí avançamos para controle, jurídico, compliance e gestão de empresas.</p>
       <div class="acoes">
         <a class="botao botao-cheio" href="#contato">Pedir uma demonstração</a>
-        <a class="botao botao-linha" href="#mapa">Ver o mapa de soluções</a>
+        <a class="botao botao-linha" href="#produtos">Ver os produtos</a>
       </div>
     </div>
 
@@ -83,7 +84,7 @@
     <div class="numero revela"><strong>100</strong><span>dores de órgãos públicos e grandes empresas mapeadas e avaliadas</span></div>
     <div class="numero revela"><strong>54</strong><span>delas com solução em software considerada viável</span></div>
     <div class="numero revela"><strong>2</strong><span>suítes já em código: CicloGov e LS Licitante</span></div>
-    <div class="numero revela"><strong>3</strong><span>projetos com código público no GitHub</span></div>
+    <div class="numero revela"><strong>4</strong><span>repositórios de produto com código público no GitHub</span></div>
   </div>
   <p class="int numeros-fonte">Fonte das duas primeiras: análise interna da LS AGI Brasil, novembro de 2026.</p>
 </section>
@@ -127,6 +128,21 @@
   </div>
 </section>
 
+<section class="secao produtos" id="produtos">
+  <div class="int">
+    <h2 class="titulo-secao">Produtos que já funcionam</h2>
+    <p class="intro-secao">Cinco produtos têm código rodando hoje. Cada um tem uma página com o que faz, o que ainda não faz, o estágio em que está e como ter acesso.</p>
+    <ul class="prods">
+      <li class="prod"><h3 class="prod-nome"><a href="produtos/ls-licitante.html">LS Licitante</a></h3><p class="prod-desc">Licitações do PNCP por ramo, radar de prazos, calculadora de exequibilidade, auditoria de edital e peças de impugnação.<small>Para empresas que vendem ao governo</small></p><span class="selo selo-ar">em produção, por convite</span></li>
+      <li class="prod"><h3 class="prod-nome"><a href="produtos/ciclogov.html">CicloGov</a></h3><p class="prod-desc">Plano de contratações anual com matriz de risco, contratos, medições, glosa, determinações e trilha de auditoria.<small>Para órgãos públicos</small></p><span class="selo selo-piloto">pronto para piloto, código público</span></li>
+      <li class="prod"><h3 class="prod-nome"><a href="produtos/banco-de-precos.html">Banco de Preços LS</a></h3><p class="prod-desc">Pesquisa de preços com dados do PNCP e do Compras.gov.br, mediana e descarte de valores discrepantes.<small>Para o setor de compras do órgão</small></p><span class="selo selo-teste">demonstração por convite</span></li>
+      <li class="prod"><h3 class="prod-nome"><a href="produtos/licitacao-14133.html">licitacao-14133</a></h3><p class="prod-desc">Linha de comando que gera minutas do processo (ETP, TR e outras) e faz análise crítica no padrão do Tribunal de Contas.<small>Para quem redige os documentos do processo</small></p><span class="selo selo-publico">código público</span></li>
+      <li class="prod"><h3 class="prod-nome"><a href="produtos/jurisbusca.html">JurisBusca</a></h3><p class="prod-desc">Pesquisa de jurisprudência com leitura do acórdão por seções e consulta ao DataJud.<small>Para advocacia e procuradorias</small></p><span class="selo selo-dev">em desenvolvimento, base de demonstração</span></li>
+    </ul>
+    <p class="prods-nota">"Em produção" quer dizer sistema no ar com usuários convidados. "Código público" quer dizer que o repositório pode ser lido e auditado no GitHub.</p>
+  </div>
+</section>
+
 <section class="secao suites" id="suites">
   <div class="int">
     <h2 class="titulo-secao">Em operação: as duas suítes que já existem em código</h2>
@@ -140,16 +156,17 @@
       </div>
 
       <ol class="ciclo" aria-label="Etapas cobertas pelo CicloGov">
-        <li class="ciclo-etapa em-dev"><span class="ciclo-nome">Planejar</span><span class="ciclo-desc">Plano de contratações anual com itens e matriz de risco</span><span class="selo selo-dev">em desenvolvimento</span></li>
-        <li class="ciclo-etapa pronto"><span class="ciclo-nome">Fiscalizar</span><span class="ciclo-desc">Contratos, medições, glosas, obrigações, recebimentos, ocorrências e evidências</span><span class="selo selo-pronto">pronto para piloto</span></li>
+        <li class="ciclo-etapa pronto"><span class="ciclo-nome">Planejar</span><span class="ciclo-desc">Plano de contratações anual com matriz de risco e importação do plano publicado no PNCP</span><span class="selo selo-pronto">pronto para piloto</span></li>
+        <li class="ciclo-etapa pronto"><span class="ciclo-nome">Fiscalizar</span><span class="ciclo-desc">Contratos, medições, glosas, recebimentos, ocorrências e evidências</span><span class="selo selo-pronto">pronto para piloto</span></li>
         <li class="ciclo-etapa pronto"><span class="ciclo-nome">Provar</span><span class="ciclo-desc">Trilha de auditoria encadeada e dossiê do contrato em PDF</span><span class="selo selo-pronto">pronto para piloto</span></li>
-        <li class="ciclo-etapa em-dev"><span class="ciclo-nome">Responder</span><span class="ciclo-desc">Recomendações do controle interno acompanhadas com evidência, conferência com o PNCP</span><span class="selo selo-dev">em desenvolvimento</span></li>
+        <li class="ciclo-etapa pronto"><span class="ciclo-nome">Responder</span><span class="ciclo-desc">Determinações do TCU, do TCE e da CGU acompanhadas com prazo, responsável e evidência</span><span class="selo selo-pronto">pronto para piloto</span></li>
       </ol>
 
       <figure class="tela">
         <img src="assets/img/ciclogov-contratos.webp" width="1800" height="1000" decoding="async" alt="Tela inicial do módulo de contratos, com contratos vigentes, valor sob fiscalização, medições aguardando decisão e gráfico de valor medido por mês.">
         <figcaption>Tela real do módulo de contratos, que nasceu como Fiscalize e hoje faz parte do CicloGov. Órgão, pessoas e valores são fictícios.</figcaption>
       </figure>
+      <p class="suite-mais"><a href="produtos/ciclogov.html">Página do CicloGov: o que faz, limites e acesso</a></p>
     </article>
 
     <article class="suite suite-licitante revela" aria-labelledby="t-licitante">
@@ -161,25 +178,27 @@
 
       <div class="colunas-status">
         <div>
-          <p class="status-titulo"><span class="selo selo-pronto">no ar, acesso por convite</span></p>
+          <p class="status-titulo"><span class="selo selo-pronto">em produção, acesso por convite</span></p>
           <ul class="lista">
-            <li>Busca de licitações abertas no PNCP, com aderência ao ramo da empresa</li>
-            <li>Alertas por e-mail e funil de acompanhamento</li>
-            <li>Calendário de prazos das disputas</li>
-            <li>Controle de certidões e documentos, com aviso antes do vencimento</li>
-            <li>Contratos, atas e declarações em um só lugar</li>
-            <li>Consulta de concorrentes pelo CNPJ, com dados públicos</li>
+            <li>Busca de licitações do PNCP com filtros e recomendações por ramo da empresa</li>
+            <li>Alertas, calendário, funil de acompanhamento e radar de prazos</li>
+            <li>Calculadora de preço por item, com alerta de exequibilidade</li>
+            <li>Auditoria de edital pela Lei 14.133, a partir do PDF publicado, de arquivo enviado ou de texto colado</li>
+            <li>Impugnação e pedido de esclarecimento preenchidos a partir da licitação, para revisão</li>
+            <li>Análise de concorrente pelo CNPJ, com dados públicos</li>
+            <li>Certidões, documentos, declarações e contratos em um só lugar</li>
           </ul>
         </div>
         <div>
-          <p class="status-titulo"><span class="selo selo-dev">em desenvolvimento</span></p>
+          <p class="status-titulo"><span class="selo selo-dev">ainda não</span></p>
           <ul class="lista">
-            <li>Auditoria do edital pela Lei 14.133, com a falha encontrada virando rascunho de impugnação para revisão</li>
-            <li>Leitura automática do PDF do edital</li>
             <li>Outros portais de compras além do PNCP</li>
+            <li>Envio real de lances: o robô funciona só em simulação, desligado por padrão até parecer jurídico</li>
+            <li>Cadastro aberto ao público</li>
           </ul>
         </div>
       </div>
+      <p class="suite-mais"><a href="produtos/ls-licitante.html">Página do LS Licitante: o que faz, limites e acesso</a></p>
     </article>
   </div>
 </section>
@@ -188,7 +207,7 @@
 <section class="secao mapa" id="mapa">
   <div class="int">
     <h2 class="titulo-secao">Mapa de soluções</h2>
-    <p class="intro-secao">Este é o roadmap da LS AGI Brasil, mostrado do jeito que ele está. Cada solução tem um selo: no ar, pronto para piloto, em construção, em teste ou no mapa. "No mapa" quer dizer dor estudada e solução desenhada, ainda sem código. "Híbrida" quer dizer que a solução combina software com equipamento simples ou trabalho de especialista. A ordem de construção segue um critério simples: a próxima solução começa quando a anterior tiver clientes usando.</p>
+    <p class="intro-secao">Este é o roadmap da LS AGI Brasil, mostrado do jeito que ele está. Cada solução tem um selo: no ar, pronto para piloto, código público, demonstração por convite, em construção, em teste ou no mapa. As que já têm página de produto levam link no nome. "No mapa" quer dizer dor estudada e solução desenhada, ainda sem código. "Híbrida" quer dizer que a solução combina software com equipamento simples ou trabalho de especialista. A ordem de construção segue um critério simples: a próxima solução começa quando a anterior tiver clientes usando.</p>
 
     <div class="filtros" role="group" aria-label="Filtrar soluções por público">
       <button type="button" class="filtro ativo" data-filtro="todos" aria-pressed="true">Todas</button>
@@ -199,19 +218,23 @@
     </div>
     <p class="mapa-contagem" aria-live="polite"></p>
     <ul class="sols">
-      <li class="sol" data-publico="licitante" data-status="ar"><span class="sol-nome">Busca e alertas de licitações</span><span class="sol-desc">Editais abertos no PNCP com aderência ao ramo da empresa</span><span class="selo selo-ar">no ar</span></li>
+      <li class="sol" data-publico="licitante" data-status="ar"><span class="sol-nome"><a href="produtos/ls-licitante.html">Busca e alertas de licitações</a></span><span class="sol-desc">Editais abertos no PNCP com aderência ao ramo da empresa</span><span class="selo selo-ar">no ar</span></li>
       <li class="sol" data-publico="licitante" data-status="ar"><span class="sol-nome">Certidões e documentos</span><span class="sol-desc">Aviso antes do vencimento que derruba a habilitação</span><span class="selo selo-ar">no ar</span></li>
-      <li class="sol" data-publico="licitante" data-status="ar"><span class="sol-nome">Concorrentes pelo CNPJ</span><span class="sol-desc">Histórico público de quem disputa o mesmo mercado</span><span class="selo selo-ar">no ar</span></li>
-      <li class="sol" data-publico="orgao" data-status="piloto"><span class="sol-nome">Fiscalização de contratos</span><span class="sol-desc">Medições, glosas, evidências e dossiê do contrato</span><span class="selo selo-piloto">pronto para piloto</span></li>
-      <li class="sol" data-publico="licitante" data-status="dev"><span class="sol-nome">Auditoria de editais</span><span class="sol-desc">Falhas do edital pela Lei 14.133, com rascunho de impugnação para revisão</span><span class="selo selo-dev">em construção</span></li>
+      <li class="sol" data-publico="licitante" data-status="ar"><span class="sol-nome"><a href="produtos/ls-licitante.html">Concorrentes pelo CNPJ</a></span><span class="sol-desc">Dados públicos de quem disputa o mesmo mercado, só pessoa jurídica</span><span class="selo selo-ar">no ar</span></li>
+      <li class="sol" data-publico="orgao" data-status="piloto"><span class="sol-nome"><a href="produtos/ciclogov.html">Fiscalização de contratos</a></span><span class="sol-desc">Medições, glosas, evidências e dossiê do contrato</span><span class="selo selo-piloto">pronto para piloto</span></li>
+      <li class="sol" data-publico="licitante" data-status="ar"><span class="sol-nome"><a href="produtos/ls-licitante.html">Auditoria de editais</a></span><span class="sol-desc">Falhas do edital apontadas pela Lei 14.133, para conferência</span><span class="selo selo-ar">no ar</span></li>
+      <li class="sol" data-publico="licitante" data-status="ar"><span class="sol-nome"><a href="produtos/ls-licitante.html">Impugnação a partir da licitação</a></span><span class="sol-desc">Rascunho de impugnação ou pedido de esclarecimento, para revisão de quem assina</span><span class="selo selo-ar">no ar</span></li>
+      <li class="sol" data-publico="licitante" data-status="ar"><span class="sol-nome"><a href="produtos/ls-licitante.html">Calculadora de exequibilidade</a></span><span class="sol-desc">Preço por item com alerta quando fica muito abaixo do estimado</span><span class="selo selo-ar">no ar</span></li>
+      <li class="sol" data-publico="licitante" data-status="ar"><span class="sol-nome"><a href="produtos/ls-licitante.html">Radar de prazos</a></span><span class="sol-desc">As disputas acompanhadas, ordenadas pelo prazo que vence primeiro</span><span class="selo selo-ar">no ar</span></li>
       <li class="sol" data-publico="licitante" data-status="dev"><span class="sol-nome">Planilha de custos de mão de obra</span><span class="sol-desc">Composição de custos conforme a IN 5/2017</span><span class="selo selo-dev">em construção</span></li>
-      <li class="sol" data-publico="orgao" data-status="dev"><span class="sol-nome">Planejamento de contratações</span><span class="sol-desc">Plano anual, documento de demanda, estudo técnico e termo de referência</span><span class="selo selo-dev">em construção</span></li>
+      <li class="sol" data-publico="orgao" data-status="piloto"><span class="sol-nome"><a href="produtos/ciclogov.html">Planejamento de contratações</a></span><span class="sol-desc">Plano de contratações anual com matriz de risco e importação do plano publicado no PNCP</span><span class="selo selo-piloto">pronto para piloto</span></li>
+      <li class="sol" data-publico="orgao" data-status="teste"><span class="sol-nome"><a href="produtos/banco-de-precos.html">Pesquisa de preços</a></span><span class="sol-desc">Cesta de preços com dados do PNCP e do Compras.gov.br, mediana e descarte de valores discrepantes</span><span class="selo selo-teste">demonstração por convite</span></li>
       <li class="sol" data-publico="orgao" data-status="dev"><span class="sol-nome">Risco de inexecução do plano anual</span><span class="sol-desc">Alertas por etapa e relatório de risco do plano de contratações</span><span class="selo selo-dev">em construção</span></li>
-      <li class="sol" data-publico="orgao" data-status="dev"><span class="sol-nome">Monitor de determinações</span><span class="sol-desc">Recomendações de TCE, TCU e CGU com prazo, responsável e prova</span><span class="selo selo-dev">em construção</span></li>
+      <li class="sol" data-publico="orgao" data-status="piloto"><span class="sol-nome"><a href="produtos/ciclogov.html">Monitor de determinações</a></span><span class="sol-desc">Recomendações de TCE, TCU e CGU com prazo, responsável e prova</span><span class="selo selo-piloto">pronto para piloto</span></li>
       <li class="sol" data-publico="orgao" data-status="dev"><span class="sol-nome">Conferência com o PNCP</span><span class="sol-desc">Compara o que o órgão publicou com o próprio cadastro</span><span class="selo selo-dev">em construção</span></li>
       <li class="sol" data-publico="orgao" data-status="teste"><span class="sol-nome">Erros de envio ao Tribunal de Contas</span><span class="sol-desc">Explica as mensagens de inconsistência do e-Sfinge e o que corrigir</span><span class="selo selo-teste">em teste</span></li>
-      <li class="sol" data-publico="juridico" data-status="dev"><span class="sol-nome">Pesquisa de jurisprudência</span><span class="sol-desc">Busca e leitura de acórdãos, sem inventar precedente</span><span class="selo selo-dev">em construção</span></li>
-      <li class="sol" data-publico="juridico" data-status="dev"><span class="sol-nome">Gerador de minutas da Lei 14.133</span><span class="sol-desc">Documentos do processo gerados a partir de dados estruturados</span><span class="selo selo-dev">em construção</span></li>
+      <li class="sol" data-publico="juridico" data-status="dev"><span class="sol-nome"><a href="produtos/jurisbusca.html">Pesquisa de jurisprudência</a></span><span class="sol-desc">Busca e leitura de acórdãos, sem inventar precedente. Base de demonstração fictícia</span><span class="selo selo-dev">em construção, código público</span></li>
+      <li class="sol" data-publico="juridico" data-status="dev"><span class="sol-nome"><a href="produtos/licitacao-14133.html">Gerador de minutas da Lei 14.133</a></span><span class="sol-desc">Documentos do processo gerados a partir de dados estruturados, por linha de comando</span><span class="selo selo-publico">código público</span></li>
       <li class="sol" data-publico="juridico" data-status="dev"><span class="sol-nome">Verificador de citações</span><span class="sol-desc">Confere se o acórdão citado numa peça existe e diz o que se afirma</span><span class="selo selo-dev">em construção</span></li>
       <li class="sol" data-publico="orgao" data-status="mapa"><span class="sol-nome">Prestação de contas de transferências</span><span class="sol-desc">Conferência antes do envio ao concedente</span><span class="selo selo-mapa">no mapa</span></li>
       <li class="sol" data-publico="orgao" data-status="mapa"><span class="sol-nome">Auditor de portal da transparência</span><span class="sol-desc">Checagem periódica dos critérios exigidos, com evidência</span><span class="selo selo-mapa">no mapa</span></li>
@@ -280,9 +303,10 @@
       <p class="intro-secao">A LS AGI Brasil é uma empresa em estágio inicial. Preferimos mostrar o estado real de cada parte do que prometer o que ainda não existe.</p>
     </div>
     <dl class="estagio-lista">
-      <div><dt>LS Licitante</dt><dd>No ar, com acesso por convite. Abrindo vagas para as primeiras empresas piloto.</dd></div>
-      <div><dt>CicloGov</dt><dd>Módulo de contratos pronto para piloto com órgãos públicos. Planejamento e acompanhamento do controle interno em desenvolvimento.</dd></div>
-      <div><dt>Código aberto</dt><dd>Partes do trabalho estão publicadas no GitHub para quem quiser auditar: <a href="https://github.com/LEANDRO2025-OFICIAL/fiscalize" rel="noopener">módulo de contratos</a>, <a href="https://github.com/LEANDRO2025-OFICIAL/jurisbusca" rel="noopener">pesquisa de jurisprudência</a> e <a href="https://github.com/LEANDRO2025-OFICIAL/licitacao-14133" rel="noopener">gerador de minutas da Lei 14.133</a>.</dd></div>
+      <div><dt>LS Licitante</dt><dd>Em produção, com acesso por convite. Em 09/12/2026 entraram a auditoria de edital, a calculadora de exequibilidade, a impugnação a partir da licitação, a análise de concorrente por CNPJ e o radar de prazos. <a href="produtos/ls-licitante.html">Ver a página do produto</a>.</dd></div>
+      <div><dt>CicloGov</dt><dd>Contratos, Planejamento (plano anual com matriz de risco) e Determinações prontos para piloto com órgãos públicos. <a href="produtos/ciclogov.html">Ver a página do produto</a>.</dd></div>
+      <div><dt>Banco de Preços LS</dt><dd>Funciona em ambiente privado, sem demonstração pública. <a href="produtos/banco-de-precos.html">Ver a página do produto</a>.</dd></div>
+      <div><dt>Código público</dt><dd>Partes do trabalho estão publicadas no GitHub para quem quiser auditar: <a href="https://github.com/LEANDRO2025-OFICIAL/fiscalize" rel="noopener">CicloGov</a>, <a href="https://github.com/LEANDRO2025-OFICIAL/jurisbusca" rel="noopener">pesquisa de jurisprudência</a>, <a href="https://github.com/LEANDRO2025-OFICIAL/licitacao-14133" rel="noopener">gerador de minutas da Lei 14.133</a> e a <a href="https://github.com/LEANDRO2025-OFICIAL/ls-busca" rel="noopener">vitrine do LS Licitante</a>.</dd></div>
       <div><dt>Mapa de soluções</dt><dd>Dores estudadas e soluções desenhadas, que entram em construção na ordem em que houver clientes para elas.</dd></div>
       <div><dt>Próximo passo</dt><dd>Pilotos acompanhados de perto, com órgãos e empresas que queiram usar o sistema na rotina e dizer o que falta.</dd></div>
     </dl>

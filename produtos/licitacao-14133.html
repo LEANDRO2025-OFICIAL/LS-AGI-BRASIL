@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'none'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>licitacao-14133 | Gerador de documentos da Lei 14.133 | LS AGI Brasil</title>
+<meta name="description" content="licitacao-14133: ferramenta de linha de comando em Python que gera minutas do processo de contratação (ETP, TR e outros) a partir de um arquivo JSON e faz análise crítica no padrão do Tribunal de Contas. Código público.">
+<link rel="canonical" href="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/licitacao-14133.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="licitacao-14133 | Gerador de documentos da Lei 14.133">
+<meta property="og:description" content="licitacao-14133: ferramenta de linha de comando em Python que gera minutas do processo de contratação (ETP, TR e outros) a partir de um arquivo JSON e faz análise crítica no padrão do Tribunal de Contas. Código público.">
+<meta property="og:url" content="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/licitacao-14133.html">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#10203a">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fontes/serifa-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fontes/plex-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/produtos.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body class="p-orgao">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo" id="topo">
+  <div class="int topo-linha">
+    <a class="marca" href="../index.html" aria-label="LS AGI Brasil, página inicial">LS AGI <span>Brasil</span></a>
+    <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" class="menu" aria-label="Produtos">
+      <a href="ls-licitante.html">LS Licitante</a>
+      <a href="ciclogov.html">CicloGov</a>
+      <a href="banco-de-precos.html">Banco de Preços</a>
+      <a href="licitacao-14133.html" aria-current="page">licitacao-14133</a>
+      <a href="jurisbusca.html">JurisBusca</a>
+      <a class="menu-cta" href="../index.html#contato">Falar conosco</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<section class="p-abertura">
+  <div class="int">
+    <p class="p-volta"><a href="../index.html#produtos">Todos os produtos</a></p>
+    <div class="p-grade">
+      <div>
+        <p class="p-publico">Para quem redige os documentos do processo de contratação</p>
+        <h1 class="longo">licitacao-14133</h1>
+        <p class="lead">Ferramenta de linha de comando, em Python, que gera as minutas do processo a partir de um arquivo de dados e produz uma análise crítica no padrão do Tribunal de Contas que fiscaliza o órgão.</p>
+      </div>
+      <dl class="ficha">
+        <div><dt>Status</dt><dd>Código público, em uso por linha de comando</dd></div>
+        <div><dt>Entrada</dt><dd>Arquivo JSON com os dados do processo</dd></div>
+        <div><dt>Código</dt><dd>Público, licença MIT</dd></div>
+        <div><dt>Site</dt><dd>Página própria do projeto</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="p-painel">
+  <div class="int">
+    <figure class="painel" aria-label="Ilustração do uso da linha de comando e de uma minuta gerada, com dados fictícios">
+      <div class="painel-topo"><span class="painel-titulo">Do arquivo de dados à minuta</span><span class="painel-aviso">ilustração, dados fictícios</span></div>
+      <div class="painel-corpo meio">
+        <div class="painel-parte">
+          <h2 class="painel-sub">Na linha de comando</h2>
+          <div class="term"><span class="pr">$ </span>licitacao-14133 gerar etp --dados dados.json
+<span class="sai">minuta do estudo técnico preliminar gerada</span>
+
+<span class="pr">$ </span>licitacao-14133 gerar tr --dados dados.json
+<span class="sai">minuta do termo de referência gerada</span>
+
+<span class="pr">$ </span>licitacao-14133 tc-analise --orgao "Prefeitura de Município Exemplo"
+<span class="sai">análise crítica gerada para o Tribunal de Contas aplicável</span></div>
+          <p class="pequeno">Os comandos são os do repositório. As linhas de resposta são ilustrativas.</p>
+        </div>
+        <div class="painel-parte">
+          <div class="minuta">
+            <p class="minuta-tipo">Minuta para revisão</p>
+            <h2 class="minuta-titulo">Estudo Técnico Preliminar</h2>
+            <p class="pequeno">Prefeitura de Município Exemplo. Processo nº 000/2026. Objeto: material de expediente.</p>
+            <ol>
+              <li>Descrição da necessidade</li>
+              <li>Requisitos da contratação</li>
+              <li>Estimativa das quantidades</li>
+              <li>Estimativa do valor</li>
+              <li>Posicionamento conclusivo</li>
+            </ol>
+          </div>
+          <ul class="apont" aria-label="Apontamentos da análise crítica">
+            <li>A estimativa de quantidades não traz a memória de cálculo.</li>
+            <li>Falta justificar por que o objeto não foi parcelado.</li>
+          </ul>
+        </div>
+      </div>
+      <figcaption class="painel-legenda">Órgão, processo, objeto e apontamentos inventados. A estrutura real de cada documento está no repositório.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="p-fatos">
+  <div class="int">
+    <dl class="estagio-lista">
+      <div><dt>Para quem é</dt><dd><p>Servidores do setor de licitações, equipes de planejamento e consultores que preparam estudo técnico preliminar, termo de referência e os demais documentos do processo, e que se sentem à vontade com um terminal.</p></dd></div>
+      <div><dt>O problema</dt><dd><p>A fase preparatória pede vários documentos com estrutura definida em lei. O estudo técnico preliminar tem os elementos listados no art. 18, § 1º, e o termo de referência é definido no art. 6º, XXIII, da Lei 14.133/2021. Redigir tudo do zero a cada processo consome tempo e produz documentos desiguais entre si.</p></dd></div>
+      <div><dt>Status</dt><dd><p>Código público sob licença MIT. Funciona como ferramenta de linha de comando, sem interface gráfica. Os documentos gerados são minutas.</p></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="p-listas">
+  <div class="int">
+    <div class="p-listas-grade">
+      <div>
+        <h2>O que faz hoje</h2>
+        <ul class="lista">
+            <li>Gera documentos do processo a partir de um arquivo JSON: documento de formalização da demanda, estudo técnico preliminar, termo de referência, edital, minuta de contrato e minuta de ata de registro de preços</li>
+            <li>Gera também sugestão de parecer, resposta a impugnação e análise de recurso</li>
+            <li>Identifica o Tribunal de Contas aplicável ao órgão, conforme a UF</li>
+            <li>Produz análise crítica no padrão desse tribunal, apontando falhas típicas</li>
+            <li>Roda em Python 3.10 ou superior, sem dependências externas em tempo de execução</li>
+        </ul>
+      </div>
+      <div>
+        <h2>O que ainda não faz</h2>
+        <ul class="lista lista-limite">
+            <li>Não tem interface gráfica: o uso é por linha de comando</li>
+            <li>Não entrega documento pronto para assinar: toda minuta exige revisão técnica e jurídica do órgão</li>
+            <li>Não tramita o processo nem publica nada em portal</li>
+            <li>Não consulta preços: a pesquisa de preços é feita à parte</li>
+            <li>A qualidade da minuta depende dos dados informados no arquivo de entrada</li>
+        </ul>
+      </div>
+    </div>
+    <p class="p-base">Base legal conferida no texto publicado pelo Planalto: art. 6º, XXIII, e art. 18, § 1º, da Lei 14.133/2021.</p>
+  </div>
+</section>
+
+<section class="secao contato p-acesso" id="acesso">
+  <div class="int contato-caixa">
+    <h2>Como usar</h2>
+    <p>O repositório é público e traz as instruções de instalação. Para dúvidas ou para adaptar os modelos à rotina do órgão, escreva.</p>
+    <div class="p-acesso-links">
+      <a class="botao botao-claro" href="mailto:lslicitacoes22@gmail.com?subject=licitacao-14133">Escrever para lslicitacoes22@gmail.com</a>
+        <a class="botao botao-fantasma" href="https://leandro2025-oficial.github.io/licitacao-14133/" rel="noopener">Site do projeto</a>
+        <a class="botao botao-fantasma" href="https://github.com/LEANDRO2025-OFICIAL/licitacao-14133" rel="noopener">Repositório no GitHub</a>
+    </div>
+  </div>
+</section>
+
+<section class="p-outros">
+  <div class="int">
+    <p>Outros produtos da LS AGI Brasil</p>
+    <ul>
+        <li><a href="ls-licitante.html">LS Licitante</a></li>
+        <li><a href="ciclogov.html">CicloGov</a></li>
+        <li><a href="banco-de-precos.html">Banco de Preços</a></li>
+        <li><a href="jurisbusca.html">JurisBusca</a></li>
+        <li><a href="../index.html#mapa">Mapa de soluções</a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="int rodape-linha">
+    <p><span class="marca marca-rodape">LS AGI <span>Brasil</span></span> Soluções para órgãos públicos e empresas.</p>
+    <p class="rodape-nota">Exemplos e painéis desta página usam dados fictícios.</p>
+  </div>
+</footer>
+</body>
+</html>
