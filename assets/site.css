@@ -258,3 +258,12 @@ h2 { font-size: clamp(30px, 4vw, 42px); margin-bottom: 18px; }
 .fundador-orgao { border-left-color: var(--azul); }
 .fundador-numero span a { font-weight: 600; }
 .fundador-fonte { font-size: 13px; color: var(--fraco); }
+
+.fundador-trajetoria { display: grid; gap: 0; margin: 28px 0 24px; border-top: 1px solid var(--linha); }
+.fundador-trajetoria > div { display: grid; gap: 4px; padding: 16px 0; border-bottom: 1px solid var(--linha); }
+@media (min-width: 640px) { .fundador-trajetoria > div { grid-template-columns: 11rem 1fr; gap: 24px; } }
+.fundador-trajetoria dt { font-family: var(--serifa); font-weight: 600; color: var(--tinta); }
+.fundador-trajetoria dd { margin: 0; color: var(--suave); }
+.fundador-trajetoria a { font-weight: 600; }
+.fundador-grade { align-items: start; }
+@media (min-width: 900px) { .fundador-numeros { position: sticky; top: 96px; } }
