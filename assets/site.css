@@ -191,6 +191,7 @@ h2 { font-size: clamp(30px, 4vw, 42px); margin-bottom: 18px; }
 @media (min-width: 900px) { .fundador-grade { grid-template-columns: .8fr 1.2fr; gap: 72px; } }
 .fundador-numero { border-left: 4px solid var(--verde); padding: 8px 0 8px 24px; }
 .fundador-numero strong { display: block; white-space: nowrap; font-family: var(--serifa); font-size: clamp(52px, 8vw, 84px); line-height: 1; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+@media (max-width: 480px) { .fundador-numero strong { font-size: 44px; } }
 .fundador-numero span { display: block; margin-top: 12px; color: var(--suave); max-width: 20em; }
 .fundador p { color: var(--suave); margin-bottom: 14px; }
 .links-fundador { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 8px; }
