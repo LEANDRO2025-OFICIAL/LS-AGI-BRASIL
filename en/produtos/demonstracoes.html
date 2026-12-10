@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'none'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Module walkthroughs | LS AGI Brasil</title>
+<meta name="description" content="How the tender audit, the qualification checklist, the bid viability calculator and the e-Sfinge error assistant work, with fictitious data.">
+<link rel="canonical" href="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/en/produtos/demonstracoes.html">
+<link rel="alternate" hreflang="pt-BR" href="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/demonstracoes.html">
+<link rel="alternate" hreflang="en" href="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/en/produtos/demonstracoes.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Module walkthroughs | LS AGI Brasil">
+<meta property="og:description" content="How the tender audit, the qualification checklist, the bid viability calculator and the e-Sfinge error assistant work, with fictitious data.">
+<meta property="og:url" content="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/en/produtos/demonstracoes.html">
+<meta property="og:locale" content="en_US">
+<meta name="theme-color" content="#10203a">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fontes/serifa-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fontes/plex-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/produtos.css">
+<link rel="stylesheet" href="../../assets/demos.css">
+<script src="../../assets/tema.js"></script>
+<script src="../../assets/site.js" defer></script>
+<script src="../../assets/demos.js" defer></script>
+</head>
+<body class="p-demos">
+<a class="pular" href="#conteudo">Skip to content</a>
+
+<header class="topo" id="topo">
+  <div class="int topo-linha">
+    <a class="marca" href="../index.html" aria-label="LS AGI Brasil, home page">LS AGI <span>Brasil</span></a>
+    <div class="controles">
+      <button class="tema-botao" type="button" data-rotulo-escuro="Dark mode" data-rotulo-claro="Light mode" aria-label="Switch between light and dark mode">Dark mode</button>
+      <a class="idioma" href="../../produtos/demonstracoes.html" hreflang="pt-BR" lang="pt-BR" aria-label="Versão em português">PT</a>
+    </div>
+    <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" class="menu" aria-label="Products">
+      <a href="ls-licitante.html">LS Licitante</a>
+      <a href="ciclogov.html">CicloGov</a>
+      <a href="banco-de-precos.html">Banco de Preços</a>
+      <a href="licitacao-14133.html">licitacao-14133</a>
+      <a href="jurisbusca.html">JurisBusca</a>
+      <a href="demonstracoes.html" aria-current="page">Walkthroughs</a>
+      <a class="menu-cta" href="../index.html#contato">Contact us</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<section class="p-abertura">
+  <div class="int">
+    <p class="p-volta"><a href="../index.html#produtos">All products</a></p>
+    <p class="p-publico">Walkthroughs</p>
+    <h1>Four modules, from the inside</h1>
+    <p class="lead">Three of them already run in production in LS Licitante: tender audit, qualification checklist and bid viability calculator. The fourth, the e-Sfinge error assistant, is under construction for public bodies that report to the Court of Accounts of Mato Grosso do Sul. The panels below use fictitious data and show the real shape of the answers.</p>
+    <nav class="demo-indice" aria-label="Modules on this page">
+      <a href="#auditoria"><span class="selo-estado no-ar">live</span>Tender audit</a>
+      <a href="#habilitacao"><span class="selo-estado no-ar">live</span>Qualification checklist</a>
+      <a href="#exequibilidade"><span class="selo-estado no-ar">live</span>Bid viability calculator</a>
+      <a href="#esfinge"><span class="selo-estado construcao">under construction</span>e-Sfinge error assistant</a>
+    </nav>
+  </div>
+</section>
+
+<section class="demo" id="auditoria" aria-labelledby="t-aud">
+  <div class="int demo-grade">
+    <div class="demo-texto">
+      <p class="demo-num">01</p>
+      <h2 id="t-aud">Tender audit</h2>
+      <p>The company points to a tender on PNCP, uploads the PDF or pastes the text. The system reads the tender notice and returns a list of findings. Each finding carries the excerpt, the page and the provision of Law 14.133/2021 behind it.</p>
+      <h3>What changes</h3>
+      <p>A critical reading of the notice usually needs someone with time and legal knowledge, and the window to challenge it is short. Here a finding becomes, in one click, the starting point of a clarification request or a challenge already filled with the tender data.</p>
+      <h3>How it decides</h3>
+      <p>Rules take the procurement method and the object into account. A minimum bidding period, for example, is only checked where the law requires it; direct awards follow their own rules.</p>
+      <p class="demo-limite"><strong>Limits.</strong> Scanned notices (images) are not read. Findings are for human review and do not replace a legal opinion. Available on the Professional plan.</p>
+    </div>
+    <figure class="painel demo-painel" aria-label="Illustration of a tender audit result, fictitious data">
+      <div class="painel-topo"><span class="painel-titulo">Electronic reverse auction 000/2026, Example Municipality</span><span class="painel-aviso">illustration, fictitious data</span></div>
+      <ol class="achados">
+        <li class="achado grave"><span class="gravidade">serious</span><div><b>Bidding period below the minimum</b><p>There are 6 business days between publication and opening; for goods judged by lowest price, the minimum is 8 business days.</p><p class="fonte">Law 14.133/2021, art. 55, I, a. Notice, p. 1, item 1.2.</p></div></li>
+        <li class="achado grave"><span class="gravidade">serious</span><div><b>Track-record certificate above the allowed share</b><p>The notice requires certificates for 80% of the quantity; the law allows up to 50% of the most relevant portions.</p><p class="fonte">Law 14.133/2021, art. 67, § 2. Notice, p. 14, item 9.4.2.</p></div></li>
+        <li class="achado atencao"><span class="gravidade">attention</span><div><b>Item without unit of measure</b><p>Item 7 has a quantity but no unit. Worth asking before pricing it.</p><p class="fonte">Terms of reference, p. 32, item table.</p></div></li>
+      </ol>
+      <div class="painel-acoes"><span class="acao">Draft a challenge from the findings</span><span class="acao fantasma">Ask for clarification</span></div>
+      <figcaption class="painel-legenda">Number, body, pages and percentages are invented. The provisions cited were checked against the official text of the law.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="demo demo-alt" id="habilitacao" aria-labelledby="t-hab">
+  <div class="int demo-grade">
+    <div class="demo-texto">
+      <p class="demo-num">02</p>
+      <h2 id="t-hab">Qualification checklist</h2>
+      <p>The system extracts the list of qualification documents from the notice and matches each one against the company's document vault on the date of the session, not today. A certificate valid now that expires before the opening shows up as a problem.</p>
+      <h3>What changes</h3>
+      <p>Disqualification for an expired or missing document is one of the most avoidable losses in public tenders. Before the session, the checklist says what is in order, what expires first, what is missing and what can be fixed later.</p>
+      <h3>How it decides</h3>
+      <p>For micro and small businesses, a tax certificate with pending issues does not bar participation: the law gives 5 business days, extendable, to regularize after being declared the winner (Complementary Law 123/2006, arts. 42 and 43). The checklist marks these cases as fixable, not missing.</p>
+      <p class="demo-limite"><strong>Limits.</strong> Documents the system does not recognize go to "check", never to "in order". Scanned notices need pasted text.</p>
+    </div>
+    <figure class="painel demo-painel" aria-label="Illustration of the qualification checklist, fictitious data">
+      <div class="painel-topo"><span class="painel-titulo">Session on 18 Dec 2026, Example Company Ltd. (small business)</span><span class="painel-aviso">illustration, fictitious data</span></div>
+      <table class="checklist">
+        <thead><tr><th scope="col">Required document</th><th scope="col">Status on the session date</th></tr></thead>
+        <tbody>
+          <tr><td>Articles of incorporation</td><td><span class="sit ok">in order</span></td></tr>
+          <tr><td>FGTS compliance certificate</td><td><span class="sit vence">expires before the session</span><small>expires 15 Dec</small></td></tr>
+          <tr><td>Municipal tax clearance</td><td><span class="sit regulariza">fixable later</span><small>small business: 5 business days after winning</small></td></tr>
+          <tr><td>Balance sheets for the last two fiscal years</td><td><span class="sit falta">missing</span><small>only 2024 is in the vault</small></td></tr>
+          <tr><td>Technical track-record certificate</td><td><span class="sit conferir">check</span><small>required quantity not identified</small></td></tr>
+        </tbody>
+      </table>
+      <figcaption class="painel-legenda">Company, dates and documents are invented.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="demo" id="exequibilidade" aria-labelledby="t-exe">
+  <div class="int demo-grade">
+    <div class="demo-texto">
+      <p class="demo-num">03</p>
+      <h2 id="t-exe">Bid viability calculator</h2>
+      <p>On each tender page, the system lists the items published on PNCP with the estimated value of each. The company enters its cost and the price it plans to offer, and the calculator shows the margin and how the price compares with the estimate.</p>
+      <h3>What changes</h3>
+      <p>During live bidding it is easy to go below cost or reach a price the buyer will question. The calculator warns beforehand, item by item, and says when to prepare a cost breakdown to prove the price holds.</p>
+      <h3>How it decides</h3>
+      <p>For works and engineering services, the law treats as unviable any bid below 75% of the value budgeted by the public body (Law 14.133/2021, art. 59, § 4). For common goods and services the law sets no percentage; the system warns below 50% of the estimate as a signal to get ready.</p>
+      <p class="demo-limite"><strong>Limits.</strong> The estimate is whatever the public body published on PNCP; items without a published value have no comparison.</p>
+    </div>
+    <figure class="painel demo-painel" aria-label="Demonstration bid viability calculator">
+      <div class="painel-topo"><span class="painel-titulo">Try it: demonstration item</span><span class="painel-aviso">simulation, fictitious data</span></div>
+      <div class="calc" id="calc" data-lang="en">
+        <label>Type of object
+          <select id="calc-tipo"><option value="bens">Common goods or services</option><option value="obra">Works or engineering services</option></select>
+        </label>
+        <label>Estimate by the public body (R$)<input id="calc-est" type="number" inputmode="decimal" min="0" step="0.01" value="21.00"></label>
+        <label>Your unit cost (R$)<input id="calc-custo" type="number" inputmode="decimal" min="0" step="0.01" value="11.80"></label>
+        <label>Your bid price (R$)<input id="calc-preco" type="number" inputmode="decimal" min="0" step="0.01" value="13.02"></label>
+        <div class="calc-saida" aria-live="polite">
+          <div class="regua-demo" role="img" id="calc-regua" aria-label=""><i id="calc-barra"></i><b class="marca75"></b><b class="marca50"></b></div>
+          <p class="calc-num"><strong id="calc-pct">62%</strong> of the estimate<span id="calc-margem"></span></p>
+          <p class="calc-msg" id="calc-msg">Fill in the fields to see the warning.</p>
+        </div>
+      </div>
+      <figcaption class="painel-legenda">The math runs only in your browser; nothing is sent.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="demo demo-alt" id="esfinge" aria-labelledby="t-esf">
+  <div class="int demo-grade">
+    <div class="demo-texto">
+      <p class="demo-num">04</p>
+      <h2 id="t-esf">e-Sfinge error assistant <span class="selo-estado construcao">under construction</span></h2>
+      <p>Municipalities in Mato Grosso do Sul report their accounts to the Court of Accounts through e-Sfinge. When a submission is rejected, the Court's system returns an error message that staff often cannot interpret, while the deadline keeps running.</p>
+      <h3>What it will do</h3>
+      <p>Staff paste the error message. The assistant identifies the matching validation rule, explains in plain language what it checks, points to the likely cause and says what to check in the source system before resubmitting, citing the official passage behind the answer.</p>
+      <h3>Where the knowledge comes from</h3>
+      <p>The knowledge base was built from the e-Sfinge Manual published by the Court of Accounts of Mato Grosso do Sul in 2026 and from the Court's resolutions and normative instructions on data submission. Each rule keeps its source, so it can be updated when the Court publishes a change.</p>
+      <p class="demo-limite"><strong>Limits.</strong> Not yet in use by any public body. It does not replace guidance from the Court itself. The rule base is a company asset and is not published.</p>
+    </div>
+    <figure class="painel demo-painel" aria-label="Illustration of the e-Sfinge assistant, fictitious message">
+      <div class="painel-topo"><span class="painel-titulo">Message pasted by staff</span><span class="painel-aviso">illustration, fictitious message</span></div>
+      <pre class="msg-erro">SUBMISSION REJECTED. Record 000123: the settlement
+date is earlier than the commitment date.</pre>
+      <dl class="resposta">
+        <div><dt>What the rule checks</dt><dd>Whether the stages of the expense are in order: settlement cannot come before the commitment it belongs to.</dd></div>
+        <div><dt>Likely cause</dt><dd>Wrong date typed in the source system, or settlement linked to the wrong commitment.</dd></div>
+        <div><dt>What to check</dt><dd>The commitment and settlement dates of that record and the linked commitment number. Fix it at the source and generate the submission again.</dd></div>
+        <div><dt>Source</dt><dd>Chapter and page of the official manual (omitted in this illustration).</dd></div>
+      </dl>
+      <figcaption class="painel-legenda">Message and record invented to show the answer format; they do not reproduce a rule from the base.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="p-acesso">
+  <div class="int contato-caixa">
+    <h2>Want to see it with your own case?</h2>
+    <p>We show the three production modules in a short call, with fictitious data or a tender notice you choose. The e-Sfinge assistant is looking for public bodies to pilot it.</p>
+    <div class="p-acesso-links">
+      <a class="botao botao-claro" href="mailto:lslicitacoes22@gmail.com?subject=Module%20walkthrough">Write to lslicitacoes22@gmail.com</a>
+      <a class="botao botao-fantasma" href="ls-licitante.html">LS Licitante page</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="int rodape-linha">
+    <p><span class="marca marca-rodape">LS AGI <span>Brasil</span></span> Solutions for public bodies and companies.</p>
+    <p class="rodape-nota">Examples and panels on this page use fictitious data.</p>
+  </div>
+</footer>
+</body>
+</html>
