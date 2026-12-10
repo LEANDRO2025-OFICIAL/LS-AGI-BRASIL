@@ -1,7 +1,7 @@
 /* Página de demonstrações: auditoria, habilitação, exequibilidade, e-Sfinge */
 .demo-indice { display: grid; gap: 10px; margin-top: 28px; }
 @media (min-width: 760px) { .demo-indice { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 1040px) { .demo-indice { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 1040px) { .demo-indice { grid-template-columns: repeat(5, 1fr); } }
 .demo-indice a { display: flex; flex-direction: column; gap: 8px; padding: 14px 16px; border: 1px solid var(--linha); border-radius: var(--raio); background: var(--papel); color: var(--tinta); text-decoration: none; font-weight: 600; }
 .demo-indice a:hover { border-color: var(--verde); }
 .selo-estado { display: inline-block; width: max-content; font-size: 12px; font-weight: 600; letter-spacing: .02em; border-radius: 999px; padding: 2px 10px; vertical-align: middle; }
@@ -73,3 +73,38 @@ h2 .selo-estado { margin-left: 8px; font-family: var(--sans); }
 .resposta div:last-child { border-bottom: 0; }
 .resposta dt { font-size: 13px; font-weight: 600; color: var(--verde); }
 .resposta dd { margin: 3px 0 0; font-size: 15px; color: var(--suave); }
+
+/* CicloGov por dentro: caso inteiro com a saída dos motores */
+.ciclo-resumo, .ciclo-dests { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+.ciclo-resumo { margin-top: 28px; }
+.ciclo-dests { padding: 18px 22px; }
+.ciclo-dest { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; border: 1px solid var(--linha); border-left: 4px solid var(--fraco); border-radius: 10px; background: var(--papel); min-width: 0; }
+.ciclo-dest span { font-size: 13px; color: var(--suave); }
+.ciclo-dest b { font-family: var(--serifa); font-size: 21px; line-height: 1.15; overflow-wrap: anywhere; }
+.ciclo-dest small { font-size: 12.5px; color: var(--fraco); }
+.ciclo-dest.tom-primario { border-left-color: var(--azul); }
+.ciclo-dest.tom-sucesso { border-left-color: var(--verde); }
+.ciclo-dest.tom-alerta { border-left-color: var(--ambar); }
+.ciclo-dest.tom-erro { border-left-color: var(--glosa); }
+.ciclo-caso { margin-top: 18px; color: var(--suave); max-width: 52em; }
+.tab-rolo { overflow-x: auto; border-top: 1px solid var(--linha); }
+.ciclo-tab { min-width: 520px; font-size: 14px; }
+.ciclo-tab caption { text-align: left; font-weight: 600; padding: 14px 22px 4px; color: var(--tinta); }
+.ciclo-tab td.dir, .ciclo-tab th.dir { text-align: right; white-space: nowrap; }
+.ciclo-tab td.tom-sucesso { color: var(--verde); font-weight: 600; }
+.ciclo-tab td.tom-alerta { color: var(--ambar); font-weight: 600; }
+.ciclo-tab td.tom-erro { color: var(--glosa); font-weight: 600; }
+.ciclo-tab td.tom-primario { color: var(--azul); font-weight: 600; }
+.ciclo-tab code, .ciclo-mot code { font-family: ui-monospace, Consolas, monospace; font-size: 12.5px; overflow-wrap: anywhere; }
+#trilha .tab-rolo { border: 1px solid var(--linha); border-radius: 14px; background: var(--papel); margin-top: 24px; }
+.ciclo-nota { font-size: 13px; color: var(--fraco); padding: 6px 22px 14px; margin: 0; }
+#trilha .ciclo-nota { padding: 14px 0 0; }
+.ciclo-passos { padding-left: 1.2em; color: var(--suave); }
+.ciclo-passos li { margin: 4px 0; }
+.fonte-p { font-size: 14px; }
+.ciclo-mot { font-size: 14px; }
+.ciclo-alertas { padding: 14px 22px; border-top: 1px solid var(--linha); background: var(--ambar-suave); font-size: 14px; }
+.ciclo-alertas ul { margin: 6px 0 0; padding-left: 1.1em; }
+.ciclo-alertas li { margin: 3px 0; }
+@media (min-width: 980px) { .caso-grade { grid-template-columns: 1fr; gap: 28px; } .caso-texto { display: grid; grid-template-columns: 1fr 1.4fr 1fr; gap: 40px; } .caso-texto h3 { margin-top: 0; } }
+.ciclo-tab td:last-child { width: auto; } .caso-grade { margin-top: 20px; }
