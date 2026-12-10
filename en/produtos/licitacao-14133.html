@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'none'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>licitacao-14133 | Law 14.133/2021 document generator | LS AGI Brasil</title>
+<meta name="description" content="licitacao-14133: Python command-line tool that generates procurement process drafts (preliminary technical study, terms of reference and others) from a JSON file and runs a critical review to the standard of the Court of Audit. Public code.">
+<link rel="canonical" href="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/en/produtos/licitacao-14133.html">
+<link rel="alternate" hreflang="pt-BR" href="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/licitacao-14133.html">
+<link rel="alternate" hreflang="en" href="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/en/produtos/licitacao-14133.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="licitacao-14133 | Law 14.133/2021 document generator">
+<meta property="og:description" content="licitacao-14133: Python command-line tool that generates procurement process drafts (preliminary technical study, terms of reference and others) from a JSON file and runs a critical review to the standard of the Court of Audit. Public code.">
+<meta property="og:url" content="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/en/produtos/licitacao-14133.html">
+<meta property="og:locale" content="en_US">
+<meta name="theme-color" content="#10203a">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fontes/serifa-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fontes/plex-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/produtos.css">
+<script src="../../assets/tema.js"></script>
+<script src="../../assets/site.js" defer></script>
+</head>
+<body class="p-orgao">
+<a class="pular" href="#conteudo">Skip to content</a>
+
+<header class="topo" id="topo">
+  <div class="int topo-linha">
+    <a class="marca" href="../index.html" aria-label="LS AGI Brasil, home page">LS AGI <span>Brasil</span></a>
+    <div class="controles">
+      <button class="tema-botao" type="button" data-rotulo-escuro="Dark mode" data-rotulo-claro="Light mode" aria-label="Switch between light and dark mode">Dark mode</button>
+      <a class="idioma" href="../../produtos/licitacao-14133.html" hreflang="pt-BR" lang="pt-BR" aria-label="Versão em português">PT</a>
+    </div>
+    <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" class="menu" aria-label="Products">
+      <a href="ls-licitante.html">LS Licitante</a>
+      <a href="ciclogov.html">CicloGov</a>
+      <a href="banco-de-precos.html">Banco de Preços</a>
+      <a href="licitacao-14133.html" aria-current="page">licitacao-14133</a>
+      <a href="jurisbusca.html">JurisBusca</a>
+      <a class="menu-cta" href="../index.html#contato">Contact us</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<section class="p-abertura">
+  <div class="int">
+    <p class="p-volta"><a href="../index.html#produtos">All products</a></p>
+    <div class="p-grade">
+      <div>
+        <p class="p-publico">For those who draft the documents of the procurement process</p>
+        <h1 class="longo">licitacao-14133</h1>
+        <p class="lead">Command-line tool, in Python, that generates the process drafts from a data file and produces a critical review to the standard of the Court of Audit that oversees the public body.</p>
+      </div>
+      <dl class="ficha">
+        <div><dt>Status</dt><dd>Public code, in use by command line</dd></div>
+        <div><dt>Input</dt><dd>JSON file with the process data</dd></div>
+        <div><dt>Code</dt><dd>Public, MIT license</dd></div>
+        <div><dt>Website</dt><dd>The project's own page</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="p-painel">
+  <div class="int">
+    <figure class="painel" aria-label="Illustration of command-line use and a generated draft, with fictitious data">
+      <div class="painel-topo"><span class="painel-titulo">From data file to draft</span><span class="painel-aviso">illustration, fictitious data</span></div>
+      <div class="painel-corpo meio">
+        <div class="painel-parte">
+          <h2 class="painel-sub">On the command line</h2>
+          <div class="term"><span class="pr">$ </span>licitacao-14133 gerar etp --dados dados.json
+<span class="sai">draft of the preliminary technical study generated</span>
+
+<span class="pr">$ </span>licitacao-14133 gerar tr --dados dados.json
+<span class="sai">draft of the terms of reference generated</span>
+
+<span class="pr">$ </span>licitacao-14133 tc-analise --orgao "Example Municipality City Hall"
+<span class="sai">critical review generated for the applicable Court of Audit</span></div>
+          <p class="pequeno">The commands are those of the repository. The response lines are illustrative.</p>
+        </div>
+        <div class="painel-parte">
+          <div class="minuta">
+            <p class="minuta-tipo">Draft for review</p>
+            <h2 class="minuta-titulo">Preliminary Technical Study</h2>
+            <p class="pequeno">Example Municipality City Hall. Process no. 000/2026. Subject: office supplies.</p>
+            <ol>
+              <li>Description of the need</li>
+              <li>Requirements of the procurement</li>
+              <li>Estimate of quantities</li>
+              <li>Estimate of value</li>
+              <li>Conclusive position</li>
+            </ol>
+          </div>
+          <ul class="apont" aria-label="Findings of the critical review">
+            <li>The estimate of quantities does not include the calculation basis.</li>
+            <li>There is no justification for why the subject was not split into lots.</li>
+          </ul>
+        </div>
+      </div>
+      <figcaption class="painel-legenda">Public body, process, subject and findings are invented. The actual structure of each document is in the repository.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="p-fatos">
+  <div class="int">
+    <dl class="estagio-lista">
+      <div><dt>Who it is for</dt><dd><p>Staff of procurement offices, planning teams and consultants who prepare the preliminary technical study, terms of reference and the other documents of the process, and who are comfortable with a terminal.</p></dd></div>
+      <div><dt>The problem</dt><dd><p>The preparatory phase requires several documents with a structure defined by law. The preliminary technical study has the elements listed in art. 18, § 1, and the terms of reference are defined in art. 6, XXIII, of Law 14.133/2021. Drafting everything from scratch for each process takes time and produces documents that differ from one another.</p></dd></div>
+      <div><dt>Status</dt><dd><p>Public code under the MIT license. Works as a command-line tool, with no graphical interface. The generated documents are drafts.</p></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="p-listas">
+  <div class="int">
+    <div class="p-listas-grade">
+      <div>
+        <h2>What it does today</h2>
+        <ul class="lista">
+            <li>Generates process documents from a JSON file: demand formalization document, preliminary technical study, terms of reference, tender notice, draft contract and draft price registration minutes</li>
+            <li>Also generates a suggested legal opinion, a response to a challenge and an appeal analysis</li>
+            <li>Identifies the Court of Audit applicable to the public body, according to the state</li>
+            <li>Produces a critical review to the standard of that court, pointing out typical flaws</li>
+            <li>Runs on Python 3.10 or later, with no external dependencies at runtime</li>
+        </ul>
+      </div>
+      <div>
+        <h2>What it does not do yet</h2>
+        <ul class="lista lista-limite">
+            <li>Has no graphical interface: it is used by command line</li>
+            <li>Does not deliver a document ready to sign: every draft requires technical and legal review by the public body</li>
+            <li>Does not process the case or publish anything on a portal</li>
+            <li>Does not look up prices: price research is done separately</li>
+            <li>The quality of the draft depends on the data entered in the input file</li>
+        </ul>
+      </div>
+    </div>
+    <p class="p-base">Legal basis checked against the text published by Planalto: art. 6, XXIII, and art. 18, § 1, of Law 14.133/2021.</p>
+  </div>
+</section>
+
+<section class="secao contato p-acesso" id="acesso">
+  <div class="int contato-caixa">
+    <h2>How to use</h2>
+    <p>The repository is public and includes installation instructions. For questions, or to adapt the templates to the public body's routine, write to us.</p>
+    <div class="p-acesso-links">
+      <a class="botao botao-claro" href="mailto:lslicitacoes22@gmail.com?subject=licitacao-14133">Write to lslicitacoes22@gmail.com</a>
+        <a class="botao botao-fantasma" href="https://leandro2025-oficial.github.io/licitacao-14133/" rel="noopener">Project website</a>
+        <a class="botao botao-fantasma" href="https://github.com/LEANDRO2025-OFICIAL/licitacao-14133" rel="noopener">GitHub repository</a>
+    </div>
+  </div>
+</section>
+
+<section class="p-outros">
+  <div class="int">
+    <p>Other LS AGI Brasil products</p>
+    <ul>
+        <li><a href="ls-licitante.html">LS Licitante</a></li>
+        <li><a href="ciclogov.html">CicloGov</a></li>
+        <li><a href="banco-de-precos.html">Banco de Preços</a></li>
+        <li><a href="jurisbusca.html">JurisBusca</a></li>
+        <li><a href="../index.html#mapa">Solutions map</a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="int rodape-linha">
+    <p><span class="marca marca-rodape">LS AGI <span>Brasil</span></span> Solutions for public bodies and companies.</p>
+    <p class="rodape-nota">Examples and panels on this page use fictitious data.</p>
+  </div>
+</footer>
+</body>
+</html>
