@@ -59,7 +59,7 @@
         <p class="lead">Suíte do órgão público para o ciclo da contratação: planejar o ano, fiscalizar os contratos, responder aos órgãos de controle e guardar prova de cada ato.</p>
       </div>
       <dl class="ficha">
-        <div><dt>Status</dt><dd>Pronto para piloto com órgãos públicos</dd></div>
+        <div><dt>Status</dt><dd>Código pronto para piloto; ainda sem instalação pública</dd></div>
         <div><dt>Dados</dt><dd>Cadastro do próprio órgão e PNCP</dd></div>
         <div><dt>Código</dt><dd>Público, licença MIT, no repositório fiscalize</dd></div>
         <div><dt>Site</dt><dd>Página própria do projeto</dd></div>
@@ -116,7 +116,7 @@
     <dl class="estagio-lista">
       <div><dt>Para quem é</dt><dd><p>Setores de compras e planejamento, gestores e fiscais de contrato e o controle interno de órgãos públicos, em especial os de equipe pequena.</p></dd></div>
       <div><dt>O problema</dt><dd><p>O plano anual fica em planilha, a medição em papel e a resposta ao Tribunal de Contas em pastas separadas. Quando alguém pergunta quem aprovou, quando e com base em quê, o órgão leva dias para reconstituir a história. O plano de contratações anual está previsto no art. 12, VII, da Lei 14.133/2021.</p></dd></div>
-      <div><dt>Status</dt><dd><p>Pronto para piloto. Os módulos Planejamento e Determinações entraram em 09/12/2026 e se somam ao módulo de contratos, que nasceu com o nome Fiscalize. O repositório e o endereço do site mantêm o nome fiscalize; a marca do produto é CicloGov.</p></dd></div>
+      <div><dt>Status</dt><dd><p>Código pronto para piloto, ainda sem instalação pública para visita. Os módulos Planejamento, Determinações, fase preparatória, conciliação com o PNCP e geração do contrato entraram em 09/12/2026 e se somam ao módulo de contratos, que nasceu com o nome Fiscalize. O repositório e o endereço do site mantêm o nome fiscalize; a marca do produto é CicloGov.</p></dd></div>
     </dl>
   </div>
 </section>
@@ -129,6 +129,9 @@
         <ul class="lista">
             <li>Planejamento: plano de contratações anual com matriz de risco por item</li>
             <li>Importação do plano anual que o órgão já publicou no PNCP</li>
+            <li>Fase preparatória em sequência obrigatória: documento de formalização da demanda, pesquisa de preços, estudo técnico preliminar e termo de referência, todos como minuta para conferência e assinatura do responsável</li>
+            <li>Contrato gerado a partir da licitação homologada, com o ciclo inteiro ligado: item do plano, processo, licitação, contrato e medições</li>
+            <li>Conciliação dos contratos do órgão com o PNCP, a partir de planilha, sem gravar nada</li>
             <li>Contratos: cadastro, medições e glosas</li>
             <li>Determinações: acompanhamento do que o TCU, o TCE e a CGU determinaram ou recomendaram</li>
             <li>Trilha de auditoria em que cada registro carrega o código (hash) do anterior</li>
@@ -140,8 +143,10 @@
         <h2>O que ainda não faz</h2>
         <ul class="lista lista-limite">
             <li>Não substitui o sistema contábil e financeiro do órgão</li>
-            <li>Não elabora os documentos da fase preparatória (estudo técnico, termo de referência); para isso existe o gerador licitacao-14133</li>
+            <li>Não assina nada: estudo técnico e termo de referência saem como minuta</li>
+            <li>Licitação por lotes com mais de um vencedor ainda não gera um contrato por lote</li>
             <li>Não faz o envio oficial de dados ao Tribunal de Contas: o dossiê é um documento de apoio</li>
+            <li>Ainda não tem endereço público para visita: a instalação na nuvem está em configuração</li>
             <li>Ainda aguarda os primeiros pilotos em órgãos públicos</li>
         </ul>
       </div>

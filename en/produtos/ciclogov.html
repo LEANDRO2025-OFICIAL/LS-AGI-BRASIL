@@ -59,7 +59,7 @@
         <p class="lead">Suite for public bodies covering the procurement cycle: plan the year, oversee contracts, respond to oversight bodies and keep proof of every act.</p>
       </div>
       <dl class="ficha">
-        <div><dt>Status</dt><dd>Ready for pilot with public bodies</dd></div>
+        <div><dt>Status</dt><dd>Code ready for pilot; no public installation yet</dd></div>
         <div><dt>Data</dt><dd>The public body's own records and PNCP</dd></div>
         <div><dt>Code</dt><dd>Public, MIT license, in the fiscalize repository</dd></div>
         <div><dt>Website</dt><dd>The project's own page</dd></div>
@@ -116,7 +116,7 @@
     <dl class="estagio-lista">
       <div><dt>Who it is for</dt><dd><p>Procurement and planning offices, contract managers and inspectors, and the internal control of public bodies, especially those with small teams.</p></dd></div>
       <div><dt>The problem</dt><dd><p>The annual plan sits in a spreadsheet, measurements on paper and the response to the Court of Audit in separate folders. When someone asks who approved something, when and on what basis, the public body takes days to reconstruct the history. The annual procurement plan is provided for in art. 12, VII, of Law 14.133/2021.</p></dd></div>
-      <div><dt>Status</dt><dd><p>Ready for pilot. The Planning and Determinations modules went in on December 9, 2026 and join the contracts module, which began under the name Fiscalize. The repository and the website address keep the name fiscalize; the product brand is CicloGov.</p></dd></div>
+      <div><dt>Status</dt><dd><p>Code ready for pilot, with no public installation to visit yet. The Planning, Determinations, preparatory phase, PNCP reconciliation and contract generation modules went in on December 9, 2026 and join the contracts module, which began under the name Fiscalize. The repository and the website address keep the name fiscalize; the product brand is CicloGov.</p></dd></div>
     </dl>
   </div>
 </section>
@@ -129,6 +129,9 @@
         <ul class="lista">
             <li>Planning: annual procurement plan with a risk matrix per item</li>
             <li>Import of the annual plan the public body has already published on PNCP</li>
+            <li>Preparatory phase in mandatory order: demand formalization document, price research, preliminary technical study and terms of reference, all as drafts for the responsible official to check and sign</li>
+            <li>Contract generated from the awarded tender, with the whole cycle linked: plan item, process, tender, contract and measurements</li>
+            <li>Reconciliation of the body's contracts with PNCP from a spreadsheet, without saving anything</li>
             <li>Contracts: registration, measurements and deductions (glosas)</li>
             <li>Determinations: tracking of what the TCU, TCE and CGU (Brazil's audit and oversight bodies) determined or recommended</li>
             <li>Audit trail in which each record carries the code (hash) of the previous one</li>
@@ -140,8 +143,10 @@
         <h2>What it does not do yet</h2>
         <ul class="lista lista-limite">
             <li>Does not replace the public body's accounting and financial system</li>
-            <li>Does not prepare the documents of the preparatory phase (preliminary technical study, terms of reference); the licitacao-14133 generator exists for that</li>
+            <li>Signs nothing: the technical study and terms of reference come out as drafts</li>
+            <li>Tenders split into lots with more than one winner do not yet generate one contract per lot</li>
             <li>Does not send official data to the Court of Audit: the dossier is a supporting document</li>
+            <li>No public address to visit yet: the cloud installation is being configured</li>
             <li>Still awaiting the first pilots in public bodies</li>
         </ul>
       </div>
