@@ -22,7 +22,10 @@
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="../assets/produtos.css">
 <script src="../assets/tema.js"></script>
+<script src="../assets/vendor/gsap.min.js" defer></script>
+<script src="../assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="../assets/site.js" defer></script>
+<script src="../assets/movimento.js" defer></script>
 </head>
 <body>
 <a class="pular" href="#conteudo">Skip to content</a>
@@ -50,6 +53,35 @@
 <main id="conteudo">
 
 <section class="abertura">
+<div class="abertura-fundo" aria-hidden="true">
+<svg class="abertura-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760" preserveAspectRatio="xMaxYMid slice" focusable="false">
+<g class="planos">
+<path class="plano-topo" d="M670 190 L1050 85 L1430 190 L1050 295 Z"/>
+<path class="fio plano" pathLength="1" d="M670 190 L1050 85 L1430 190 L1050 295 Z"/>
+<path class="fio plano" pathLength="1" d="M670 320 L1050 215 L1430 320 L1050 425 Z"/>
+<path class="fio plano" pathLength="1" d="M670 450 L1050 345 L1430 450 L1050 555 Z"/>
+<path class="fio plano plano-base" pathLength="1" d="M670 580 L1050 475 L1430 580 L1050 685 Z"/>
+</g><g class="ligas">
+<path class="fio liga" pathLength="1" d="M870 190 V580"/>
+<path class="fio liga" pathLength="1" d="M1050 190 V580"/>
+<path class="fio liga" pathLength="1" d="M1230 190 V580"/>
+<path class="fio liga" pathLength="1" d="M870 190 L1050 138 L1230 190 L1050 242 Z"/>
+<path class="fio liga" pathLength="1" d="M870 450 H1230"/>
+</g><g class="nos">
+<circle class="no" cx="870" cy="190" r="4"/>
+<circle class="no" cx="1050" cy="190" r="4"/>
+<circle class="no" cx="1230" cy="190" r="4"/>
+<circle class="no" cx="870" cy="320" r="4"/>
+<circle class="no" cx="1050" cy="320" r="4"/>
+<circle class="no" cx="1230" cy="320" r="4"/>
+<circle class="no" cx="870" cy="450" r="4"/>
+<circle class="no" cx="1050" cy="450" r="4"/>
+<circle class="no" cx="1230" cy="450" r="4"/>
+<circle class="no" cx="870" cy="580" r="4"/>
+<circle class="no" cx="1050" cy="580" r="4"/>
+<circle class="no" cx="1230" cy="580" r="4"/>
+</g><g class="pulsos"></g></svg>
+</div>
   <div class="int abertura-grade">
     <div class="abertura-texto">
       <p class="sobretitulo">Brazilian software startup for the public sector and for companies</p>

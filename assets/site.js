@@ -61,11 +61,4 @@
     });
   });
   contar();
-
-  var itens = document.querySelectorAll('.revela');
-  if (!('IntersectionObserver' in window)) { itens.forEach(function (el) { el.classList.add('visivel'); }); return; }
-  var obs = new IntersectionObserver(function (entradas) {
-    entradas.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('visivel'); obs.unobserve(en.target); } });
-  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-  itens.forEach(function (el) { obs.observe(el); });
 })();
