@@ -143,7 +143,7 @@ h2 { font-size: clamp(30px, 4vw, 42px); margin-bottom: 18px; }
 .suite-resumo { font-size: 18px; max-width: 40em; color: var(--suave); }
 
 .ciclo { list-style: none; display: grid; gap: 12px; margin: 32px 0 34px; counter-reset: etapa; }
-@media (min-width: 900px) { .ciclo { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 900px) { .ciclo { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); } }
 .ciclo-etapa { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 18px 18px 16px; border-radius: 12px; border: 1px solid rgba(255,255,255,.12); counter-increment: etapa; transition: transform .2s, border-color .2s; }
 .ciclo-etapa:hover { transform: translateY(-3px); border-color: rgba(255,255,255,.3); }
 .ciclo-etapa.pronto { background: rgba(255,255,255,.07); }
