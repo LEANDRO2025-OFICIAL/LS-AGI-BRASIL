@@ -1,0 +1,372 @@
+Pular para o conteúdo
+LS AGI
+Brasil
+Modo escuro
+EN
+Menu
+Plataforma
+Produtos
+Demonstrações
+Mapa de soluções
+Onde estamos
+Fundador
+Falar conosco
+Startup brasileira de software para o setor público e para empresas
+Software para os dois lados da contratação pública, cada lado com o seu produto.
+A LS AGI Brasil faz software que transforma obrigação legal e dado público em rotina de trabalho com prova do que foi feito. O LS Licitante é da empresa que disputa licitações. O CicloGov é do órgão público que compra. Os dois não se misturam: cada um tem acesso, banco de dados e contrato próprios. Começamos pela contratação pública, onde o fundador trabalha há anos, e o mapa segue para controle, jurídico e gestão de empresas.
+Pedir uma demonstração
+Ver os produtos
+LS Licitante, alerta do dia
+Aquisição de material de limpeza para unidades escolares
+Órgão
+Prefeitura de Município Exemplo
+Propostas até
+em 11 dias úteis
+Aderência ao seu ramo
+alta
+Certidão municipal vence antes da sessão. Renove até 14/01.
+CicloGov, medição nº 4
+Medido
+R$ 182.400,00
+Glosa
+R$ 6.120,00
+A pagar
+R$ 176.280,00
+Aprovada pela fiscal do contrato. Registro encadeado na trilha de auditoria.
+Exemplo ilustrativo. Órgão, valores e datas são fictícios.
+100
+dores de órgãos públicos e grandes empresas mapeadas e avaliadas
+54
+delas com solução em software considerada viável
+2
+suítes já em código: CicloGov e LS Licitante
+3
+repositórios de produto com código público no GitHub
+Fonte das duas primeiras: análise interna da LS AGI Brasil, novembro de 2026.
+Muita obrigação, pouca ferramenta. Começamos onde a dor é maior.
+Com a Lei 14.133/2021, União, estados e os 5.570 municípios brasileiros passaram a seguir o mesmo rito: planejar, pesquisar preços, licitar, fiscalizar e registrar tudo no Portal Nacional de Contratações Públicas. São mais documentos e mais controles, e muitos setores de compras trabalham com equipe pequena, planilhas soltas e pastas físicas.
+Do outro lado do balcão, a empresa que vende ao governo precisa acompanhar editais espalhados por milhares de órgãos, manter certidões em dia e responder a prazos curtos. Quem não tem equipe dedicada perde a licitação antes de começar.
+O mesmo padrão aparece em controle interno, prestação de contas, jurídico, compliance e gestão de terceiros nas empresas: regra complexa, dado espalhado e pouca prova do que foi feito. Os dados para resolver boa parte disso já são públicos. Falta transformá-los em rotina de trabalho.
+Uma base comum, várias soluções em cima dela
+Cada nova solução não começa do zero. Todas usam a mesma base: conexão com fontes oficiais, motor de regras amarrado ao texto da lei, trilha de auditoria e separação de dados por cliente. É isso que permite crescer em número de soluções sem perder qualidade.
+Quem usa
+Prefeituras e câmaras
+Controle interno
+Empresas que vendem ao governo
+Jurídico e compliance
+Empresas privadas
+Suítes e soluções
+CicloGov
+LS Licitante
+Jurídico
+Compliance e terceiros
+Novas soluções do mapa
+Base comum
+Motor de regras com artigo de lei
+Trilha de auditoria encadeada
+Isolamento por cliente
+IA com revisão humana
+Fontes oficiais
+PNCP
+Compras.gov.br dados abertos
+Portal da Transparência
+DataJud
+Legislação no Planalto
+Produtos que já funcionam
+Cinco produtos têm código rodando hoje, cada um com uma função e um público. Cada página diz o que o produto faz, o que ainda não faz, o estágio em que está e como ter acesso.
+LS Licitante
+O sistema da empresa licitante, da licitação encontrada à proposta pronta: busca no PNCP, auditoria de edital, proposta com preço por item, habilitação, peças e prazos.
+Só para empresas que vendem ao governo
+em produção, por convite
+CicloGov
+A suíte do órgão para o ciclo da contratação: plano anual, minutas da fase preparatória, contrato, fiscalização e resposta ao controle, com trilha de auditoria.
+Só para órgãos públicos
+pronto para piloto, código público
+Banco de Preços LS
+Pesquisa de preços para estimar o valor da contratação, com dados do PNCP e do Compras.gov.br, mediana e descarte de valores discrepantes.
+Para o setor de compras do órgão
+demonstração por convite
+licitacao-14133
+Ferramenta de linha de comando que gera minutas da fase preparatória (ETP, TR e outras) a partir de dados estruturados e faz análise crítica dos documentos.
+Para quem redige o processo no órgão
+código público
+JurisBusca
+Pesquisa de jurisprudência com leitura do acórdão por seções e consulta ao DataJud.
+Para advocacia e procuradorias
+em desenvolvimento, base de demonstração
+"Em produção" quer dizer sistema no ar com usuários convidados. "Código público" quer dizer que o repositório pode ser lido e auditado no GitHub.
+Em operação: as duas suítes que já existem em código
+A contratação pública tem dois lados, com rotinas, regras de compra e riscos diferentes. Por isso cada lado tem sua suíte, com acesso, banco de dados e contratação próprios. São as primeiras construídas sobre a base comum.
+Para prefeituras, câmaras, autarquias e consórcios
+CicloGov
+O ciclo da contratação do órgão em um só lugar, do plano anual à prestação de contas, com cada ato registrado de forma que o controle interno e o Tribunal de Contas possam conferir depois.
+Planejar
+Plano de contratações anual com matriz de risco e importação do plano publicado no PNCP
+pronto para piloto
+Preparar
+Demanda, pesquisa de preços, estudo técnico preliminar, termo de referência e edital, como minuta
+pronto para piloto
+Fiscalizar
+Contratos, medições, glosas, recebimentos, ocorrências e evidências
+pronto para piloto
+Provar
+Trilha de auditoria encadeada e dossiê do contrato em PDF
+pronto para piloto
+Responder
+Determinações do TCU, do TCE e da CGU acompanhadas com prazo, responsável e evidência
+pronto para piloto
+Tela real do módulo de contratos, que nasceu como Fiscalize e hoje faz parte do CicloGov. Órgão, pessoas e valores são fictícios.
+Página do CicloGov: o que faz, limites e acesso
+Para empresas que vendem ao governo
+LS Licitante
+O sistema da empresa que disputa licitações, fase por fase da Lei 14.133: encontra a licitação, lê o edital, monta a proposta, organiza a habilitação, prepara as peças e cobra os prazos.
+em produção, acesso por convite
+Busca de licitações do PNCP com filtros e recomendações por ramo da empresa
+Alertas, calendário, funil de acompanhamento e radar de prazos
+Proposta: preço por item, faixa de preços homologados, alertas de exequibilidade e de preço acima do estimado, planilhas de custos e proposta comercial em Word
+Auditoria de edital pela Lei 14.133, a partir do PDF publicado, de arquivo enviado ou de texto colado
+Checklist de habilitação: documentos pedidos no edital conferidos com o cofre da empresa na data da sessão
+Esclarecimento, impugnação, recurso e contrarrazões com prazo calculado, além de reequilíbrio e defesa em processo de sanção, para revisão de quem assina
+Análise de concorrente pelo CNPJ, com dados públicos
+Certidões, documentos, declarações e contratos em um só lugar
+ainda não
+Outros portais de compras além do PNCP
+Envio real de lances: o robô faz só simulação e ensaio da disputa
+Envio da proposta ao portal: o documento sai em Word e a empresa registra no portal
+Cadastro aberto ao público
+Página do LS Licitante: o que faz, limites e acesso
+·
+Veja os módulos por dentro
+Mapa de soluções
+Este é o roadmap da LS AGI Brasil, mostrado do jeito que ele está. Cada solução tem um selo: no ar, pronto para piloto, código público, demonstração por convite, em construção, em teste ou no mapa. As que já têm página de produto levam link no nome. "No mapa" quer dizer dor estudada e solução desenhada, ainda sem código. "Híbrida" quer dizer que a solução combina software com equipamento simples ou trabalho de especialista. A ordem de construção segue um critério simples: a próxima solução começa quando a anterior tiver clientes usando.
+Todas
+Órgão público
+Quem vende ao governo
+Jurídico
+Empresas privadas
+Busca e alertas de licitações
+Editais abertos no PNCP com aderência ao ramo da empresa
+no ar
+Checklist de habilitação
+Documentos do edital conferidos com o cofre da empresa na data da sessão
+no ar
+Certidões e documentos
+Aviso antes do vencimento que derruba a habilitação
+no ar
+Concorrentes pelo CNPJ
+Dados públicos de quem disputa o mesmo mercado, só pessoa jurídica
+no ar
+Fiscalização de contratos
+Medições, glosas, evidências e dossiê do contrato
+pronto para piloto
+Auditoria de editais
+Falhas do edital apontadas pela Lei 14.133, para conferência
+no ar
+Impugnação a partir da licitação
+Rascunho de impugnação ou pedido de esclarecimento, para revisão de quem assina
+no ar
+Calculadora de exequibilidade
+Preço por item com alerta quando fica muito abaixo do estimado
+no ar
+Radar de prazos
+As disputas acompanhadas, ordenadas pelo prazo que vence primeiro
+no ar
+Proposta comercial
+Itens do edital, preço por item e documento em Word para revisão
+no ar
+Planilha de custos de mão de obra
+Composição de custos por posto de trabalho
+no ar
+Planejamento de contratações
+Plano de contratações anual com matriz de risco e importação do plano publicado no PNCP
+pronto para piloto
+Pesquisa de preços
+Cesta de preços com dados do PNCP e do Compras.gov.br, mediana e descarte de valores discrepantes
+demonstração por convite
+Risco de inexecução do plano anual
+Alertas por etapa e relatório de risco do plano de contratações
+em construção
+Monitor de determinações
+Recomendações de TCE, TCU e CGU com prazo, responsável e prova
+pronto para piloto
+Conferência com o PNCP
+Compara o que o órgão publicou com o próprio cadastro
+pronto para piloto
+Fase preparatória
+Demanda, pesquisa de preços, estudo técnico e termo de referência em sequência, como minuta
+pronto para piloto
+Erros de envio ao Tribunal de Contas
+Explica as mensagens de inconsistência do e-Sfinge e o que corrigir
+em construção
+Pesquisa de jurisprudência
+Busca e leitura de acórdãos, sem inventar precedente. Base de demonstração fictícia
+em construção, código público
+Gerador de minutas da Lei 14.133
+Documentos do processo gerados a partir de dados estruturados, por linha de comando
+código público
+Verificador de citações
+Confere se o acórdão citado numa peça existe e diz o que se afirma
+em construção
+Prestação de contas de transferências
+Conferência antes do envio ao concedente
+no mapa
+Auditor de portal da transparência
+Checagem periódica dos critérios exigidos, com evidência
+no mapa
+Transparência de emendas
+Rastreia a publicação da origem ao destino do recurso
+no mapa
+Gestão de riscos e conflito de interesses
+Riscos ligados a controles e declarações com histórico
+no mapa
+Credenciamento e chamamento público
+Inscrição, habilitação e rodízio de credenciados
+no mapa
+Agricultura familiar na merenda
+Chamada pública, entrega e prestação de contas do PNAE
+no mapa
+Tarja de dados pessoais em respostas da LAI
+Tarja irreversível com registro do que foi ocultado
+no mapa
+Reequilíbrio pela reforma tributária
+Recalcula contratos públicos na transição para CBS e IBS
+no mapa
+Integridade de terceiros
+Triagem de fornecedores e parceiros com sanções e dados públicos
+no mapa
+Governança do uso de IA
+Inventário dos usos de IA na empresa, triagem e aprovação
+no mapa
+Riscos psicossociais da NR-1
+Evidências e plano de ação por unidade para o programa de riscos
+no mapa
+Igualdade salarial
+Diferenças por cargo antes do relatório ao Ministério do Trabalho
+no mapa
+Provisões e contencioso
+Carteira tributária e trabalhista com prazos e cenários de desembolso
+no mapa
+Transferência internacional de dados
+Inventário por fornecedor para a LGPD
+no mapa
+Acessibilidade digital
+Testes recorrentes com evidência guardada
+no mapa
+Saneamento de patrimônio e estoque
+App de contagem com etiqueta QR e conciliação com o saldo contábil
+no mapa, híbrida
+Matriz de responsabilidades do contrato
+Cláusulas viram matriz de obrigações e checklist de evidências
+no mapa, híbrida
+Laboratório de contratação
+Simulação de processos com correção do termo de referência, para turmas de servidores
+no mapa, híbrida
+Passagem de função
+Entrevista com quem sai vira manual testado para quem chega
+no mapa, híbrida
+Base cadastral da previdência própria
+Validação e limpeza da base, com atuário parceiro
+no mapa, híbrida
+Precatórios e orçamento
+Confere a lista do tribunal com a contabilidade e os pagamentos
+no mapa, híbrida
+Fila de exceções entre áreas
+Um fluxo entre sistemas com as divergências tratadas em fila
+no mapa, híbrida
+Apuração de ganho
+Cálculo do resultado de um projeto contra uma linha de base pactuada
+no mapa, híbrida
+Qualidade de IA em produção
+Testes automáticos de erro e custo a cada versão
+no mapa, híbrida
+Revisão de acessos privilegiados
+Coleta e comparação mensal de acessos, com evidência
+no mapa, híbrida
+Dossiê de caixa por unidade
+Caixa e capital consolidados por unidade para a diretoria
+no mapa, híbrida
+Projetos duplicados
+Cruzamento da carteira de projetos da empresa
+no mapa, híbrida
+Simulação de remuneração variável
+Regras de bônus testadas sobre o histórico antes de valer
+no mapa, híbrida
+Teste de capacidade
+Simulação antes de abrir uma nova unidade
+no mapa, híbrida
+Ativos ociosos
+Análise de paradas de máquina com sensor instalado
+no mapa, híbrida
+Créditos de geração distribuída
+Confere a compensação de energia solar nas faturas
+no mapa, híbrida
+Também oferecemos, como serviço, a modernização de sistemas antigos com IA, para órgãos e empresas.
+Como trabalhamos
+Dado oficial na entrada
+As suítes leem fontes públicas pelas interfaces abertas: Portal Nacional de Contratações Públicas, dados abertos do Compras.gov.br e bases oficiais de legislação. Não usamos acesso não autorizado a sistemas de terceiros.
+Prova na saída
+Cada ação relevante fica registrada com autor, data e um código que encadeia o registro ao anterior. Se alguém alterar o histórico, a cadeia denuncia.
+A pessoa decide
+Onde há inteligência artificial, ela organiza e redige. Quem aprova, assina e responde é o servidor ou o licitante. O que não puder ser confirmado em fonte oficial sai marcado como "a conferir".
+Cada cliente no seu espaço
+Os dados de um órgão ou de uma empresa ficam separados dos demais, com permissões por papel e segurança revisada antes de cada publicação.
+Onde estamos, sem enfeite
+A LS AGI Brasil é uma empresa em estágio inicial. Preferimos mostrar o estado real de cada parte do que prometer o que ainda não existe.
+LS Licitante
+Em produção, com acesso por convite. Em 09/12/2026 entraram a auditoria de edital, a calculadora de exequibilidade, a impugnação a partir da licitação, a análise de concorrente por CNPJ, o radar de prazos e o checklist de habilitação.
+Ver a página do produto
+.
+CicloGov
+Contratos, Planejamento (plano anual com matriz de risco), Determinações, fase preparatória e conferência com o PNCP com código pronto para piloto; ainda sem instalação pública para visita.
+Ver a página do produto
+.
+Banco de Preços LS
+Funciona em ambiente privado, sem demonstração pública.
+Ver a página do produto
+.
+Código público
+Partes do trabalho estão publicadas no GitHub para quem quiser auditar:
+CicloGov
+,
+pesquisa de jurisprudência
+e
+gerador de minutas da Lei 14.133
+. O LS Licitante é produto comercial e tem todo o código privado.
+Mapa de soluções
+Dores estudadas e soluções desenhadas, que entram em construção na ordem em que houver clientes para elas.
+Próximo passo
+Pilotos acompanhados de perto, com órgãos e empresas que queiram usar o sistema na rotina e dizer o que falta.
+R$ 69,1 mi
+de relevância na área pública, em 39 processos licitatórios do acervo
+R$ 72,6 mi
+em arremates na área privada, em 54 contratos
+Valores levantados pelo fundador. O detalhamento é apresentado em reunião.
+Feito por quem vive licitação dos dois lados
+A LS AGI Brasil foi fundada por Leandro Santos, especialista em contratação pública, com nove anos de atuação na área. Ele conduziu e instruiu processos licitatórios de grande porte do lado da administração e acompanha empresas na disputa e na execução de contratos. Os produtos nascem dessa prática: cada função responde a um problema que apareceu em processo real.
+Na administração pública
+Funções de pregoeiro, agente de contratação, presidente de comissão de licitação e coordenador de compras e cotações. Contratações e suprimento na esfera federal, em unidade militar de suprimento, e depois em prefeituras e consórcios intermunicipais, com certames consorciados de grande porte, como gestão de frota e usina de asfalto. Elaboração de estudos técnicos preliminares, termos de referência e editais.
+Ao lado das empresas
+Montagem de propostas e documentos de habilitação, recursos e impugnações, e acompanhamento de contratos: aditivo, reajuste e reequilíbrio econômico-financeiro.
+Ensino
+Palestrante e coordenador técnico do 1º Congresso de Inovação e Transparência, em 2025, com o tema estudo técnico preliminar e termo de referência.
+Formação
+Graduação em Gestão Pública e Processos Gerenciais. Pós-graduação em Direito Público Licitatório (Faculdade Focus) e em Contabilidade, Auditoria e Gestão Tributária (Faculdade Estratego). Estágio em Aquisições, Licitações e Contratos (IEFEx, Exército Brasileiro) e Formação de Pregoeiros e Operadores de Pregão (ENAP). Mestrado em Gestão Pública e Liderança, com especialização em Ciências Políticas, e pós-graduação em Compliance, em andamento.
+O que construiu
+O
+LS Licitante
+, em produção com acesso por convite; o
+CicloGov
+, pronto para piloto; e as ferramentas públicas
+licitacao-14133
+e
+JurisBusca
+.
+Assessoria para empresas licitantes
+Portfólio para órgãos públicos
+Quer ver funcionando?
+Mostramos as soluções em uma conversa curta, com dados fictícios ou com um caso do seu órgão ou da sua empresa. Também estamos conversando com quem queira participar dos pilotos ou investir.
+Escrever para lslicitacoes22@gmail.com
+LS AGI
+Brasil
+Soluções para órgãos públicos e empresas.
+Exemplos e telas desta página usam dados fictícios.

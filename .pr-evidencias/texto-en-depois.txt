@@ -1,0 +1,371 @@
+Skip to content
+LS AGI
+Brasil
+Dark mode
+PT
+Menu
+Platform
+Products
+Walkthroughs
+Solutions map
+Where we are
+Founder
+Contact us
+Brazilian software startup for the public sector and for companies
+Software for both sides of public procurement, each side with its own product.
+LS AGI Brasil builds software that turns legal obligations and public data into daily work with proof of what was done. LS Licitante belongs to the company that bids. CicloGov belongs to the public body that buys. The two never mix: each has its own access, database and contract. We start with public procurement, where the founder has worked for years, and the roadmap moves on to oversight, legal and business management.
+Request a demonstration
+See the products
+LS Licitante, daily alert
+Purchase of cleaning supplies for school units
+Public body
+Example Municipality City Hall
+Proposals due
+in 11 business days
+Fit with your line of business
+high
+Municipal certificate expires before the session. Renew by January 14.
+CicloGov, measurement no. 4
+Measured
+R$ 182,400.00
+Deduction (glosa)
+R$ 6,120.00
+Payable
+R$ 176,280.00
+Approved by the contract inspector. Record chained into the audit trail.
+Illustrative example. The public body, amounts and dates are fictitious.
+100
+pain points of public bodies and large companies mapped and assessed
+54
+of them with a software solution considered viable
+2
+suites already in code: CicloGov and LS Licitante
+3
+product repositories with public code on GitHub
+Source for the first two: internal analysis by LS AGI Brasil, November 2026.
+Many obligations, few tools. We start where the pain is greatest.
+With Law 14.133/2021, the federal government, the states and Brazil's 5,570 municipalities began to follow the same procedure: plan, research prices, run the tender, oversee the contract and record everything in the National Public Procurement Portal (PNCP). That means more documents and more controls, and many procurement offices work with small teams, loose spreadsheets and physical folders.
+On the other side of the counter, a company that sells to government has to follow tender notices spread across thousands of public bodies, keep certificates up to date and meet short deadlines. Without a dedicated team, it loses the tender before it starts.
+The same pattern appears in internal control, accountability reporting, legal, compliance and third-party management in companies: complex rules, scattered data and little proof of what was done. The data to solve a good part of this is already public. What is missing is turning it into a working routine.
+A common base, several solutions built on top of it
+Each new solution does not start from scratch. All of them use the same base: connection to official sources, a rules engine tied to the text of the law, an audit trail and separation of data by client. This is what allows the number of solutions to grow without losing quality.
+Who uses it
+City halls and municipal councils
+Internal control
+Companies that sell to government
+Legal and compliance
+Private companies
+Suites and solutions
+CicloGov
+LS Licitante
+Legal
+Compliance and third parties
+New solutions from the map
+Common base
+Rules engine linked to the article of law
+Chained audit trail
+Isolation per client
+AI with human review
+Official sources
+PNCP
+Compras.gov.br open data
+Transparency Portal
+DataJud
+Legislation on the Planalto portal
+Products that already work
+Five products have code running today. Each has a page covering what it does, what it does not do yet, the stage it is at and how to get access.
+LS Licitante
+The bidding company\'s system, from finding the tender to a ready proposal: PNCP search, notice audit, per-item pricing, qualification, filings and deadlines.
+Only for companies that sell to government
+in production, invite-only
+CicloGov
+The public body\'s suite for the procurement cycle: annual plan, preparation-stage drafts, contract, oversight and responses to auditors, with an audit trail.
+Only for public bodies
+ready for pilot, public code
+Banco de Preços LS (Price Database)
+Price research with data from PNCP and Compras.gov.br, median and exclusion of outlier values.
+For the public body's procurement office
+invite-only demonstration
+licitacao-14133
+Command-line tool that generates procurement file drafts (preliminary technical study, terms of reference and others) and runs a critical review to the standard of the Court of Audit.
+For those who draft the documents of the procurement process
+public code
+JurisBusca
+Case law search with reading of the ruling by sections and queries to DataJud.
+For law firms and public attorneys' offices
+in development, demonstration database
+"In production" means a live system with invited users. "Public code" means the repository can be read and audited on GitHub.
+In operation: the two suites that already exist in code
+Public procurement has two sides, with different routines, purchasing rules and risks. That is why each side has its own suite, with its own access, database and contracting. They are the first built on the common base.
+For city halls, municipal councils, autonomous agencies and consortia
+CicloGov
+The public body's procurement cycle in one place, from the annual plan to accountability reporting, with every act recorded so that internal control and the Court of Audit can check it later.
+Plan
+Annual procurement plan with risk matrix and import of the plan published on PNCP
+ready for pilot
+Prepare
+Demand, price research, preliminary technical study, terms of reference and notice, as drafts
+ready for pilot
+Oversee
+Contracts, measurements, deductions, receipts, incidents and evidence
+ready for pilot
+Prove
+Chained audit trail and contract dossier in PDF
+ready for pilot
+Respond
+Determinations from the TCU, TCE and CGU (Brazil's audit and oversight bodies) tracked with deadline, owner and evidence
+ready for pilot
+Real screen of the contracts module, which began as Fiscalize and is now part of CicloGov. The public body, people and amounts are fictitious.
+CicloGov page: what it does, its limits and access
+For companies that sell to government
+LS Licitante
+The system of the company that bids, stage by stage under Law 14.133: finds the tender, reads the notice, builds the proposal, keeps qualification in order, drafts filings and tracks deadlines.
+in production, invite-only access
+Search of PNCP tenders with filters and recommendations by the company's line of business
+Alerts, calendar, tracking funnel and deadline radar
+Proposal: per-item price, range of awarded prices, feasibility and above-estimate warnings, cost sheets and a commercial proposal in Word
+Tender notice audit under Law 14.133/2021, from the published PDF, an uploaded file or pasted text
+Qualification checklist: documents required by the notice matched against the company vault on the session date
+Clarification, challenge, appeal and response with the deadline calculated, plus rebalancing and sanction defence, for review by whoever signs
+Competitor analysis by CNPJ (company tax ID), with public data
+Certificates, documents, declarations and contracts in one place
+not yet
+Purchasing portals other than PNCP
+Actual bid submission: the bot does simulation and rehearsal only
+Sending the proposal to the portal: the document comes out in Word and the company files it
+Open public sign-up
+LS Licitante page: what it does, its limits and access
+·
+See the modules from the inside
+Solutions map
+This is the LS AGI Brasil roadmap, shown as it stands. Each solution has a label: live, ready for pilot, public code, invite-only demonstration, in development, in testing or on the roadmap. Those that already have a product page link from the name. "On the roadmap" means the pain point has been studied and the solution designed, but there is no code yet. "Hybrid" means the solution combines software with simple equipment or specialist work. The build order follows a simple rule: the next solution starts when the previous one has clients using it.
+All
+Public body
+Those who sell to government
+Legal
+Private companies
+Tender search and alerts
+Open tender notices on PNCP matched to the company's line of business
+live
+Qualification checklist
+Documents required by the notice matched against the company vault on the session date
+live
+Certificates and documents
+Warning before the expiry that would disqualify the bidder
+live
+Competitors by CNPJ
+Public data on those competing in the same market, legal entities only
+live
+Contract oversight
+Measurements, deductions, evidence and contract dossier
+ready for pilot
+Tender notice audit
+Flaws in the tender notice pointed out under Law 14.133/2021, for checking
+live
+Challenge generated from the tender
+Draft challenge or clarification request, for review by whoever signs
+live
+Feasibility calculator
+Price per item with an alert when it falls far below the estimate
+live
+Deadline radar
+The tenders being followed, sorted by the deadline that expires first
+live
+Commercial proposal
+Notice items, per-item price and a Word document for review
+live
+Labor cost spreadsheet
+Cost build-up per work post
+live
+Procurement planning
+Annual procurement plan with risk matrix and import of the plan published on PNCP
+ready for pilot
+Price research
+Price basket with data from PNCP and Compras.gov.br, median and exclusion of outlier values
+invite-only demonstration
+Risk of non-execution of the annual plan
+Alerts by stage and risk report for the procurement plan
+in development
+Determinations monitor
+Recommendations from the TCE, TCU and CGU with deadline, owner and proof
+ready for pilot
+Check against PNCP
+Compares what the public body published with its own records
+ready for pilot
+Preparatory phase
+Demand, price research, technical study and terms of reference in sequence, as drafts
+ready for pilot
+Submission errors to the Court of Audit
+Explains the e-Sfinge inconsistency messages and what to fix
+in development
+Case law search
+Search and reading of rulings, without inventing precedent. Fictitious demonstration database
+in development, public code
+Law 14.133/2021 draft generator
+Process documents generated from structured data, by command line
+public code
+Citation checker
+Checks that the ruling cited in a filing exists and says what is claimed
+in development
+Accountability for transfers
+Check before submission to the granting body
+on the roadmap
+Transparency portal auditor
+Periodic check of the required criteria, with evidence
+on the roadmap
+Transparency of parliamentary amendments
+Tracks publication from the origin to the destination of the funds
+on the roadmap
+Risk management and conflict of interest
+Risks tied to controls and declarations, with history
+on the roadmap
+Accreditation and public calls
+Registration, qualification and rotation of accredited providers
+on the roadmap
+Family farming in school meals
+Public call, delivery and accountability reporting for PNAE (National School Feeding Program)
+on the roadmap
+Personal data redaction in LAI (access to information) responses
+Irreversible redaction with a record of what was hidden
+on the roadmap
+Rebalancing for the tax reform
+Recalculates public contracts in the transition to CBS and IBS
+on the roadmap
+Third-party integrity
+Screening of suppliers and partners against sanctions and public data
+on the roadmap
+AI use governance
+Inventory of AI uses in the company, screening and approval
+on the roadmap
+Psychosocial risks under NR-1
+Evidence and action plan per unit for the risk program
+on the roadmap
+Pay equity
+Differences by position before the report to the Ministry of Labor
+on the roadmap
+Provisions and litigation
+Tax and labor portfolio with deadlines and disbursement scenarios
+on the roadmap
+International data transfer
+Inventory per supplier for LGPD
+on the roadmap
+Digital accessibility
+Recurring tests with evidence kept
+on the roadmap
+Clean-up of assets and inventory
+Counting app with QR tag and reconciliation with the accounting balance
+on the roadmap, hybrid
+Contract responsibility matrix
+Clauses become an obligations matrix and an evidence checklist
+on the roadmap, hybrid
+Procurement lab
+Process simulation with correction of the terms of reference, for groups of civil servants
+on the roadmap, hybrid
+Role handover
+An interview with the person leaving becomes a tested manual for the person arriving
+on the roadmap, hybrid
+Registry database of the own pension scheme
+Validation and cleaning of the database, with a partner actuary
+on the roadmap, hybrid
+Court-ordered payments (precatórios) and budget
+Checks the court's list against accounting and payments
+on the roadmap, hybrid
+Exceptions queue between departments
+A flow between systems with discrepancies handled in a queue
+on the roadmap, hybrid
+Gain calculation
+Calculation of a project's result against an agreed baseline
+on the roadmap, hybrid
+AI quality in production
+Automatic tests for error and cost with each version
+on the roadmap, hybrid
+Privileged access review
+Monthly collection and comparison of access, with evidence
+on the roadmap, hybrid
+Cash dossier per unit
+Cash and capital consolidated by unit for the board
+on the roadmap, hybrid
+Duplicate projects
+Cross-check of the company's project portfolio
+on the roadmap, hybrid
+Variable pay simulation
+Bonus rules tested on historical data before taking effect
+on the roadmap, hybrid
+Capacity test
+Simulation before opening a new unit
+on the roadmap, hybrid
+Idle assets
+Analysis of machine stoppages with an installed sensor
+on the roadmap, hybrid
+Distributed generation credits
+Checks solar energy compensation on bills
+on the roadmap, hybrid
+We also offer, as a service, the modernization of legacy systems with AI, for public bodies and companies.
+How we work
+Official data in
+The suites read public sources through open interfaces: the National Public Procurement Portal, Compras.gov.br open data and official legislation databases. We do not use unauthorized access to third-party systems.
+Proof out
+Each relevant action is recorded with author, date and a code that chains the record to the previous one. If anyone alters the history, the chain exposes it.
+The person decides
+Where there is artificial intelligence, it organizes and drafts. The civil servant or bidder is the one who approves, signs and answers for the result. Anything that cannot be confirmed in an official source is marked "to be checked".
+Each client in its own space
+The data of a public body or a company is kept separate from the others, with role-based permissions and security reviewed before each release.
+Where we are, without embellishment
+LS AGI Brasil is an early-stage company. We prefer to show the real state of each part rather than promise what does not exist yet.
+LS Licitante
+In production, with invite-only access. On December 9, 2026, the tender notice audit, the feasibility calculator, the challenge generated from the tender, the competitor analysis by CNPJ, the deadline radar and the qualification checklist went in.
+See the product page
+.
+CicloGov
+Contracts, Planning (annual plan with risk matrix), Determinations, preparatory phase and PNCP check, with code ready for pilot; no public installation to visit yet.
+See the product page
+.
+Banco de Preços LS
+Works in a private environment, with no public demonstration.
+See the product page
+.
+Public code
+Parts of the work are published on GitHub for anyone who wants to audit them:
+CicloGov
+,
+case law search
+and
+Law 14.133/2021 draft generator
+. LS Licitante is a commercial product and all of its code is private.
+Solutions map
+Pain points studied and solutions designed, which enter development in the order in which there are clients for them.
+Next step
+Closely supported pilots with public bodies and companies that want to use the system in their daily work and tell us what is missing.
+R$ 69.1 million
+of relevance in the public sector, across 39 tender processes in the portfolio
+R$ 72.6 million
+in winning bids in the private sector, across 54 contracts
+Figures compiled by the founder. The detail is presented in a meeting.
+Made by someone who lives procurement from both sides
+LS AGI Brasil was founded by Leandro Santos, a public procurement specialist with nine years in the field. He has run and prepared large tender processes on the government side and supports companies in bidding and in contract execution. The products come from that practice: each function answers a problem that came up in a real process.
+In public administration
+Roles as procurement auctioneer (pregoeiro), procurement officer, chair of a tender committee and purchasing and quotations coordinator. Procurement and supply at the federal level, in a military supply unit, and later in city halls and intermunicipal consortia, with large joint tenders such as fleet management and an asphalt plant. Preparation of preliminary technical studies, terms of reference and tender notices.
+Alongside companies
+Assembling proposals and qualification documents, appeals and challenges, and contract follow-up: amendments, price adjustments and economic-financial rebalancing.
+Teaching
+Speaker and technical coordinator of the 1st Congress on Innovation and Transparency, in 2025, on the topic of the preliminary technical study and terms of reference.
+Education
+Undergraduate degree in Public Management and Management Processes. Postgraduate studies in Public Procurement Law (Faculdade Focus) and in Accounting, Auditing and Tax Management (Faculdade Estratego). Internship in Acquisitions, Tenders and Contracts (IEFEx, Brazilian Army) and training for Pregoeiros and Auction Operators (ENAP). Master's in Public Management and Leadership, with a specialization in Political Science, and postgraduate studies in Compliance, both in progress.
+What he built
+LS Licitante
+, in production with invite-only access;
+CicloGov
+, ready for pilot; and the public tools
+licitacao-14133
+and
+JurisBusca
+.
+Advisory for bidding companies
+Portfolio for public bodies
+Want to see it working?
+We show the solutions in a short conversation, with fictitious data or with a case from your public body or your company. We are also talking to those who want to take part in the pilots or invest.
+Write to lslicitacoes22@gmail.com
+LS AGI
+Brasil
+Solutions for public bodies and companies.
+Examples and screens on this page use fictitious data.
