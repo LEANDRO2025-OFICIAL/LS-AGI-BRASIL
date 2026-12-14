@@ -23,11 +23,10 @@
 <link rel="stylesheet" href="assets/produtos.css">
 <script src="assets/tema.js"></script>
 <script src="assets/vendor/gsap.min.js" defer></script>
-<script src="assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="assets/site.js" defer></script>
 <script src="assets/movimento.js" defer></script>
 </head>
-<body>
+<body class="inicio">
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
 <header class="topo" id="topo">
@@ -53,40 +52,11 @@
 <main id="conteudo">
 
 <section class="abertura">
-<div class="abertura-fundo" aria-hidden="true">
-<svg class="abertura-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760" preserveAspectRatio="xMaxYMid slice" focusable="false">
-<g class="planos">
-<path class="plano-topo" d="M670 190 L1050 85 L1430 190 L1050 295 Z"/>
-<path class="fio plano" pathLength="1" d="M670 190 L1050 85 L1430 190 L1050 295 Z"/>
-<path class="fio plano" pathLength="1" d="M670 320 L1050 215 L1430 320 L1050 425 Z"/>
-<path class="fio plano" pathLength="1" d="M670 450 L1050 345 L1430 450 L1050 555 Z"/>
-<path class="fio plano plano-base" pathLength="1" d="M670 580 L1050 475 L1430 580 L1050 685 Z"/>
-</g><g class="ligas">
-<path class="fio liga" pathLength="1" d="M870 190 V580"/>
-<path class="fio liga" pathLength="1" d="M1050 190 V580"/>
-<path class="fio liga" pathLength="1" d="M1230 190 V580"/>
-<path class="fio liga" pathLength="1" d="M870 190 L1050 138 L1230 190 L1050 242 Z"/>
-<path class="fio liga" pathLength="1" d="M870 450 H1230"/>
-</g><g class="nos">
-<circle class="no" cx="870" cy="190" r="4"/>
-<circle class="no" cx="1050" cy="190" r="4"/>
-<circle class="no" cx="1230" cy="190" r="4"/>
-<circle class="no" cx="870" cy="320" r="4"/>
-<circle class="no" cx="1050" cy="320" r="4"/>
-<circle class="no" cx="1230" cy="320" r="4"/>
-<circle class="no" cx="870" cy="450" r="4"/>
-<circle class="no" cx="1050" cy="450" r="4"/>
-<circle class="no" cx="1230" cy="450" r="4"/>
-<circle class="no" cx="870" cy="580" r="4"/>
-<circle class="no" cx="1050" cy="580" r="4"/>
-<circle class="no" cx="1230" cy="580" r="4"/>
-</g><g class="pulsos"></g></svg>
-</div>
   <div class="int abertura-grade">
     <div class="abertura-texto">
       <p class="sobretitulo">Startup brasileira de software para o setor público e para empresas</p>
       <h1>Software para os dois lados da contratação pública, cada lado com o seu produto.</h1>
-      <p class="lead">A LS AGI Brasil faz software que transforma obrigação legal e dado público em rotina de trabalho com prova do que foi feito. O LS Licitante é da empresa que disputa licitações. O CicloGov é do órgão público que compra. Os dois não se misturam: cada um tem acesso, banco de dados e contrato próprios. Começamos pela contratação pública, onde o fundador trabalha há anos, e o mapa segue para controle, jurídico e gestão de empresas.</p>
+      <p class="lead">A LS AGI Brasil faz software que transforma obrigação legal e dado público em rotina de trabalho com prova do que foi feito. O <strong class="nome-licitante">LS Licitante</strong> é da empresa que disputa licitações. O <strong class="nome-orgao">CicloGov</strong> é do órgão público que compra. Os dois não se misturam: cada um tem acesso, banco de dados e contrato próprios. Começamos pela contratação pública, onde o fundador trabalha há anos, e o mapa segue para controle, jurídico e gestão de empresas.</p>
       <div class="acoes">
         <a class="botao botao-cheio" href="#contato">Pedir uma demonstração</a>
         <a class="botao botao-linha" href="#produtos">Ver os produtos</a>
@@ -95,7 +65,7 @@
 
     <div class="balcao" aria-label="Exemplo ilustrativo das duas suítes, com dados fictícios">
       <div class="balcao-cartao balcao-licitante revela">
-        <p class="balcao-rotulo"><span class="ponto ponto-verde"></span>LS Licitante, alerta do dia</p>
+        <p class="balcao-rotulo">LS Licitante, alerta do dia</p>
         <p class="balcao-objeto">Aquisição de material de limpeza para unidades escolares</p>
         <dl class="balcao-dados">
           <div><dt>Órgão</dt><dd>Prefeitura de Município Exemplo</dd></div>
@@ -105,7 +75,7 @@
         <p class="balcao-aviso">Certidão municipal vence antes da sessão. Renove até 14/01.</p>
       </div>
       <div class="balcao-cartao balcao-orgao revela">
-        <p class="balcao-rotulo"><span class="ponto ponto-azul"></span>CicloGov, medição nº 4</p>
+        <p class="balcao-rotulo">CicloGov, medição nº 4</p>
         <div class="medicao">
           <div><span>Medido</span><strong>R$ 182.400,00</strong></div>
           <div><span>Glosa</span><strong class="glosa">R$ 6.120,00</strong></div>
@@ -126,7 +96,7 @@
     <div class="numero revela"><strong>2</strong><span>suítes já em código: CicloGov e LS Licitante</span></div>
     <div class="numero revela"><strong>3</strong><span>repositórios de produto com código público no GitHub</span></div>
   </div>
-  <p class="int numeros-fonte">Fonte das duas primeiras: análise interna da LS AGI Brasil, novembro de 2026.</p>
+  <p class="int numeros-fonte"><span>Fonte das duas primeiras: análise interna da LS AGI Brasil, novembro de 2026.</span></p>
 </section>
 
 <section class="secao problema">
@@ -172,9 +142,22 @@
   <div class="int">
     <h2 class="titulo-secao">Produtos que já funcionam</h2>
     <p class="intro-secao">Cinco produtos têm código rodando hoje, cada um com uma função e um público. Cada página diz o que o produto faz, o que ainda não faz, o estágio em que está e como ter acesso.</p>
-    <ul class="prods">
-      <li class="prod"><h3 class="prod-nome"><a href="produtos/ls-licitante.html">LS Licitante</a></h3><p class="prod-desc">O sistema da empresa licitante, da licitação encontrada à proposta pronta: busca no PNCP, auditoria de edital, proposta com preço por item, habilitação, peças e prazos.<small>Só para empresas que vendem ao governo</small></p><span class="selo selo-ar">em produção, por convite</span></li>
-      <li class="prod"><h3 class="prod-nome"><a href="produtos/ciclogov.html">CicloGov</a></h3><p class="prod-desc">A suíte do órgão para o ciclo da contratação: plano anual, minutas da fase preparatória, contrato, fiscalização e resposta ao controle, com trilha de auditoria.<small>Só para órgãos públicos</small></p><span class="selo selo-piloto">pronto para piloto, código público</span></li>
+    <ul class="balcao-duplo balcao-produtos" data-mov-balcao role="list">
+      <li class="balcao-lado lado-licitante">
+        <svg class="balcao-desenho" viewBox="0 0 148 80" aria-hidden="true" focusable="false"><path d="M19 58h114M34 58V19h72v39M45 19v-8h72v47M48 31h44m-44 9h44m-44 9h27M19 65h114M34 65v8m83-8v8"/></svg>
+        <h3 class="prod-nome"><a href="produtos/ls-licitante.html">LS Licitante</a></h3>
+        <p class="prod-desc">O sistema da empresa licitante, da licitação encontrada à proposta pronta: busca no PNCP, auditoria de edital, proposta com preço por item, habilitação, peças e prazos.<small>Só para empresas que vendem ao governo</small></p>
+        <span class="selo selo-ar">em produção, por convite</span>
+      </li>
+      <li class="balcao-divisoria" role="presentation" aria-hidden="true"></li>
+      <li class="balcao-lado lado-orgao">
+        <svg class="balcao-desenho" viewBox="0 0 148 80" aria-hidden="true" focusable="false"><path d="M13 58h122M27 58V27l47-16 47 16v31M25 27h98M40 35v16m17-16v16m17-16v16m17-16v16m17-16v16M13 65h122M27 65v8m94-8v8"/></svg>
+        <h3 class="prod-nome"><a href="produtos/ciclogov.html">CicloGov</a></h3>
+        <p class="prod-desc">A suíte do órgão para o ciclo da contratação: plano anual, minutas da fase preparatória, contrato, fiscalização e resposta ao controle, com trilha de auditoria.<small>Só para órgãos públicos</small></p>
+        <span class="selo selo-piloto">pronto para piloto, código público</span>
+      </li>
+    </ul>
+    <ul class="prods prods-apoio" role="list">
       <li class="prod"><h3 class="prod-nome"><a href="produtos/banco-de-precos.html">Banco de Preços LS</a></h3><p class="prod-desc">Pesquisa de preços para estimar o valor da contratação, com dados do PNCP e do Compras.gov.br, mediana e descarte de valores discrepantes.<small>Para o setor de compras do órgão</small></p><span class="selo selo-teste">demonstração por convite</span></li>
       <li class="prod"><h3 class="prod-nome"><a href="produtos/licitacao-14133.html">licitacao-14133</a></h3><p class="prod-desc">Ferramenta de linha de comando que gera minutas da fase preparatória (ETP, TR e outras) a partir de dados estruturados e faz análise crítica dos documentos.<small>Para quem redige o processo no órgão</small></p><span class="selo selo-publico">código público</span></li>
       <li class="prod"><h3 class="prod-nome"><a href="produtos/jurisbusca.html">JurisBusca</a></h3><p class="prod-desc">Pesquisa de jurisprudência com leitura do acórdão por seções e consulta ao DataJud.<small>Para advocacia e procuradorias</small></p><span class="selo selo-dev">em desenvolvimento, base de demonstração</span></li>
@@ -188,61 +171,63 @@
     <h2 class="titulo-secao">Em operação: as duas suítes que já existem em código</h2>
     <p class="intro-secao">A contratação pública tem dois lados, com rotinas, regras de compra e riscos diferentes. Por isso cada lado tem sua suíte, com acesso, banco de dados e contratação próprios. São as primeiras construídas sobre a base comum.</p>
 
-    <article class="suite suite-orgao revela" aria-labelledby="t-ciclogov">
-      <div class="suite-cabeca">
-        <p class="suite-publico">Para prefeituras, câmaras, autarquias e consórcios</p>
-        <h3 id="t-ciclogov">CicloGov</h3>
-        <p class="suite-resumo">O ciclo da contratação do órgão em um só lugar, do plano anual à prestação de contas, com cada ato registrado de forma que o controle interno e o Tribunal de Contas possam conferir depois.</p>
-      </div>
-
-      <ol class="ciclo" aria-label="Etapas cobertas pelo CicloGov">
-        <li class="ciclo-etapa pronto"><span class="ciclo-nome">Planejar</span><span class="ciclo-desc">Plano de contratações anual com matriz de risco e importação do plano publicado no PNCP</span><span class="selo selo-pronto">pronto para piloto</span></li>
-        <li class="ciclo-etapa pronto"><span class="ciclo-nome">Preparar</span><span class="ciclo-desc">Demanda, pesquisa de preços, estudo técnico preliminar, termo de referência e edital, como minuta</span><span class="selo selo-pronto">pronto para piloto</span></li>
-        <li class="ciclo-etapa pronto"><span class="ciclo-nome">Fiscalizar</span><span class="ciclo-desc">Contratos, medições, glosas, recebimentos, ocorrências e evidências</span><span class="selo selo-pronto">pronto para piloto</span></li>
-        <li class="ciclo-etapa pronto"><span class="ciclo-nome">Provar</span><span class="ciclo-desc">Trilha de auditoria encadeada e dossiê do contrato em PDF</span><span class="selo selo-pronto">pronto para piloto</span></li>
-        <li class="ciclo-etapa pronto"><span class="ciclo-nome">Responder</span><span class="ciclo-desc">Determinações do TCU, do TCE e da CGU acompanhadas com prazo, responsável e evidência</span><span class="selo selo-pronto">pronto para piloto</span></li>
-      </ol>
-
-      <figure class="tela">
-        <img src="assets/img/ciclogov-contratos.webp" width="1800" height="1000" decoding="async" alt="Tela inicial do módulo de contratos, com contratos vigentes, valor sob fiscalização, medições aguardando decisão e gráfico de valor medido por mês.">
-        <figcaption>Tela real do módulo de contratos, que nasceu como Fiscalize e hoje faz parte do CicloGov. Órgão, pessoas e valores são fictícios.</figcaption>
-      </figure>
-      <p class="suite-mais"><a href="produtos/ciclogov.html">Página do CicloGov: o que faz, limites e acesso</a></p>
-    </article>
-
-    <article class="suite suite-licitante revela" aria-labelledby="t-licitante">
-      <div class="suite-cabeca">
-        <p class="suite-publico">Para empresas que vendem ao governo</p>
-        <h3 id="t-licitante">LS Licitante</h3>
-        <p class="suite-resumo">O sistema da empresa que disputa licitações, fase por fase da Lei 14.133: encontra a licitação, lê o edital, monta a proposta, organiza a habilitação, prepara as peças e cobra os prazos.</p>
-      </div>
-
-      <div class="colunas-status">
-        <div>
-          <p class="status-titulo"><span class="selo selo-pronto">em produção, acesso por convite</span></p>
-          <ul class="lista">
-            <li>Busca de licitações do PNCP com filtros e recomendações por ramo da empresa</li>
-            <li>Alertas, calendário, funil de acompanhamento e radar de prazos</li>
-            <li>Proposta: preço por item, faixa de preços homologados, alertas de exequibilidade e de preço acima do estimado, planilhas de custos e proposta comercial em Word</li>
-            <li>Auditoria de edital pela Lei 14.133, a partir do PDF publicado, de arquivo enviado ou de texto colado</li>
-            <li>Checklist de habilitação: documentos pedidos no edital conferidos com o cofre da empresa na data da sessão</li>
-            <li>Esclarecimento, impugnação, recurso e contrarrazões com prazo calculado, além de reequilíbrio e defesa em processo de sanção, para revisão de quem assina</li>
-            <li>Análise de concorrente pelo CNPJ, com dados públicos</li>
-            <li>Certidões, documentos, declarações e contratos em um só lugar</li>
-          </ul>
+    <div class="balcao-duplo balcao-suites">
+      <article class="suite suite-orgao balcao-lado lado-orgao" aria-labelledby="t-ciclogov">
+        <div class="suite-cabeca">
+          <p class="suite-publico">Para prefeituras, câmaras, autarquias e consórcios</p>
+          <h3 id="t-ciclogov">CicloGov</h3>
+          <p class="suite-resumo">O ciclo da contratação do órgão em um só lugar, do plano anual à prestação de contas, com cada ato registrado de forma que o controle interno e o Tribunal de Contas possam conferir depois.</p>
         </div>
-        <div>
-          <p class="status-titulo"><span class="selo selo-dev">ainda não</span></p>
-          <ul class="lista">
-            <li>Outros portais de compras além do PNCP</li>
-            <li>Envio real de lances: o robô faz só simulação e ensaio da disputa</li>
-            <li>Envio da proposta ao portal: o documento sai em Word e a empresa registra no portal</li>
-            <li>Cadastro aberto ao público</li>
-          </ul>
+
+        <ol class="ciclo" aria-label="Etapas cobertas pelo CicloGov">
+          <li class="ciclo-etapa pronto"><span class="ciclo-nome">Planejar</span><span class="ciclo-desc">Plano de contratações anual com matriz de risco e importação do plano publicado no PNCP</span><span class="selo selo-pronto">pronto para piloto</span></li>
+          <li class="ciclo-etapa pronto"><span class="ciclo-nome">Preparar</span><span class="ciclo-desc">Demanda, pesquisa de preços, estudo técnico preliminar, termo de referência e edital, como minuta</span><span class="selo selo-pronto">pronto para piloto</span></li>
+          <li class="ciclo-etapa pronto"><span class="ciclo-nome">Fiscalizar</span><span class="ciclo-desc">Contratos, medições, glosas, recebimentos, ocorrências e evidências</span><span class="selo selo-pronto">pronto para piloto</span></li>
+          <li class="ciclo-etapa pronto"><span class="ciclo-nome">Provar</span><span class="ciclo-desc">Trilha de auditoria encadeada e dossiê do contrato em PDF</span><span class="selo selo-pronto">pronto para piloto</span></li>
+          <li class="ciclo-etapa pronto"><span class="ciclo-nome">Responder</span><span class="ciclo-desc">Determinações do TCU, do TCE e da CGU acompanhadas com prazo, responsável e evidência</span><span class="selo selo-pronto">pronto para piloto</span></li>
+        </ol>
+
+        <figure class="tela">
+          <img src="assets/img/ciclogov-contratos.webp" width="1800" height="1000" decoding="async" alt="Tela inicial do módulo de contratos, com contratos vigentes, valor sob fiscalização, medições aguardando decisão e gráfico de valor medido por mês.">
+          <figcaption>Tela real do módulo de contratos, que nasceu como Fiscalize e hoje faz parte do CicloGov. Órgão, pessoas e valores são fictícios.</figcaption>
+        </figure>
+        <p class="suite-mais"><a href="produtos/ciclogov.html">Página do CicloGov: o que faz, limites e acesso</a></p>
+      </article>
+
+      <article class="suite suite-licitante balcao-lado lado-licitante" aria-labelledby="t-licitante">
+        <div class="suite-cabeca">
+          <p class="suite-publico">Para empresas que vendem ao governo</p>
+          <h3 id="t-licitante">LS Licitante</h3>
+          <p class="suite-resumo">O sistema da empresa que disputa licitações, fase por fase da Lei 14.133: encontra a licitação, lê o edital, monta a proposta, organiza a habilitação, prepara as peças e cobra os prazos.</p>
         </div>
-      </div>
-      <p class="suite-mais"><a href="produtos/ls-licitante.html">Página do LS Licitante: o que faz, limites e acesso</a> · <a href="produtos/demonstracoes.html">Veja os módulos por dentro</a></p>
-    </article>
+
+        <div class="colunas-status">
+          <div>
+            <p class="status-titulo"><span class="selo selo-pronto">em produção, acesso por convite</span></p>
+            <ul class="lista">
+              <li>Busca de licitações do PNCP com filtros e recomendações por ramo da empresa</li>
+              <li>Alertas, calendário, funil de acompanhamento e radar de prazos</li>
+              <li>Proposta: preço por item, faixa de preços homologados, alertas de exequibilidade e de preço acima do estimado, planilhas de custos e proposta comercial em Word</li>
+              <li>Auditoria de edital pela Lei 14.133, a partir do PDF publicado, de arquivo enviado ou de texto colado</li>
+              <li>Checklist de habilitação: documentos pedidos no edital conferidos com o cofre da empresa na data da sessão</li>
+              <li>Esclarecimento, impugnação, recurso e contrarrazões com prazo calculado, além de reequilíbrio e defesa em processo de sanção, para revisão de quem assina</li>
+              <li>Análise de concorrente pelo CNPJ, com dados públicos</li>
+              <li>Certidões, documentos, declarações e contratos em um só lugar</li>
+            </ul>
+          </div>
+          <div>
+            <p class="status-titulo"><span class="selo selo-dev">ainda não</span></p>
+            <ul class="lista">
+              <li>Outros portais de compras além do PNCP</li>
+              <li>Envio real de lances: o robô faz só simulação e ensaio da disputa</li>
+              <li>Envio da proposta ao portal: o documento sai em Word e a empresa registra no portal</li>
+              <li>Cadastro aberto ao público</li>
+            </ul>
+          </div>
+        </div>
+        <p class="suite-mais"><a href="produtos/ls-licitante.html">Página do LS Licitante: o que faz, limites e acesso</a> · <a href="produtos/demonstracoes.html">Veja os módulos por dentro</a></p>
+      </article>
+    </div>
   </div>
 </section>
 

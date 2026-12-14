@@ -23,11 +23,10 @@
 <link rel="stylesheet" href="../assets/produtos.css">
 <script src="../assets/tema.js"></script>
 <script src="../assets/vendor/gsap.min.js" defer></script>
-<script src="../assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="../assets/site.js" defer></script>
 <script src="../assets/movimento.js" defer></script>
 </head>
-<body>
+<body class="inicio">
 <a class="pular" href="#conteudo">Skip to content</a>
 
 <header class="topo" id="topo">
@@ -53,40 +52,11 @@
 <main id="conteudo">
 
 <section class="abertura">
-<div class="abertura-fundo" aria-hidden="true">
-<svg class="abertura-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760" preserveAspectRatio="xMaxYMid slice" focusable="false">
-<g class="planos">
-<path class="plano-topo" d="M670 190 L1050 85 L1430 190 L1050 295 Z"/>
-<path class="fio plano" pathLength="1" d="M670 190 L1050 85 L1430 190 L1050 295 Z"/>
-<path class="fio plano" pathLength="1" d="M670 320 L1050 215 L1430 320 L1050 425 Z"/>
-<path class="fio plano" pathLength="1" d="M670 450 L1050 345 L1430 450 L1050 555 Z"/>
-<path class="fio plano plano-base" pathLength="1" d="M670 580 L1050 475 L1430 580 L1050 685 Z"/>
-</g><g class="ligas">
-<path class="fio liga" pathLength="1" d="M870 190 V580"/>
-<path class="fio liga" pathLength="1" d="M1050 190 V580"/>
-<path class="fio liga" pathLength="1" d="M1230 190 V580"/>
-<path class="fio liga" pathLength="1" d="M870 190 L1050 138 L1230 190 L1050 242 Z"/>
-<path class="fio liga" pathLength="1" d="M870 450 H1230"/>
-</g><g class="nos">
-<circle class="no" cx="870" cy="190" r="4"/>
-<circle class="no" cx="1050" cy="190" r="4"/>
-<circle class="no" cx="1230" cy="190" r="4"/>
-<circle class="no" cx="870" cy="320" r="4"/>
-<circle class="no" cx="1050" cy="320" r="4"/>
-<circle class="no" cx="1230" cy="320" r="4"/>
-<circle class="no" cx="870" cy="450" r="4"/>
-<circle class="no" cx="1050" cy="450" r="4"/>
-<circle class="no" cx="1230" cy="450" r="4"/>
-<circle class="no" cx="870" cy="580" r="4"/>
-<circle class="no" cx="1050" cy="580" r="4"/>
-<circle class="no" cx="1230" cy="580" r="4"/>
-</g><g class="pulsos"></g></svg>
-</div>
   <div class="int abertura-grade">
     <div class="abertura-texto">
       <p class="sobretitulo">Brazilian software startup for the public sector and for companies</p>
       <h1>Software for both sides of public procurement, each side with its own product.</h1>
-      <p class="lead">LS AGI Brasil builds software that turns legal obligations and public data into daily work with proof of what was done. LS Licitante belongs to the company that bids. CicloGov belongs to the public body that buys. The two never mix: each has its own access, database and contract. We start with public procurement, where the founder has worked for years, and the roadmap moves on to oversight, legal and business management.</p>
+      <p class="lead">LS AGI Brasil builds software that turns legal obligations and public data into daily work with proof of what was done. <strong class="nome-licitante">LS Licitante</strong> belongs to the company that bids. <strong class="nome-orgao">CicloGov</strong> belongs to the public body that buys. The two never mix: each has its own access, database and contract. We start with public procurement, where the founder has worked for years, and the roadmap moves on to oversight, legal and business management.</p>
       <div class="acoes">
         <a class="botao botao-cheio" href="#contato">Request a demonstration</a>
         <a class="botao botao-linha" href="#produtos">See the products</a>
@@ -95,7 +65,7 @@
 
     <div class="balcao" aria-label="Illustrative example of the two suites, with fictitious data">
       <div class="balcao-cartao balcao-licitante revela">
-        <p class="balcao-rotulo"><span class="ponto ponto-verde"></span>LS Licitante, daily alert</p>
+        <p class="balcao-rotulo">LS Licitante, daily alert</p>
         <p class="balcao-objeto">Purchase of cleaning supplies for school units</p>
         <dl class="balcao-dados">
           <div><dt>Public body</dt><dd>Example Municipality City Hall</dd></div>
@@ -105,7 +75,7 @@
         <p class="balcao-aviso">Municipal certificate expires before the session. Renew by January 14.</p>
       </div>
       <div class="balcao-cartao balcao-orgao revela">
-        <p class="balcao-rotulo"><span class="ponto ponto-azul"></span>CicloGov, measurement no. 4</p>
+        <p class="balcao-rotulo">CicloGov, measurement no. 4</p>
         <div class="medicao">
           <div><span>Measured</span><strong>R$ 182,400.00</strong></div>
           <div><span>Deduction (glosa)</span><strong class="glosa">R$ 6,120.00</strong></div>
@@ -126,7 +96,7 @@
     <div class="numero revela"><strong>2</strong><span>suites already in code: CicloGov and LS Licitante</span></div>
     <div class="numero revela"><strong>3</strong><span>product repositories with public code on GitHub</span></div>
   </div>
-  <p class="int numeros-fonte">Source for the first two: internal analysis by LS AGI Brasil, November 2026.</p>
+  <p class="int numeros-fonte"><span>Source for the first two: internal analysis by LS AGI Brasil, November 2026.</span></p>
 </section>
 
 <section class="secao problema">
@@ -172,9 +142,22 @@
   <div class="int">
     <h2 class="titulo-secao">Products that already work</h2>
     <p class="intro-secao">Five products have code running today. Each has a page covering what it does, what it does not do yet, the stage it is at and how to get access.</p>
-    <ul class="prods">
-      <li class="prod"><h3 class="prod-nome"><a href="produtos/ls-licitante.html">LS Licitante</a></h3><p class="prod-desc">The bidding company\'s system, from finding the tender to a ready proposal: PNCP search, notice audit, per-item pricing, qualification, filings and deadlines.<small>Only for companies that sell to government</small></p><span class="selo selo-ar">in production, invite-only</span></li>
-      <li class="prod"><h3 class="prod-nome"><a href="produtos/ciclogov.html">CicloGov</a></h3><p class="prod-desc">The public body\'s suite for the procurement cycle: annual plan, preparation-stage drafts, contract, oversight and responses to auditors, with an audit trail.<small>Only for public bodies</small></p><span class="selo selo-piloto">ready for pilot, public code</span></li>
+    <ul class="balcao-duplo balcao-produtos" data-mov-balcao role="list">
+      <li class="balcao-lado lado-licitante">
+        <svg class="balcao-desenho" viewBox="0 0 148 80" aria-hidden="true" focusable="false"><path d="M19 58h114M34 58V19h72v39M45 19v-8h72v47M48 31h44m-44 9h44m-44 9h27M19 65h114M34 65v8m83-8v8"/></svg>
+        <h3 class="prod-nome"><a href="produtos/ls-licitante.html">LS Licitante</a></h3>
+        <p class="prod-desc">The bidding company\'s system, from finding the tender to a ready proposal: PNCP search, notice audit, per-item pricing, qualification, filings and deadlines.<small>Only for companies that sell to government</small></p>
+        <span class="selo selo-ar">in production, invite-only</span>
+      </li>
+      <li class="balcao-divisoria" role="presentation" aria-hidden="true"></li>
+      <li class="balcao-lado lado-orgao">
+        <svg class="balcao-desenho" viewBox="0 0 148 80" aria-hidden="true" focusable="false"><path d="M13 58h122M27 58V27l47-16 47 16v31M25 27h98M40 35v16m17-16v16m17-16v16m17-16v16m17-16v16M13 65h122M27 65v8m94-8v8"/></svg>
+        <h3 class="prod-nome"><a href="produtos/ciclogov.html">CicloGov</a></h3>
+        <p class="prod-desc">The public body\'s suite for the procurement cycle: annual plan, preparation-stage drafts, contract, oversight and responses to auditors, with an audit trail.<small>Only for public bodies</small></p>
+        <span class="selo selo-piloto">ready for pilot, public code</span>
+      </li>
+    </ul>
+    <ul class="prods prods-apoio" role="list">
       <li class="prod"><h3 class="prod-nome"><a href="produtos/banco-de-precos.html">Banco de Preços LS (Price Database)</a></h3><p class="prod-desc">Price research with data from PNCP and Compras.gov.br, median and exclusion of outlier values.<small>For the public body's procurement office</small></p><span class="selo selo-teste">invite-only demonstration</span></li>
       <li class="prod"><h3 class="prod-nome"><a href="produtos/licitacao-14133.html">licitacao-14133</a></h3><p class="prod-desc">Command-line tool that generates procurement file drafts (preliminary technical study, terms of reference and others) and runs a critical review to the standard of the Court of Audit.<small>For those who draft the documents of the procurement process</small></p><span class="selo selo-publico">public code</span></li>
       <li class="prod"><h3 class="prod-nome"><a href="produtos/jurisbusca.html">JurisBusca</a></h3><p class="prod-desc">Case law search with reading of the ruling by sections and queries to DataJud.<small>For law firms and public attorneys' offices</small></p><span class="selo selo-dev">in development, demonstration database</span></li>
@@ -188,61 +171,63 @@
     <h2 class="titulo-secao">In operation: the two suites that already exist in code</h2>
     <p class="intro-secao">Public procurement has two sides, with different routines, purchasing rules and risks. That is why each side has its own suite, with its own access, database and contracting. They are the first built on the common base.</p>
 
-    <article class="suite suite-orgao revela" aria-labelledby="t-ciclogov">
-      <div class="suite-cabeca">
-        <p class="suite-publico">For city halls, municipal councils, autonomous agencies and consortia</p>
-        <h3 id="t-ciclogov">CicloGov</h3>
-        <p class="suite-resumo">The public body's procurement cycle in one place, from the annual plan to accountability reporting, with every act recorded so that internal control and the Court of Audit can check it later.</p>
-      </div>
-
-      <ol class="ciclo" aria-label="Stages covered by CicloGov">
-        <li class="ciclo-etapa pronto"><span class="ciclo-nome">Plan</span><span class="ciclo-desc">Annual procurement plan with risk matrix and import of the plan published on PNCP</span><span class="selo selo-pronto">ready for pilot</span></li>
-        <li class="ciclo-etapa pronto"><span class="ciclo-nome">Prepare</span><span class="ciclo-desc">Demand, price research, preliminary technical study, terms of reference and notice, as drafts</span><span class="selo selo-pronto">ready for pilot</span></li>
-        <li class="ciclo-etapa pronto"><span class="ciclo-nome">Oversee</span><span class="ciclo-desc">Contracts, measurements, deductions, receipts, incidents and evidence</span><span class="selo selo-pronto">ready for pilot</span></li>
-        <li class="ciclo-etapa pronto"><span class="ciclo-nome">Prove</span><span class="ciclo-desc">Chained audit trail and contract dossier in PDF</span><span class="selo selo-pronto">ready for pilot</span></li>
-        <li class="ciclo-etapa pronto"><span class="ciclo-nome">Respond</span><span class="ciclo-desc">Determinations from the TCU, TCE and CGU (Brazil's audit and oversight bodies) tracked with deadline, owner and evidence</span><span class="selo selo-pronto">ready for pilot</span></li>
-      </ol>
-
-      <figure class="tela">
-        <img src="../assets/img/ciclogov-contratos.webp" width="1800" height="1000" decoding="async" alt="Home screen of the contracts module, with active contracts, value under oversight, measurements awaiting decision and a chart of value measured per month.">
-        <figcaption>Real screen of the contracts module, which began as Fiscalize and is now part of CicloGov. The public body, people and amounts are fictitious.</figcaption>
-      </figure>
-      <p class="suite-mais"><a href="produtos/ciclogov.html">CicloGov page: what it does, its limits and access</a></p>
-    </article>
-
-    <article class="suite suite-licitante revela" aria-labelledby="t-licitante">
-      <div class="suite-cabeca">
-        <p class="suite-publico">For companies that sell to government</p>
-        <h3 id="t-licitante">LS Licitante</h3>
-        <p class="suite-resumo">The system of the company that bids, stage by stage under Law 14.133: finds the tender, reads the notice, builds the proposal, keeps qualification in order, drafts filings and tracks deadlines.</p>
-      </div>
-
-      <div class="colunas-status">
-        <div>
-          <p class="status-titulo"><span class="selo selo-pronto">in production, invite-only access</span></p>
-          <ul class="lista">
-            <li>Search of PNCP tenders with filters and recommendations by the company's line of business</li>
-            <li>Alerts, calendar, tracking funnel and deadline radar</li>
-            <li>Proposal: per-item price, range of awarded prices, feasibility and above-estimate warnings, cost sheets and a commercial proposal in Word</li>
-            <li>Tender notice audit under Law 14.133/2021, from the published PDF, an uploaded file or pasted text</li>
-            <li>Qualification checklist: documents required by the notice matched against the company vault on the session date</li>
-            <li>Clarification, challenge, appeal and response with the deadline calculated, plus rebalancing and sanction defence, for review by whoever signs</li>
-            <li>Competitor analysis by CNPJ (company tax ID), with public data</li>
-            <li>Certificates, documents, declarations and contracts in one place</li>
-          </ul>
+    <div class="balcao-duplo balcao-suites">
+      <article class="suite suite-orgao balcao-lado lado-orgao" aria-labelledby="t-ciclogov">
+        <div class="suite-cabeca">
+          <p class="suite-publico">For city halls, municipal councils, autonomous agencies and consortia</p>
+          <h3 id="t-ciclogov">CicloGov</h3>
+          <p class="suite-resumo">The public body's procurement cycle in one place, from the annual plan to accountability reporting, with every act recorded so that internal control and the Court of Audit can check it later.</p>
         </div>
-        <div>
-          <p class="status-titulo"><span class="selo selo-dev">not yet</span></p>
-          <ul class="lista">
-            <li>Purchasing portals other than PNCP</li>
-            <li>Actual bid submission: the bot does simulation and rehearsal only</li>
-            <li>Sending the proposal to the portal: the document comes out in Word and the company files it</li>
-            <li>Open public sign-up</li>
-          </ul>
+
+        <ol class="ciclo" aria-label="Stages covered by CicloGov">
+          <li class="ciclo-etapa pronto"><span class="ciclo-nome">Plan</span><span class="ciclo-desc">Annual procurement plan with risk matrix and import of the plan published on PNCP</span><span class="selo selo-pronto">ready for pilot</span></li>
+          <li class="ciclo-etapa pronto"><span class="ciclo-nome">Prepare</span><span class="ciclo-desc">Demand, price research, preliminary technical study, terms of reference and notice, as drafts</span><span class="selo selo-pronto">ready for pilot</span></li>
+          <li class="ciclo-etapa pronto"><span class="ciclo-nome">Oversee</span><span class="ciclo-desc">Contracts, measurements, deductions, receipts, incidents and evidence</span><span class="selo selo-pronto">ready for pilot</span></li>
+          <li class="ciclo-etapa pronto"><span class="ciclo-nome">Prove</span><span class="ciclo-desc">Chained audit trail and contract dossier in PDF</span><span class="selo selo-pronto">ready for pilot</span></li>
+          <li class="ciclo-etapa pronto"><span class="ciclo-nome">Respond</span><span class="ciclo-desc">Determinations from the TCU, TCE and CGU (Brazil's audit and oversight bodies) tracked with deadline, owner and evidence</span><span class="selo selo-pronto">ready for pilot</span></li>
+        </ol>
+
+        <figure class="tela">
+          <img src="../assets/img/ciclogov-contratos.webp" width="1800" height="1000" decoding="async" alt="Home screen of the contracts module, with active contracts, value under oversight, measurements awaiting decision and a chart of value measured per month.">
+          <figcaption>Real screen of the contracts module, which began as Fiscalize and is now part of CicloGov. The public body, people and amounts are fictitious.</figcaption>
+        </figure>
+        <p class="suite-mais"><a href="produtos/ciclogov.html">CicloGov page: what it does, its limits and access</a></p>
+      </article>
+
+      <article class="suite suite-licitante balcao-lado lado-licitante" aria-labelledby="t-licitante">
+        <div class="suite-cabeca">
+          <p class="suite-publico">For companies that sell to government</p>
+          <h3 id="t-licitante">LS Licitante</h3>
+          <p class="suite-resumo">The system of the company that bids, stage by stage under Law 14.133: finds the tender, reads the notice, builds the proposal, keeps qualification in order, drafts filings and tracks deadlines.</p>
         </div>
-      </div>
-      <p class="suite-mais"><a href="produtos/ls-licitante.html">LS Licitante page: what it does, its limits and access</a> · <a href="produtos/demonstracoes.html">See the modules from the inside</a></p>
-    </article>
+
+        <div class="colunas-status">
+          <div>
+            <p class="status-titulo"><span class="selo selo-pronto">in production, invite-only access</span></p>
+            <ul class="lista">
+              <li>Search of PNCP tenders with filters and recommendations by the company's line of business</li>
+              <li>Alerts, calendar, tracking funnel and deadline radar</li>
+              <li>Proposal: per-item price, range of awarded prices, feasibility and above-estimate warnings, cost sheets and a commercial proposal in Word</li>
+              <li>Tender notice audit under Law 14.133/2021, from the published PDF, an uploaded file or pasted text</li>
+              <li>Qualification checklist: documents required by the notice matched against the company vault on the session date</li>
+              <li>Clarification, challenge, appeal and response with the deadline calculated, plus rebalancing and sanction defence, for review by whoever signs</li>
+              <li>Competitor analysis by CNPJ (company tax ID), with public data</li>
+              <li>Certificates, documents, declarations and contracts in one place</li>
+            </ul>
+          </div>
+          <div>
+            <p class="status-titulo"><span class="selo selo-dev">not yet</span></p>
+            <ul class="lista">
+              <li>Purchasing portals other than PNCP</li>
+              <li>Actual bid submission: the bot does simulation and rehearsal only</li>
+              <li>Sending the proposal to the portal: the document comes out in Word and the company files it</li>
+              <li>Open public sign-up</li>
+            </ul>
+          </div>
+        </div>
+        <p class="suite-mais"><a href="produtos/ls-licitante.html">LS Licitante page: what it does, its limits and access</a> · <a href="produtos/demonstracoes.html">See the modules from the inside</a></p>
+      </article>
+    </div>
   </div>
 </section>
 

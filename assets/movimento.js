@@ -1,9 +1,4 @@
-/*
- * LS AGI Brasil: movimento do site.
- * Depende de GSAP e ScrollTrigger (assets/vendor). Sem JS, com prefers-reduced-motion ou sem a GSAP,
- * a página fica inteira e estática: os estados iniciais ocultos só existem sob html.mov.
- * Só transform e opacity (mais o traçado do SVG decorativo). Sem pin.
- */
+/* Movimento do site. Sem GSAP ou com movimento reduzido, o conteúdo fica estático. */
 (function () {
   'use strict';
 
@@ -46,55 +41,92 @@
     atualizar();
   }
 
-  /* ---------- Movimento ---------- */
-  var ctx = null;          // gsap.context
-  var restaurar = [];      // desfaz alterações fora do alcance do gsap
-  var infinitos = [];      // tweens contínuos do SVG, pausados fora da tela
-  var vivo = false;
-  var pt = (h.lang || '').indexOf('pt') === 0;
+  /* Uma entrada por página. O GSAP conduz o relógio e a Web Animations API
+     desenha os quadros sem gravar atributos style. */
+  function iniciarBalcao() {
+    var balcao = $('[data-mov-balcao]');
+    if (!balcao || !window.gsap || !window.IntersectionObserver || !balcao.animate || reduzido()) return;
 
-  function formatar(v, dec) {
-    return v.toLocaleString(pt ? 'pt-BR' : 'en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec });
-  }
+    var efeitos = [];
+    var timeline;
+    var observador = new IntersectionObserver(function (entradas) {
+      if (!entradas.some(function (entrada) { return entrada.isIntersecting; })) return;
+      observador.disconnect();
+      if (balcao.contains(d.activeElement) || reduzido()) { encerrar(); return; }
 
-  /* O texto final fica no HTML; o contador parte de zero e termina nele. */
-  function contador(el) {
-    var final = el.textContent;
-    var m = final.match(/\d+(?:[.,]\d+)?/);
-    if (!m) return null;
-    var num = m[0];
-    var dec = 0;
-    var sep = num.match(/[.,](\d+)$/);
-    if (sep) {
-      if (sep[1].length === 3) return null; // separador de milhar: não anima
-      dec = sep[1].length;
+      h.classList.add('mov');
+      balcao.classList.add('balcao-entrando');
+      var vertical = getComputedStyle(balcao).getPropertyValue('--balcao-eixo').trim() === 'y';
+      var lados = $$('.balcao-lado', balcao);
+      var eixo = vertical ? 'Y' : 'X';
+
+      function preparar(el, de, para) {
+        var efeito = el.animate([de, para], { duration: 1000, fill: 'both' });
+        efeito.pause();
+        efeito.currentTime = 0;
+        efeitos.push(efeito);
+        return efeito;
+      }
+
+      function conduzir(efeito, duracao, inicio) {
+        var progresso = { ms: 0 };
+        timeline.to(progresso, {
+          ms: 1000,
+          duration: duracao,
+          onUpdate: function () { efeito.currentTime = progresso.ms; }
+        }, inicio);
+      }
+
+      try {
+        timeline = gsap.timeline({ defaults: { ease: 'power3.out' }, onComplete: encerrar });
+        var traco = vertical ? 'scaleX' : 'scaleY';
+        var divisoria = $('.balcao-divisoria', balcao);
+        conduzir(preparar(divisoria, { transform: traco + '(0)' }, { transform: traco + '(1)' }), 0.55, 0);
+        lados.forEach(function (lado, i) {
+          var transladar = 'translate' + eixo;
+          var distancia = i === 0 ? -22 : 22;
+          conduzir(preparar(lado, {
+            opacity: 0,
+            transform: transladar + '(' + distancia + 'px)'
+          }, { opacity: 1, transform: transladar + '(0)' }), 0.62, 0.14 + i * 0.08);
+        });
+      } catch (e) {
+        encerrar();
+      }
+    }, { rootMargin: '0px 0px -12% 0px' });
+
+    function encerrar() {
+      observador.disconnect();
+      if (timeline) timeline.kill();
+      efeitos.forEach(function (efeito) { efeito.cancel(); });
+      efeitos.length = 0;
+      balcao.classList.remove('balcao-entrando');
+      h.classList.remove('mov');
+      balcao.removeEventListener('focusin', encerrar);
+      if (mq && mq.removeEventListener) mq.removeEventListener('change', encerrar);
     }
-    var alvo = parseFloat(num.replace(',', '.'));
-    if (isNaN(alvo)) return null;
-    var pre = final.slice(0, m.index);
-    var pos = final.slice(m.index + num.length);
-    var obj = { v: 0 };
-    function pintar() { el.textContent = pre + formatar(obj.v, dec) + pos; }
-    pintar();
-    restaurar.push(function () { el.textContent = final; });
-    return function (duracao) {
-      return gsap.to(obj, {
-        v: alvo, duration: duracao || 1.2, ease: 'power2.out',
-        onUpdate: pintar,
-        onComplete: function () { el.textContent = final; }
-      });
-    };
+
+    balcao.addEventListener('focusin', encerrar);
+    if (mq && mq.addEventListener) mq.addEventListener('change', encerrar);
+    observador.observe(balcao);
   }
 
-  function aoEntrar(gatilho, inicio, fn) {
-    if (!gatilho) return;
-    var feito = false;
-    function ir(self) { if (feito) return; feito = true; self.kill(); fn(); }
-    ScrollTrigger.create({ trigger: gatilho, start: inicio || 'top 88%', onEnter: ir, onLeave: ir });
+  var ctx = null;
+  var vivo = false;
+  var itensSecao = [];
+
+  function marcar() {
+    var itens = $$('main > section > .int > *, .p-grade > *, .p-listas-grade > *, .p-fatos .int > *').filter(function (el) {
+      return !el.classList.contains('p-grade') && !el.classList.contains('p-listas-grade');
+    });
+    itensSecao = itens.filter(function (el, i, a) {
+      return a.indexOf(el) === i && !a.some(function (o) { return o !== el && o.contains(el); });
+    });
+    itensSecao.forEach(function (el) { el.classList.add('mov-item'); });
   }
 
   /* Revela em lotes com stagger. O CSS esconde (html.mov); aqui só se mostra, uma vez por item. */
-  function revelar(itens, y) {
+  function revelar(itens) {
     if (!itens.length) return;
     var lote = [], agendado = null;
     function soltar() {
@@ -102,7 +134,7 @@
       var l = lote.splice(0);
       gsap.to(l, { opacity: 1, y: 0, duration: 0.7, ease: 'power2.out', stagger: 0.09, clearProps: 'transform' });
     }
-    gsap.set(itens, { y: y || 18 });
+    gsap.set(itens, { y: 18 });
     itens.forEach(function (el) {
       var feito = false;
       function mostrar(self) {
@@ -117,136 +149,11 @@
     });
   }
 
-  /* ----- Abertura: título por linhas ----- */
-  function dividirTitulo(h1) {
-    var original = h1.innerHTML;
-    var texto = h1.textContent.trim().replace(/\s+/g, ' ');
-    h1.textContent = '';
-    var palavras = texto.split(' ').map(function (p) {
-      var s = d.createElement('span');
-      s.style.display = 'inline-block';
-      s.textContent = p;
-      h1.appendChild(s);
-      h1.appendChild(d.createTextNode(' '));
-      return s;
-    });
-    var linhas = [], ultimo = null, topo = null;
-    palavras.forEach(function (s) {
-      if (topo === null || Math.abs(s.offsetTop - topo) > 2) { topo = s.offsetTop; ultimo = []; linhas.push(ultimo); }
-      ultimo.push(s.textContent);
-    });
-    h1.textContent = '';
-    var internos = linhas.map(function (ps, i) {
-      var ext = d.createElement('span');
-      ext.className = 'linha-h1';
-      var int = d.createElement('span');
-      int.textContent = ps.join(' ');
-      ext.appendChild(int);
-      h1.appendChild(ext);
-      if (i < linhas.length - 1) h1.appendChild(d.createTextNode(' '));
-      return int;
-    });
-    restaurar.push(function () { h1.innerHTML = original; });
-    return { internos: internos, original: original };
-  }
-
-  function abertura() {
-    var topo = $('.topo');
-    var tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
-    var texto = $$('.abertura-texto > *');
-    var h1 = $('.abertura-texto h1');
-    var fundo = $('.abertura-fundo');
-    var cartoes = $$('.balcao > *');
-
-    if (fundo) tl.to(fundo, { opacity: 1, duration: 1.4, ease: 'power1.out' }, 0);
-    if (topo) tl.from(topo, { opacity: 0, y: -10, duration: 0.5, clearProps: 'transform,opacity' }, 0);
-    texto.forEach(function (el, i) {
-      if (el === h1) return;
-      tl.fromTo(el, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.55, clearProps: 'transform' }, 0.15 + i * 0.16);
-    });
-    if (h1) {
-      var div = dividirTitulo(h1);
-      gsap.set(h1, { opacity: 1 });
-      tl.from(div.internos, { yPercent: 115, duration: 0.75, stagger: 0.11 }, 0.1);
-      tl.add(function () { h1.innerHTML = div.original; }, '>');
-    }
-    if (cartoes.length) tl.fromTo(cartoes, { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.65, stagger: 0.16, clearProps: 'transform' }, 0.5);
-    return tl;
-  }
-
-  /* ----- Abertura: plataforma em camadas (SVG decorativo) ----- */
-  function plataforma() {
-    var fundo = $('.abertura-fundo');
-    if (!fundo) return;
-    var fios = $$('.fio', fundo);
-    if (!fios.length) return;
-    gsap.to(fios, { strokeDashoffset: 0, duration: 3.6, ease: 'power1.inOut', stagger: 0.3, delay: 0.3 });
-    gsap.fromTo($$('.plano-topo', fundo), { opacity: 0 }, { opacity: 1, duration: 2, delay: 1.6 });
-
-    var grupo = $('.pulsos', fundo);
-    var ns = 'http://www.w3.org/2000/svg';
-    if (grupo) {
-      $$('.liga', fundo).forEach(function (fio, i) {
-        var c = d.createElementNS(ns, 'circle');
-        c.setAttribute('class', 'pulso');
-        c.setAttribute('r', '3.5');
-        grupo.appendChild(c);
-        gsap.set(c, { opacity: 0 });
-        var comp = fio.getTotalLength();
-        var prog = { t: 0 };
-        infinitos.push(gsap.to(prog, {
-          t: 1, duration: 6 + (i % 3) * 1.5, ease: 'none', repeat: -1, delay: 3 + i * 1.1, repeatDelay: 1.5 + (i % 3),
-          onUpdate: function () {
-            var p = fio.getPointAtLength(prog.t * comp);
-            gsap.set(c, { x: p.x, y: p.y, opacity: Math.sin(Math.PI * prog.t) });
-          }
-        }));
-      });
-      restaurar.push(function () { $$('.pulso', fundo).forEach(function (c) { c.parentNode.removeChild(c); }); });
-    }
-    $$('.no', fundo).forEach(function (n, i) {
-      infinitos.push(gsap.fromTo(n, { opacity: 0.4 }, { opacity: 1, duration: 2.2 + (i % 3) * 0.7, ease: 'sine.inOut', yoyo: true, repeat: -1, delay: i * 0.3 }));
-    });
-    ScrollTrigger.create({
-      trigger: $('.abertura'), start: 'top bottom', end: 'bottom top',
-      onToggle: function (self) { infinitos.forEach(function (t) { if (self.isActive) t.resume(); else t.pause(); }); }
-    });
-  }
-
-  /* ----- Seções da home e páginas de produto ----- */
-  var itensSecao = [];
-  /* Marca os itens na hora em que html.mov entra, para o CSS já os esconder sem piscar. */
-  function marcar() {
-    var itens;
-    if ($('.abertura')) {
-      itens = $$('.revela, .titulo-secao, .intro-secao, .problema h2, .problema-texto p, .prod, .principio, .estagio-lista > div, .estagio h2, .fundador h2, .mapa .filtros, .mapa-contagem');
-    } else {
-      itens = $$('main > section > .int > *, .p-grade > *, .p-listas-grade > *, .p-fatos .int > *').filter(function (el) {
-        return !el.classList.contains('p-grade') && !el.classList.contains('p-listas-grade');
-      });
-    }
-    itensSecao = itens.filter(function (el, i, a) {
-      if (el.closest('.abertura')) return false;
-      return a.indexOf(el) === i && !a.some(function (o) { return o !== el && o.contains(el); });
-    });
-    itensSecao.forEach(function (el) { el.classList.add('mov-item'); });
-  }
-
-  function secoes() {
-    revelar(itensSecao, 18);
-    $$('.numero strong, .fundador-numero strong').forEach(function (el) {
-      var c = contador(el);
-      if (c) aoEntrar(el.parentNode, 'top 90%', function () { c(1.4); });
-    });
-  }
-
   function desligar() {
     vivo = false;
     h.classList.remove('mov');
     if (ctx) { ctx.revert(); ctx = null; }
-    restaurar.splice(0).reverse().forEach(function (fn) { try { fn(); } catch (e) { /* nada */ } });
     if (window.ScrollTrigger) ScrollTrigger.getAll().forEach(function (t) { t.kill(); });
-    infinitos.length = 0;
     $$('.mov-item').forEach(function (el) { el.classList.remove('mov-item'); });
   }
 
@@ -259,11 +166,7 @@
     var pronto = function () {
       if (!vivo) return;
       try {
-        ctx = gsap.context(function () {
-          plataforma();
-          secoes();
-          abertura();
-        });
+        ctx = gsap.context(function () { revelar(itensSecao); });
         ScrollTrigger.refresh();
       } catch (e) {
         if (window.console) console.warn('movimento desligado:', e);
@@ -276,6 +179,7 @@
 
   function iniciar() {
     iniciarBarra();
+    if (d.body.classList.contains('inicio')) { iniciarBalcao(); return; }
     ligar();
     var mudou = function () { if (reduzido()) desligar(); else ligar(); };
     if (mq) { if (mq.addEventListener) mq.addEventListener('change', mudou); else if (mq.addListener) mq.addListener(mudou); }
