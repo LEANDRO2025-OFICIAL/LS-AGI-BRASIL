@@ -1,28 +1,22 @@
-/* Fim da emergência: relógio de 12 meses (ilustração) que enche ao rolar e acende os avisos. */
-.e-cena { padding: 8px 0 64px; }
-.rel { background: var(--papel); border: 1px solid var(--linha); border-radius: var(--raio); padding: 24px 20px 20px; --r-ok: var(--verde); --r-av: var(--ambar); --r-fim: var(--glosa); }
-.rel-topo { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; align-items: baseline; margin-bottom: 22px; }
-.rel-topo h2 { font-size: clamp(22px, 3vw, 28px); }
-.rel-aviso { font-size: 14px; color: var(--fraco); }
-.rel-legenda { margin-top: 22px; font-size: 14.5px; color: var(--fraco); max-width: 46em; }
+.rel { --r-ok: var(--verde); --r-av: var(--ambar); --r-fim: var(--glosa); }
 .rel-grade { display: grid; gap: 26px; }
-.rel-fig { width: min(100%, 340px); margin: 0 auto; }
+.rel-fig { width: min(100%, 440px); margin: 0 auto; }
 .rel-svg { display: block; width: 100%; height: auto; }
 .rel-fundo { fill: none; stroke: var(--linha); stroke-width: 14; }
 .rel-tique { stroke: var(--fraco); stroke-width: 2; stroke-linecap: round; }
-.rel-arco { fill: none; stroke: var(--r-ok); stroke-width: 14; stroke-linecap: butt; stroke-dasharray: 100 100; stroke-dashoffset: 0; transition: stroke .4s; }
+.rel-arco { fill: none; stroke: var(--r-ok); stroke-width: 14; stroke-linecap: butt; stroke-dasharray: 100 100; stroke-dashoffset: 0; }
 .rel-ini { fill: var(--azul); stroke: var(--papel); stroke-width: 3; }
-.rel-av circle { fill: var(--papel); stroke: var(--r-av); stroke-width: 3; transition: fill .4s; }
+.rel-av circle { fill: var(--papel); stroke: var(--r-av); stroke-width: 3; }
 .rel-av text { font: 600 13px var(--sans, sans-serif); fill: var(--tinta); }
 .rel-c1 { font: 600 34px var(--serifa, serif); fill: var(--tinta); }
 .rel-c2 { font: 400 15px var(--sans, sans-serif); fill: var(--suave); }
 
 .rel-passos { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; align-content: center; }
 .rel-p { display: grid; grid-template-columns: 30px 1fr; gap: 0 14px; align-items: start; }
-.rel-n { width: 28px; height: 28px; border-radius: 50%; border: 3px solid var(--r-av); background: var(--papel); display: grid; place-items: center; font-size: 13px; font-weight: 600; color: var(--tinta); transition: background .4s, border-color .4s; }
+.rel-n { width: 28px; height: 28px; border-radius: 50%; border: 3px solid var(--r-av); background: var(--papel); display: grid; place-items: center; font-size: 13px; font-weight: 600; color: var(--tinta); }
 .rel-p0 .rel-n { border-color: var(--azul); background: var(--azul); }
 .rel-pfim .rel-n { border-color: var(--r-fim); }
-.rel-p h3 { font-family: var(--serifa); font-size: 19px; line-height: 1.2; margin: 3px 0 5px; }
+.rel-p h3 { font-family: var(--serifa); font-size: 22px; line-height: 1.2; margin: 3px 0 5px; }
 .rel-p p { color: var(--suave); font-size: 15.5px; line-height: 1.45; }
 
 /* Estado final (e padrão sem JS ou com movimento reduzido): arco cheio, avisos acesos. */
@@ -33,23 +27,40 @@
 .rel-pfim .rel-n { background: var(--r-fim); }
 
 @media (min-width: 900px) {
-  .rel { padding: 32px 36px 28px; }
-  .rel-grade { grid-template-columns: minmax(280px, 380px) 1fr; gap: 48px; align-items: center; }
+
+  .rel-grade { grid-template-columns: minmax(280px, 460px) 1fr; gap: 48px; align-items: center; }
 }
 
-/* Estados animados: só com movimento permitido (html.mov). O JS ajusta data-passo e o arco. */
-html.mov .rel .rel-p { opacity: .35; transition: opacity .5s; }
-html.mov .rel .rel-p.on { opacity: 1; }
-html.mov .rel:not([data-passo="4"]) .rel-arco { stroke: var(--r-ok); }
-html.mov .rel .rel-av circle { fill: var(--papel); }
-html.mov .rel .rel-av text { fill: var(--tinta); }
-html.mov .rel .rel-av.on circle { fill: var(--r-av); }
-html.mov .rel .rel-av.on text { fill: var(--papel); }
-html.mov .rel .rel-n:not(:empty) { background: var(--papel); color: var(--tinta); }
-html.mov .rel .rel-p.on .rel-n:not(:empty) { background: var(--r-av); color: var(--papel); }
-html.mov .rel .rel-pfim .rel-n { background: var(--papel); }
-html.mov .rel .rel-pfim.on .rel-n { background: var(--r-fim); }
-html.mov .rel[data-passo="4"] .rel-arco { stroke: var(--r-fim); }
-@media (prefers-reduced-motion: reduce) {
-  .rel *, .rel *::before, .rel *::after { transition: none !important; }
+html.mov [data-cena] .rel:not([data-passo="4"]) .rel-arco { stroke: var(--r-ok); }
+html.mov [data-cena] .rel .rel-av circle { fill: var(--papel); }
+html.mov [data-cena] .rel .rel-av text { fill: var(--tinta); }
+html.mov [data-cena] .rel .rel-av.on circle { fill: var(--r-av); }
+html.mov [data-cena] .rel .rel-av.on text { fill: var(--papel); }
+html.mov [data-cena] .rel .rel-n:not(:empty) { background: var(--papel); color: var(--tinta); }
+html.mov [data-cena] .rel .rel-p.on .rel-n:not(:empty) { background: var(--r-av); color: var(--papel); }
+html.mov [data-cena] .rel .rel-pfim .rel-n { background: var(--papel); }
+html.mov [data-cena] .rel .rel-pfim.on .rel-n { background: var(--r-fim); }
+html.mov [data-cena] .rel[data-passo="4"] .rel-arco { stroke: var(--r-fim); }
+.rel-escala { fill: none; stroke: var(--suave); stroke-width: 6; stroke-dasharray: 1 3.14; }
+.rel-ponteiro { fill: var(--tinta); transform-origin: 120px 120px; transform: rotate(var(--angulo, 0deg)); }
+.rel-av { transform-box: fill-box; transform-origin: center; }
+.rel-av.realce, .rel-ini.realce { stroke: var(--tinta); }
+.rel-av.realce circle { stroke: var(--tinta); }
+.rel-arco.realce { stroke-width: 18; }
+.rel-p > div { --origem: translateX(18px); }
+html.mov [data-cena] .rel-av { transition: transform .4s var(--curva); }
+html.mov [data-cena] .rel-av:not(.on) { transform: scale(.8); }
+html.mov [data-cena] .rel-av.realce { transform: scale(1.18); }
+
+/* Em telas pequenas a escala é preenchida por setores estáticos. */
+.rel-setores { display: none; }
+@media (max-width: 759px) {
+  html.mov [data-cena] .rel-arco { display: none; }
+  html.mov [data-cena] .rel-setores { display: inline; fill: none; stroke: var(--r-ok); stroke-width: 14; }
+  html.mov [data-cena] .rel-setores circle { transition: opacity .24s; }
+  html.mov [data-cena] [data-passo="0"] .rel-setores circle,
+  html.mov [data-cena] [data-passo="1"] .rel-setores circle:nth-child(n+2),
+  html.mov [data-cena] [data-passo="2"] .rel-setores circle:nth-child(n+3),
+  html.mov [data-cena] [data-passo="3"] .rel-setores circle:last-child { opacity: 0; }
+  html.mov [data-cena] [data-passo="4"] .rel-setores { stroke: var(--r-fim); }
 }

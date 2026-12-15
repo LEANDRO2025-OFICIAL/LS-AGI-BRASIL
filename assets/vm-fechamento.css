@@ -1,97 +1,40 @@
-/* Fechamento do mês: papéis soltos que se casam e fecham num pacote. Usa as variáveis de site.css. */
-
-.p-fechamento .p-publico { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
-
-/* Gesto principal. Sem movimento, a figura fica no estado final (data-etapa 3). */
-.vm-trilho { padding: 0 0 72px; }
-.vm-gesto { margin: 0; background: var(--papel); border: 1px solid var(--linha); border-radius: 20px; box-shadow: var(--sombra); overflow: hidden; }
-.vm-topo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; padding: 14px 18px; border-bottom: 1px solid var(--linha); }
-.vm-titulo { font-weight: 600; font-size: 15px; }
-.vm-palco { position: relative; height: 440px; max-width: 760px; margin: 0 auto; }
-@media (min-width: 700px) { .vm-palco { height: 480px; } }
-
-.papel {
-  --x: var(--x0); --y: var(--y0); --r: var(--r0); --s: 1;
-  position: absolute; left: var(--x); top: var(--y); width: 41%; max-width: 250px; padding: 9px 11px 10px;
-  background: var(--fundo); border: 1px solid var(--linha); border-top: 3px solid var(--azul); border-radius: 6px;
-  box-shadow: 0 1px 2px rgba(16,32,58,.12), 0 6px 14px rgba(16,32,58,.1);
-  transform: translate(-50%, -50%) rotate(var(--r)) scale(var(--s));
-  font-size: 12.5px; line-height: 1.25; z-index: 2;
+/* A cinta envolve só os três pares conferidos. Os recibos continuam legíveis. */
+.vm-palco { height: 548px; }
+.vm-palco .papel {
+  width: 43%; padding: 9px 7px; min-height: 68px; top: 0; left: 0;
+  transform: translate(var(--x),var(--y));
 }
-.papel b { display: block; font-weight: 600; color: var(--tinta); }
-.papel i { display: block; font-style: normal; font-size: 12px; color: var(--suave); margin-bottom: 7px; }
-.papel .barras { display: block; height: 14px; background:
-  linear-gradient(var(--linha), var(--linha)) 0 0 / 100% 3px no-repeat,
-  linear-gradient(var(--linha), var(--linha)) 0 8px / 62% 3px no-repeat; }
-.p-a2, .p-b2, .p-c2, .p-x1 { border-top-color: var(--verde); }
-.p-c1 { border-top-color: var(--ambar); }
-.papel.pendente { border: 1px dashed var(--ambar); border-top: 3px dashed var(--ambar); background: var(--ambar-suave); }
-
-/* Posições por papel: 0 soltos, 1 em pares, 2 no pacote. A etapa 3 reusa a 2. */
-.papel { --x2: 50%; --s2: .74; --x3: var(--x2); }
-.p-a1 { --x0: 22%; --y0: 13%; --r0: -9deg; --x1: 26%; --y1: 14%; --r1: 0deg; --y2: 22%; --r2: -2deg; }
-.p-a2 { --x0: 72%; --y0: 9%; --r0: 6deg; --x1: 74%; --y1: 14%; --r1: 0deg; --y2: 26%; --r2: 1.5deg; }
-.p-b1 { --x0: 44%; --y0: 30%; --r0: 4deg; --x1: 26%; --y1: 34%; --r1: 0deg; --y2: 30%; --r2: 2deg; }
-.p-b2 { --x0: 82%; --y0: 38%; --r0: -7deg; --x1: 74%; --y1: 34%; --r1: 0deg; --y2: 34%; --r2: -1.5deg; }
-.p-c1 { --x0: 17%; --y0: 50%; --r0: 8deg; --x1: 26%; --y1: 54%; --r1: 0deg; --y2: 38%; --r2: -1deg; }
-.p-c2 { --x0: 60%; --y0: 52%; --r0: -5deg; --x1: 74%; --y1: 54%; --r1: 0deg; --y2: 42%; --r2: 2.5deg; }
-.p-x1 { --x0: 30%; --y0: 74%; --r0: -4deg; --x1: 26%; --y1: 84%; --r1: 0deg; --y2: 84%; --x2: 26%; --r2: 0deg; --s2: 1; }
-.p-x2 { --x0: 76%; --y0: 70%; --r0: 9deg; --x1: 74%; --y1: 84%; --r1: 0deg; --y2: 84%; --x2: 74%; --r2: 0deg; --s2: 1; }
-
-.vm-gesto[data-etapa="1"] .papel { --x: var(--x1); --y: var(--y1); --r: var(--r1); }
-.vm-gesto[data-etapa="2"] .papel, .vm-gesto[data-etapa="3"] .papel { --x: var(--x2); --y: var(--y2); --r: var(--r2); --s: var(--s2); }
-.vm-gesto[data-etapa="3"] .papel:not(.pendente) { opacity: 0; }
-
-/* Marca de par casado */
-.par { position: absolute; left: 50%; width: 22px; height: 22px; margin: -11px 0 0 -11px; border-radius: 50%; background: var(--verde); z-index: 3; opacity: 0; }
-.par::after { content: ""; position: absolute; left: 7px; top: 4px; width: 5px; height: 10px; border: solid var(--papel); border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); }
-.par-a { top: 14%; } .par-b { top: 34%; } .par-c { top: 54%; }
-.vm-gesto[data-etapa="1"] .par { opacity: 1; }
-
-/* Pacote */
-.pacote { position: absolute; left: 50%; top: 4%; width: 62%; height: 54%; transform: translateX(-50%); border: 2px dashed var(--fraco); border-radius: 10px; z-index: 1; opacity: 0; display: flex; align-items: flex-end; justify-content: center; padding: 10px; }
-.pacote span { font-size: 12.5px; font-weight: 600; color: var(--suave); text-align: center; }
-.vm-gesto[data-etapa="2"] .pacote { opacity: 1; }
-.vm-gesto[data-etapa="3"] .pacote { opacity: 1; z-index: 4; border: 2px solid var(--noite); background: var(--noite); align-items: center; }
-.vm-gesto[data-etapa="3"] .pacote span { color: #f4efe4; font-family: var(--serifa); font-size: 17px; font-weight: 600; line-height: 1.2; }
-.vm-gesto[data-etapa="3"] .pacote::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 14px; margin-top: -30px; background: var(--ambar); opacity: .9; }
-.vm-pend { position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); font-size: 12.5px; font-weight: 600; color: var(--ambar); margin: 0; white-space: nowrap; opacity: 0; }
-.vm-gesto[data-etapa="1"] .vm-pend, .vm-gesto[data-etapa="2"] .vm-pend, .vm-gesto[data-etapa="3"] .vm-pend { opacity: 1; }
-
-/* Etapas em texto */
-.vm-etapas { list-style: none; counter-reset: e; display: grid; gap: 0; border-top: 1px solid var(--linha); }
-.vm-etapas li { counter-increment: e; position: relative; padding: 11px 18px 11px 52px; border-bottom: 1px solid var(--linha); font-size: 14.5px; line-height: 1.4; color: var(--suave); }
-.vm-etapas li::before { content: counter(e); position: absolute; left: 18px; top: 11px; width: 24px; height: 24px; border-radius: 50%; border: 1.5px solid var(--fraco); font-size: 13px; font-weight: 600; text-align: center; line-height: 21px; color: var(--suave); }
-.vm-etapas strong { color: var(--tinta); }
-.vm-gesto[data-etapa="0"] .vm-etapas li:nth-child(1), .vm-gesto[data-etapa="1"] .vm-etapas li:nth-child(2),
-.vm-gesto[data-etapa="2"] .vm-etapas li:nth-child(3), .vm-gesto[data-etapa="3"] .vm-etapas li:nth-child(4) { color: var(--tinta); background: var(--verde-suave); }
-.vm-gesto[data-etapa="0"] .vm-etapas li:nth-child(1)::before, .vm-gesto[data-etapa="1"] .vm-etapas li:nth-child(2)::before,
-.vm-gesto[data-etapa="2"] .vm-etapas li:nth-child(3)::before, .vm-gesto[data-etapa="3"] .vm-etapas li:nth-child(4)::before { background: var(--verde); border-color: var(--verde); color: var(--papel); }
-@media (min-width: 900px) {
-  .vm-etapas { grid-template-columns: repeat(4, 1fr); }
-  .vm-etapas li { border-bottom: 0; border-left: 1px solid var(--linha); padding: 52px 16px 14px; }
-  .vm-etapas li:first-child { border-left: 0; }
-  .vm-etapas li::before { left: 16px; top: 14px; }
+.p-a1, .p-b1, .p-c1, .p-x1 { --x: 5cqi; }
+.p-a2, .p-b2, .p-c2, .p-x2 { --x: 52cqi; }
+.vm-palco :is(.p-a2,.p-b2,.p-c2) { border-left-color: var(--verde); }
+.p-a1, .p-a2 { --y: 94px; --r: -5deg; }
+.p-b1, .p-b2 { --y: 196px; --r: 4deg; }
+.p-c1, .p-c2 { --y: 298px; --r: -3deg; }
+.papel:nth-child(even) { --desvio: -20px; }
+.vm-palco .pendente { --y: 436px; --r: 3deg; background: var(--ambar-suave); border-left: 4px dashed var(--ambar); }
+.pacote {
+  position: absolute; inset: 0 0 auto; height: 401px; padding: 14px 5%;
+  background: var(--noite); box-shadow: 0 7px 0 var(--sinal); color: #fffdf9;
+  font: 600 clamp(19px,4cqi,26px)/1.1 var(--serifa); transform-origin: bottom;
 }
-.vm-legenda { padding: 12px 18px; font-size: 14px; color: var(--suave); border-top: 1px solid var(--linha); background: var(--fundo); }
-
-/* Lista de passos do texto: números, sem bolinhas */
-.vm-passos { list-style: none; counter-reset: p; display: grid; gap: 10px; }
-.vm-passos li { counter-increment: p; padding-left: 34px; position: relative; }
-.vm-passos li::before { content: counter(p); position: absolute; left: 0; top: 1px; width: 24px; height: 24px; border-radius: 50%; background: var(--verde-suave); color: var(--verde); font-weight: 600; font-size: 13px; text-align: center; line-height: 24px; }
-.p-fechamento .estagio-lista dd strong { color: var(--tinta); }
-
-/* Com movimento: o gesto fica fixo enquanto a página rola, e o JS troca data-etapa. */
-html.mov .vm-trilho { height: 330vh; padding-bottom: 0; }
-html.mov .vm-fixo { position: sticky; top: 64px; padding: 14px 0 20px; }
-html.mov .papel { transition: left .9s cubic-bezier(.3,.7,.2,1), top .9s cubic-bezier(.3,.7,.2,1), transform .9s cubic-bezier(.3,.7,.2,1), opacity .5s ease .5s; }
-html.mov .par, html.mov .pacote, html.mov .vm-pend { transition: opacity .5s ease .4s; }
-html.mov .vm-gesto[data-etapa="3"] .pacote { transition: opacity .3s ease; }
-@media (max-width: 899px) {
-  html.mov .vm-palco { height: 360px; }
-  html.mov .vm-etapas li { display: none; padding-top: 8px; padding-bottom: 8px; font-size: 13.5px; }
-  html.mov .vm-legenda { display: none; }
-  html.mov .vm-gesto[data-etapa="0"] .vm-etapas li:nth-child(1), html.mov .vm-gesto[data-etapa="1"] .vm-etapas li:nth-child(2),
-  html.mov .vm-gesto[data-etapa="2"] .vm-etapas li:nth-child(3), html.mov .vm-gesto[data-etapa="3"] .vm-etapas li:nth-child(4) { display: block; }
+.pacote::after { content: ""; display: block; height: 6px; margin-top: 12px; background: repeating-linear-gradient(120deg,#f2b669 0 2px,transparent 2px 5px); }
+.vm-pend { position: absolute; top: 520px; width: 100%; text-align: center; color: var(--ambar); font-size: 14px; font-weight: 600; }
+.par {
+  position: absolute; left: calc(50% - 11px); height: 22px; width: 22px; z-index: 2;
+  border-radius: 50%; background: var(--verde); border: 1px solid var(--papel);
 }
-@media (prefers-reduced-motion: reduce) { .papel, .par, .pacote, .vm-pend { transition: none !important; } }
+.par::after { content: ""; display: block; margin: 3px 7px; width: 5px; height: 10px; border: solid var(--papel); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.par-a { top: 118px; }
+.par-b { top: 220px; }
+.par-c { top: 322px; }
+html.mov [data-cena] [data-etapa="0"] .papel { transform: translate(var(--x),calc(var(--y) - 42px + var(--desvio,0px))) rotate(var(--r)); }
+html.mov [data-cena] [data-etapa="0"] :is(.par,.vm-pend) { opacity: 0; transform: scale(.7); }
+html.mov [data-cena] .vm-gesto:not([data-etapa="3"]) .pacote { opacity: 0; transform: scaleY(.05); }
+html.mov [data-cena] [data-etapa="2"] .papel:not(.pendente) { transform: translate(28cqi,calc(100px + var(--y) * .34)) rotate(var(--r)); }
+html.mov [data-cena] [data-etapa="2"] .par { opacity: 0; }
+html.mov [data-cena] .vm-palco :is(.p-b1,.p-b2,.par-b) { transition-delay: .06s; }
+html.mov [data-cena] .vm-palco :is(.p-c1,.p-c2,.par-c) { transition-delay: .12s; }
+@media (max-width: 450px) {
+  .vm-palco .papel { padding: 7px 5px; font-size: 12px; }
+  .vm-palco .barras { height: 5px; }
+}

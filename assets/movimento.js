@@ -320,6 +320,8 @@
     vivo = true;
     gsap.registerPlugin(ScrollTrigger);
     h.classList.add('mov');
+    // As vitrines têm coreografia própria em vm-cena.js.
+    if (d.body.hasAttribute('data-vitrine')) return;
     marcar();
     var pronto = function () {
       if (!vivo) return;

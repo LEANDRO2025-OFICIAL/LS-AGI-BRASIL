@@ -1,17 +1,16 @@
 /* Erros de envio ao Tribunal de Contas: mensagem seca que se desdobra em três camadas */
 .tc-selo { margin: -8px 0 18px; }
-.tc-fig { margin: 0; background: var(--papel); border: 1px solid var(--linha); border-radius: 20px; box-shadow: var(--sombra); overflow: hidden; }
 .tc-msg { background: var(--noite); color: #e9edf5; padding: 26px 22px 22px; font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; }
 .tc-cod { display: block; font-size: 12.5px; color: #9fb0cc; margin-bottom: 12px; }
 .tc-erro { font-size: clamp(17px, 3.4vw, 28px); line-height: 1.35; font-weight: 600; overflow-wrap: anywhere; }
 .tc-sinal { color: #f0b866; margin-right: 6px; }
 .tc-camadas { position: relative; padding: 4px 0 0 22px; }
 .tc-camadas::before { content: ""; position: absolute; left: 33px; top: 0; bottom: 14px; width: 2px; background: var(--linha); }
-.tc-camada { position: relative; display: grid; grid-template-rows: 1fr; }
-.tc-dobra { min-height: 0; overflow: hidden; }
-.tc-miolo { position: relative; padding: 20px 22px 6px 44px; max-width: 46em; }
-.tc-num { position: absolute; left: 0; top: 19px; width: 24px; height: 24px; border-radius: 50%; background: var(--papel); border: 2px solid var(--azul); color: var(--azul); font: 600 13px/20px var(--sans); text-align: center; }
-.tc-rot { font-family: var(--serifa); font-size: 22px; line-height: 1.2; margin-bottom: 8px; }
+.tc-camada { position: relative; border-bottom: 1px solid var(--linha); }
+.tc-dobra { min-height: 0; overflow: visible; }
+.tc-miolo { position: relative; padding: 24px 0 24px 50px; }
+.tc-num { position: absolute; top: 20px; width: 36px; height: 36px; left: -6px; background: var(--papel); border: 2px solid var(--azul); color: var(--azul); font: 600 18px/32px var(--sans); text-align: center; }
+.tc-rot { font-family: var(--serifa); font-size: 25px; line-height: 1.2; margin-bottom: 8px; }
 .tc-miolo p { color: var(--suave); line-height: 1.55; }
 .tc-regra { margin: 18px 22px 0; padding: 14px 16px; border: 1px dashed var(--azul); border-radius: 10px; background: var(--azul-suave); }
 .tc-regra-t { font-weight: 600; font-size: 15px; color: var(--azul); margin-bottom: 6px; }
@@ -20,12 +19,6 @@
 .tc-regra dt { font-weight: 600; }
 .tc-regra dd { color: var(--suave); }
 .tc-fig .painel-legenda { margin-top: 18px; }
-
-/* Estados ocultos só com html.mov (posto por movimento.js) */
-html.mov .tc-camada { grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows .7s ease, opacity .6s ease; }
-html.mov .tc-camada.aberta { grid-template-rows: 1fr; opacity: 1; }
-html.mov .tc-regra { opacity: 0; transition: opacity .6s ease; }
-html.mov .tc-regra.aberta { opacity: 1; }
 
 .tc-texto { padding: 72px 0; }
 .tc-colunas { display: grid; gap: 48px; }
@@ -45,6 +38,27 @@ html.mov .tc-regra.aberta { opacity: 1; }
   .tc-regra dl div { grid-template-columns: 7em 1fr; }
   .tc-colunas { grid-template-columns: 1fr 1fr; gap: 72px; }
 }
-@media (prefers-reduced-motion: reduce) {
-  html.mov .tc-camada, html.mov .tc-regra { transition: none; }
+.tc-miolo { --origem: translateY(-24px) rotateX(-25deg); transform-origin: top; }
+.tc-camada:is(:hover,:focus-visible) .tc-num { color: var(--papel); background: var(--azul); }
+.tc-regra { --origem: scaleX(.93); transform-origin: left; border: 0; border-left: 4px solid var(--verde); background: var(--verde-suave); border-radius: 0; }
+.tc-regra-t { color: var(--verde); }
+@media (min-width: 900px) {
+  .tc-miolo { display: grid; grid-template-columns: 31% 1fr; gap: 4%; }
+  .tc-miolo p { max-width: 42em; }
+  .tc-regra { margin: 26px 0 0 40px; padding: 24px 44px; }
 }
+@media (max-width: 759px) {
+  .tc-camadas { padding-left: 6px; }
+  .tc-camadas::before { left: 17px; }
+  .tc-regra { margin-inline: 0; }
+}
+
+/* A linha da mensagem desce pelas instruções até a fonte da regra. */
+.tc-camadas::before {
+  background: var(--azul); transform-origin: top; transform: scaleY(var(--leitura,1));
+}
+html.mov [data-cena] .tc-camadas::before { transition: transform .46s var(--curva); }
+html.mov [data-cena] .tc-fig[data-fase="0"] { --leitura: 0; }
+html.mov [data-cena] .tc-fig[data-fase="1"] { --leitura: .09; }
+html.mov [data-cena] .tc-fig[data-fase="2"] { --leitura: .38; }
+html.mov [data-cena] .tc-fig[data-fase="3"] { --leitura: .71; }
