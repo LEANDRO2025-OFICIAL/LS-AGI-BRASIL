@@ -614,8 +614,8 @@ html.mov .mov-item { opacity: 0; }
 /* Mapa ampliado (15/12): números com fonte e espaço da foto do fundador */
 .problema-dados { font-size: .94em; border-left: 3px solid var(--verde); padding-left: 16px; }
 .problema-dados a { white-space: nowrap; }
-.fundador-foto { margin: 0 0 24px; max-width: 220px; }
-.fundador-foto img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 6px; }
+.fundador-foto { margin: 0 0 8px; max-width: 300px; }
+.fundador-foto img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; object-position: center top; border-radius: 6px; }
 
 /* Atlas. As estações seguem o mesmo código visual dos selos. */
 .inicio .mapa {
