@@ -48,3 +48,7 @@ python3 -m http.server 8000
 - Contato apenas pelo e-mail comercial.
 
 Fontes IBM Plex Sans e Source Serif 4 sob a SIL Open Font License (ver `assets/fontes/LICENCA-FONTES.txt`).
+
+## Foto do fundador
+
+O espaço já está no site, oculto até a foto chegar. Para ligar: salve a foto (retrato vertical 4:5, de preferência 480 x 600 px em WebP) como `assets/img/fundador.webp` e apague o atributo `hidden` da `<figure class="fundador-foto">` em `index.html` e `en/index.html`. Use só foto fornecida pelo próprio fundador; nada de imagem da internet ou rosto gerado por IA.
