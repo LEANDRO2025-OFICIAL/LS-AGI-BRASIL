@@ -227,46 +227,19 @@
     desenhar();
   }
 
-  /* GSAP move apenas um relógio. As animações nativas não gravam style. */
+  /* Só liga html.mov com GSAP e movimento permitido. O atlas da abertura (atlas.js) depende dessa marca. */
   function iniciarGravura() {
-    if (!window.gsap || !d.body.animate || !d.body.getAnimations || reduzido()) return;
-    var efeitos = [];
-    var tempo = { ms: 0 };
-    var tween;
-    function mover(el, quadros, duracao, atraso) {
-      var efeito = el.animate(quadros, { duration: duracao, delay: atraso, fill: 'both' });
-      efeito.pause();
-      efeito.currentTime = 0;
-      efeitos.push(efeito);
-    }
-    function encerrar() {
-      if (tween) tween.kill();
-      efeitos.forEach(function (a) { a.cancel(); });
-      efeitos = [];
-    }
+    if (!window.gsap || reduzido()) return;
     function reduzir() {
       if (!reduzido()) { h.classList.add('mov'); return; }
       h.classList.remove('mov');
-      encerrar();
       $$('.rotas').forEach(function (r) { r.getAnimations().forEach(function (a) { a.cancel(); }); });
     }
     if (mq) {
       if (mq.addEventListener) mq.addEventListener('change', reduzir);
       else if (mq.addListener) mq.addListener(reduzir);
     }
-    try {
-      h.classList.add('mov');
-      $$('.fluxos .processo').forEach(function (el, i) {
-        mover(el, [{ transform: 'translateY(-28px)' }, { transform: 'translateY(0)' }], 920, i * 180);
-      });
-      mover($('.fluxos .tracos'), [{ clipPath: 'inset(50% 0)' }, { clipPath: 'inset(0)' }], 1350, 0);
-      tween = gsap.to(tempo, { ms: 1350, duration: 1.35, ease: 'power2.inOut',
-        onUpdate: function () { efeitos.forEach(function (a) { a.currentTime = tempo.ms; }); },
-        onComplete: encerrar });
-    } catch (e) {
-      h.classList.remove('mov');
-      encerrar();
-    }
+    h.classList.add('mov');
   }
 
   var ctx = null;
