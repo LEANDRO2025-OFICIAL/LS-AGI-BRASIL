@@ -21,15 +21,16 @@
 <link rel="preload" href="../assets/fontes/plex-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="../assets/produtos.css">
+<link rel="stylesheet" href="../assets/vm-cena.css">
 <link rel="stylesheet" href="../assets/vm-obras.css">
 <script src="../assets/tema.js"></script>
 <script src="../assets/vendor/gsap.min.js" defer></script>
 <script src="../assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="../assets/site.js" defer></script>
 <script src="../assets/movimento.js" defer></script>
-<script src="../assets/vm-obras.js" defer></script>
+<script src="../assets/vm-cena.js" defer></script>
 </head>
-<body class="p-orgao">
+<body data-vitrine="obras" class="p-orgao">
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
 <header class="topo" id="topo">
@@ -60,8 +61,14 @@
     <div class="p-grade">
       <div>
         <p class="p-publico">Para órgãos públicos que têm obra parada</p>
-        <h1 class="longo">Obras paralisadas</h1>
+        <h1 class="longo"><span class="linha">Obras</span> <span class="linha">paralisadas</span></h1>
         <p class="lead">Painel por obra para o órgão público: mostra por que a obra parou, o que ainda está pendente e qual é o caminho para retomá-la.</p>
+      </div>
+      <div class="gravura" aria-hidden="true" data-inicial="O">
+        <svg viewBox="0 0 560 420" focusable="false">
+          <use class="fundo" href="../assets/vm-gravuras.svg#obras-fundo"/>
+          <use class="frente" href="../assets/vm-gravuras.svg#obras-frente"/>
+        </svg>
       </div>
       <dl class="ficha">
         <div><dt>Status</dt><dd><span class="selo selo-mapa">no mapa</span> Solução em desenho, ainda sem piloto</dd></div>
@@ -76,6 +83,11 @@
   <div class="int">
     <figure class="obra" id="obra" data-fase="4">
       <div class="obra-topo"><h2 id="o-cena-t">A linha do tempo de uma obra</h2><span class="obra-aviso">ilustração, obra fictícia</span></div>
+      <svg class="fio" viewBox="0 0 1000 42" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <use href="#percurso"/>
+        <path id="percurso" pathLength="1" d="M0 32H377L401 8H586L610 32H1000"/>
+        <rect width="1000" height="42"/>
+      </svg>
       <ol class="trilha">
         <li class="no no-1" data-f="1"><span class="pino" aria-hidden="true"></span><div class="no-txt"><h3>Contrato assinado</h3><p>A obra entra no painel com escopo e prazo.</p></div></li>
         <li class="no no-2" data-f="1"><span class="pino" aria-hidden="true"></span><div class="no-txt"><h3>Execução em andamento</h3><p>As medições seguem o ritmo previsto.</p></div></li>

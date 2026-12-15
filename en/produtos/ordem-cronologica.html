@@ -21,15 +21,16 @@
 <link rel="preload" href="../../assets/fontes/plex-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/site.css">
 <link rel="stylesheet" href="../../assets/produtos.css">
+<link rel="stylesheet" href="../../assets/vm-cena.css">
 <link rel="stylesheet" href="../../assets/vm-ordem.css">
 <script src="../../assets/tema.js"></script>
 <script src="../../assets/vendor/gsap.min.js" defer></script>
 <script src="../../assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="../../assets/site.js" defer></script>
 <script src="../../assets/movimento.js" defer></script>
-<script src="../../assets/vm-ordem.js" defer></script>
+<script src="../../assets/vm-cena.js" defer></script>
 </head>
-<body class="p-orgao">
+<body data-vitrine="ordem" class="p-orgao">
 <a class="pular" href="#conteudo">Skip to content</a>
 
 <header class="topo" id="topo">
@@ -60,8 +61,14 @@
     <div class="p-grade">
       <div>
         <p class="p-publico">For public bodies that pay suppliers</p>
-        <h1 class="longo">Chronological order of payments</h1>
+        <h1 class="longo"><span class="linha">Chronological</span> <span class="linha">order of</span> <span class="linha">payments</span></h1>
         <p class="lead">A payment queue for the public body organized by funding source and contract category, with justified exceptions and the monthly publication of the order.</p>
+      </div>
+      <div class="gravura" aria-hidden="true" data-inicial="C">
+        <svg viewBox="0 0 560 420" focusable="false">
+          <use class="fundo" href="../../assets/vm-gravuras.svg#ordem-fundo"/>
+          <use class="frente" href="../../assets/vm-gravuras.svg#ordem-frente"/>
+        </svg>
       </div>
       <dl class="ficha">
         <div><dt>Status</dt><dd><span class="selo selo-mapa">on the map</span> Solution being designed, no pilot yet</dd></div>
@@ -76,6 +83,11 @@
   <div class="int">
     <figure class="fila" id="fila" data-fase="4">
       <div class="fila-topo"><h2 id="q-cena-t">The queue of one week of payments</h2><span class="fila-aviso">illustration, fictitious invoices</span></div>
+      <svg class="fio" viewBox="0 0 1000 42" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <use href="#percurso"/>
+        <path id="percurso" pathLength="1" d="M0 34H252C362 34 303 8 424 8H642C750 8 707 34 801 34H1000"/>
+        <rect width="1000" height="42"/>
+      </svg>
       <div class="trilhos">
         <div class="trilho t1">
           <p class="t-nome"><b>Own revenue</b> services</p>

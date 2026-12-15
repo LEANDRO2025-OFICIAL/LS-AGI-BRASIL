@@ -21,15 +21,16 @@
 <link rel="preload" href="../assets/fontes/plex-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="../assets/produtos.css">
+<link rel="stylesheet" href="../assets/vm-cena.css">
 <link rel="stylesheet" href="../assets/vm-ordem.css">
 <script src="../assets/tema.js"></script>
 <script src="../assets/vendor/gsap.min.js" defer></script>
 <script src="../assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="../assets/site.js" defer></script>
 <script src="../assets/movimento.js" defer></script>
-<script src="../assets/vm-ordem.js" defer></script>
+<script src="../assets/vm-cena.js" defer></script>
 </head>
-<body class="p-orgao">
+<body data-vitrine="ordem" class="p-orgao">
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
 <header class="topo" id="topo">
@@ -60,8 +61,14 @@
     <div class="p-grade">
       <div>
         <p class="p-publico">Para órgãos públicos que pagam fornecedores</p>
-        <h1 class="longo">Ordem cronológica de pagamentos</h1>
+        <h1 class="longo"><span class="linha">Ordem</span> <span class="linha">cronológica</span> <span class="linha">de pagamentos</span></h1>
         <p class="lead">Fila de pagamentos do órgão público organizada por fonte de recurso e por categoria de contrato, com as exceções justificadas e a publicação mensal da ordem.</p>
+      </div>
+      <div class="gravura" aria-hidden="true" data-inicial="O">
+        <svg viewBox="0 0 560 420" focusable="false">
+          <use class="fundo" href="../assets/vm-gravuras.svg#ordem-fundo"/>
+          <use class="frente" href="../assets/vm-gravuras.svg#ordem-frente"/>
+        </svg>
       </div>
       <dl class="ficha">
         <div><dt>Status</dt><dd><span class="selo selo-mapa">no mapa</span> Solução em desenho, ainda sem piloto</dd></div>
@@ -76,6 +83,11 @@
   <div class="int">
     <figure class="fila" id="fila" data-fase="4">
       <div class="fila-topo"><h2 id="q-cena-t">A fila de uma semana de pagamentos</h2><span class="fila-aviso">ilustração, notas fictícias</span></div>
+      <svg class="fio" viewBox="0 0 1000 42" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <use href="#percurso"/>
+        <path id="percurso" pathLength="1" d="M0 34H252C362 34 303 8 424 8H642C750 8 707 34 801 34H1000"/>
+        <rect width="1000" height="42"/>
+      </svg>
       <div class="trilhos">
         <div class="trilho t1">
           <p class="t-nome"><b>Recurso próprio</b> prestação de serviços</p>

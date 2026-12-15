@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420">
+  <!-- Matrizes de impressão. O papel e as tintas seguem o tema da página. -->
+  <defs>
+    <pattern id="hachura" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(34)">
+      <path d="M0 0V6" stroke="currentColor" stroke-width="2"/>
+    </pattern>
+    <pattern id="reticula" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="currentColor"/>
+    </pattern>
+    <path id="mira" d="M-10 0H10M0-10V10" stroke="currentColor" stroke-width="1.5"/>
+    <g id="folha" stroke="currentColor" stroke-width="2">
+      <path d="M0 0H196L226 30V142H0Z" fill="var(--papel)"/>
+      <path d="M196 0V30H226" fill="var(--acento)"/>
+      <path d="M18 20H90" stroke-width="9"/>
+      <path d="M18 46H178M18 58H203M18 70H126M18 98H203M18 110H203M18 122H164"/>
+    </g>
+    <g id="ponto">
+      <circle r="14" fill="none" stroke="currentColor"/>
+      <circle r="7" fill="var(--sinal)" stroke="var(--fundo)" stroke-width="2"/>
+    </g>
+  </defs>
+
+  <!-- Obras. Viaduto em corte, com o vão suspenso nos cabos. -->
+  <g id="obras-fundo">
+    <circle cx="324" cy="189" r="170" fill="url(#reticula)" opacity=".36"/>
+    <circle cx="324" cy="189" r="147" fill="none" stroke="currentColor"/>
+    <path fill="var(--sinal)" d="M177 189a147 147 0 0 1 294 0Z"/>
+    <path d="M8 209H556M8 369H548M86 102V401M469 36V401M194 97V385M367 73V386" fill="none" stroke="currentColor" stroke-dasharray="4 5"/>
+    <path d="M77 369V41H99V369M31 87H443V100H31ZM80 86L88 12 330 86M85 45L34 86M77 303L99 277 77 251 99 225 77 199 99 173 77 147 99 121 77 95" fill="none" stroke="currentColor" stroke-width="3"/>
+    <path d="M28 91H62V122H28ZM110 99H138V119H110Z" fill="currentColor"/>
+    <path d="M150 94H441" stroke="currentColor" stroke-width="10" stroke-dasharray="2 6"/>
+    <use href="#mira" x="469" y="209"/><use href="#mira" x="194" y="369"/>
+  </g>
+  <g id="obras-frente">
+    <path d="M10 239H194V278Q120 278 120 369H82Q82 278 10 278ZM367 239H550V278Q480 278 480 369H442Q442 278 367 278Z" fill="currentColor"/>
+    <path d="M10 239L44 215H194V239ZM367 239V215H518L550 239Z" fill="url(#hachura)" stroke="currentColor" stroke-width="2"/>
+    <path d="M12 258H192M370 258H548" stroke="var(--fundo)" stroke-dasharray="12 6" stroke-width="2"/>
+    <path d="M194 239H367V277H194Z" fill="none" stroke="var(--sinal)" stroke-dasharray="5 4" stroke-width="2"/>
+    <path d="M281 73V129L204 171H357L281 129" fill="none" stroke="currentColor" stroke-width="3"/>
+    <path d="M199 169H363V205H199Z" fill="var(--acento)" stroke="currentColor" stroke-width="3"/>
+    <path d="M204 199L219 175 234 199 249 175 264 199 279 175 294 199 309 175 324 199 339 175 354 199Z" stroke="var(--fundo)" fill="none" stroke-width="2"/>
+    <use href="#ponto" x="281" y="129"/>
+    <path d="M30 376H167M399 376H517" stroke="currentColor" stroke-width="7"/>
+  </g>
+
+  <!-- Transição. A régua desemboca no disco de combinação do cofre. -->
+  <g id="transicao-fundo">
+    <path d="M26 323L288 188 545 295 290 411Z" fill="url(#hachura)" opacity=".5"/>
+    <path d="M80 114L315 16 488 85 255 186Z" fill="var(--acento)"/>
+    <path d="M80 114L255 186V387L80 312Z" fill="currentColor"/>
+    <path d="M255 186L488 85V287L255 387Z" fill="var(--papel)" stroke="currentColor" stroke-width="4"/>
+    <path d="M271 196L473 109V275L271 361Z" fill="url(#reticula)" stroke="currentColor" stroke-width="2"/>
+    <path d="M97 141L235 198M97 152L235 209M97 163L235 220" stroke="var(--fundo)" stroke-width="2"/>
+    <path d="M29 54H524M29 32V75M524 32V75" stroke="currentColor" stroke-dasharray="3 3"/>
+    <use href="#mira" x="488" y="54"/>
+  </g>
+  <g id="transicao-frente">
+    <g transform="matrix(.92 -.39 0 1 369 235)">
+      <circle r="72" fill="var(--papel)" stroke="currentColor" stroke-width="4"/>
+      <circle r="60" fill="none" stroke="currentColor" stroke-width="12" stroke-dasharray="2 6"/>
+      <circle r="46" fill="var(--acento)"/>
+      <path d="M0-37V37M-37 0H37" stroke="var(--fundo)" stroke-width="7" transform="rotate(30)"/>
+      <circle r="11" fill="var(--sinal)"/>
+      <path d="M-8-88H8L0-72Z" fill="var(--sinal)"/>
+    </g>
+    <path d="M47 228L212 297" stroke="var(--fundo)" stroke-width="38" stroke-dasharray="12 3"/>
+    <path d="M209 296L239 309" stroke="var(--sinal)" stroke-width="68" stroke-dasharray="12 3"/>
+    <path d="M23 256L252 352" stroke="var(--sinal)" stroke-width="2"/>
+  </g>
+
+  <!-- Tribunal. Três planos de leitura e o sinal do terminal. -->
+  <g id="tribunal-fundo">
+    <path d="M46 278L291 167 519 267 274 391Z" fill="url(#hachura)"/>
+    <path d="M80 73V305M281 20V403M485 94V302" stroke="currentColor" stroke-dasharray="4 4"/>
+    <g transform="matrix(1.1 .46 -1.2 .55 241 118)">
+      <use href="#folha" y="85"/>
+      <use href="#folha" x="-76" y="15"/>
+    </g>
+    <use href="#mira" x="80" y="73"/><use href="#mira" x="485" y="302"/>
+  </g>
+  <g id="tribunal-frente">
+    <g transform="matrix(1.1 .46 -1.2 .55 241 20)">
+      <path d="M0 0H226V142H0Z" fill="currentColor"/>
+      <path d="M23 22L46 43 23 64M58 63H103" fill="none" stroke="var(--fundo)" stroke-width="9"/>
+      <path d="M24 95H204M24 111H154" stroke="var(--fundo)" stroke-width="3"/>
+      <path d="M126 63H213" stroke="var(--sinal)" stroke-width="20"/>
+    </g>
+    <path d="M413 140H505V338H329" stroke="var(--sinal)" stroke-width="4" fill="none"/>
+    <use href="#ponto" x="412" y="140"/><use href="#ponto" x="505" y="239"/><use href="#ponto" x="329" y="338"/>
+  </g>
+
+  <!-- Fechamento. Recibos soltos entram na cinta do livro-caixa. -->
+  <g id="fechamento-fundo">
+    <circle cx="270" cy="214" r="177" fill="url(#hachura)" opacity=".4"/>
+    <path d="M31 343H525M102 61V392M465 40V390" stroke="currentColor" stroke-dasharray="4 5"/>
+    <g transform="translate(18 129) rotate(-22)"><use href="#folha"/></g>
+    <g transform="translate(318 32) rotate(21)"><use href="#folha"/></g>
+    <use href="#mira" x="102" y="343"/><use href="#mira" x="465" y="343"/>
+  </g>
+  <g id="fechamento-frente" transform="rotate(-9 280 210)">
+    <path d="M121 121H422V367H121Z" fill="currentColor"/>
+    <path d="M139 107H436V350H139Z" fill="var(--papel)" stroke="currentColor" stroke-width="3"/>
+    <path d="M156 92H450V335H156Z" fill="var(--acento)" stroke="currentColor" stroke-width="3"/>
+    <path d="M170 92V334M197 128H363M197 139H313" stroke="var(--fundo)" stroke-width="2"/>
+    <path d="M121 209L156 182H450V244H156L121 272Z" fill="var(--sinal)"/>
+    <path d="M121 209L156 182V244L121 272Z" opacity=".38"/>
+    <path d="M269 212L284 226 314 198" stroke="#fffdf9" stroke-width="7" fill="none"/>
+    <path d="M360 303H430" stroke="var(--fundo)" stroke-width="21" stroke-dasharray="2 4 1 3 5 3"/>
+  </g>
+
+  <!-- Ordem. Três trilhos e o desvio da quarta nota. -->
+  <g id="ordem-fundo">
+    <path d="M21 286L408 40 544 146 158 393Z" fill="url(#reticula)" opacity=".38"/>
+    <g transform="matrix(1 -.63 1 .78 16 266)" stroke="currentColor">
+      <path d="M0 0H385M0 76H385M0 152H385" stroke-width="26" stroke-dasharray="2 7"/>
+      <path d="M0-8H385M0 8H385M0 68H385M0 84H385M0 144H385M0 160H385" stroke-width="3"/>
+    </g>
+    <use href="#mira" x="85" y="93"/><use href="#mira" x="468" y="326"/>
+  </g>
+  <g id="ordem-frente">
+    <defs><g id="bilhete">
+      <path d="M0 0L58-37 102-3 45 34Z" fill="var(--papel)" stroke="currentColor" stroke-width="2"/>
+      <path d="M0 0L45 34 102-3V20L45 57 0 23Z" fill="currentColor"/>
+      <path d="M12 4L63-28M22 11L73-21" stroke="var(--acento)" stroke-width="3"/>
+    </g></defs>
+    <use href="#bilhete" x="191" y="153"/><use href="#bilhete" x="266" y="106"/><use href="#bilhete" x="340" y="59"/>
+    <use href="#bilhete" x="136" y="295"/><use href="#bilhete" x="208" y="249"/>
+    <use href="#bilhete" x="207" y="353"/>
+    <path d="M453 125C235-69 46 105 78 211" fill="none" stroke="var(--sinal)" stroke-width="4" stroke-dasharray="11 5"/>
+    <path d="M29 215L88 178 132 212 74 249 29 215V239L74 273 132 236V212L74 249 29 215Z" fill="var(--sinal)" stroke="currentColor" stroke-width="2"/>
+    <path d="M67 193L79 211 90 190Z" fill="currentColor"/>
+  </g>
+
+  <!-- Emergência. Escala de doze meses e batente no fim do arco. -->
+  <g id="emergencia-fundo" transform="translate(286 211)">
+    <circle r="193" stroke="currentColor" fill="none"/>
+    <circle r="178" fill="none" stroke="currentColor" stroke-width="22" stroke-dasharray="2 7.32"/>
+    <circle r="151" fill="none" stroke="currentColor" stroke-width="27" pathLength="120" stroke-dasharray=".5 9.5"/>
+    <circle r="116" fill="url(#hachura)" opacity=".36"/>
+    <path d="M-240 0H240M0-210V209" stroke="currentColor" stroke-dasharray="3 5"/>
+    <path d="M0-125A125 125 0 1 1-125 0" stroke="var(--acento)" fill="none" stroke-width="24"/>
+    <path d="M-125 0A125 125 0 0 1 0-125" stroke="var(--sinal)" fill="none" stroke-width="24"/>
+  </g>
+  <g id="emergencia-frente" transform="translate(286 211)">
+    <path d="M-10 0L0-188 10 0 0 66Z" transform="rotate(-28)" fill="currentColor" stroke="var(--papel)" stroke-width="2"/>
+    <circle r="24" fill="currentColor"/><circle r="7" fill="var(--fundo)"/>
+    <path d="M-13-201H13L0-177Z" fill="var(--sinal)"/>
+    <use href="#ponto" x="123" y="-23"/><use href="#ponto" x="31" y="121"/><use href="#ponto" x="-119" y="39"/>
+  </g>
+
+  <!-- Radar. Curvas de nível e feixe calibrado nos pontos do diagrama. -->
+  <g id="radar-fundo">
+    <g fill="none" stroke="currentColor" opacity=".55">
+      <path id="curva" d="M5 269Q53 267 73 183T177 89T305 41M548 143Q499 136 475 218T396 295T263 369T146 394"/>
+      <use href="#curva" x="5" y="10"/><use href="#curva" x="10" y="20"/>
+      <use href="#curva" x="15" y="30"/><use href="#curva" x="20" y="40"/>
+      <use href="#curva" x="-5" y="-10"/><use href="#curva" x="-10" y="-20"/>
+      <use href="#curva" x="-15" y="-30"/><use href="#curva" x="-20" y="-40"/>
+    </g>
+    <circle cx="280" cy="210" r="184" fill="var(--noite)"/>
+    <circle cx="280" cy="210" r="194" stroke="currentColor" stroke-width="10" stroke-dasharray="1 6" fill="none"/>
+    <g stroke="#95cbcb" fill="none">
+      <circle cx="280" cy="210" r="169"/><circle cx="280" cy="210" r="116"/>
+      <circle cx="280" cy="210" r="63"/><path d="M96 210H464M280 26V394" stroke-dasharray="4 5"/>
+    </g>
+  </g>
+  <g id="radar-frente">
+    <path d="M280 210L213 55A169 169 0 0 1 405 96Z" fill="#69e2c7" opacity=".35"/>
+    <path d="M280 210L426 76" stroke="#89f3d8" stroke-width="3"/>
+    <g color="#88e3d4">
+      <use href="#ponto" x="220" y="175"/><use href="#ponto" x="297" y="162"/>
+      <use href="#ponto" x="339" y="312"/><use href="#ponto" x="245" y="115"/>
+      <circle cx="365" cy="195" r="5" fill="currentColor"/><circle cx="256" cy="262" r="5" fill="currentColor"/>
+      <circle cx="137" cy="248" r="5" fill="currentColor"/>
+    </g>
+    <path d="M339 312L404 356H524M245 115L170 54H42" stroke="var(--sinal)" stroke-width="2" fill="none"/>
+    <use href="#mira" x="524" y="356"/><use href="#mira" x="42" y="54"/>
+  </g>
+
+  <!-- Secretariado. Dois corredores liberados, um documento retido. -->
+  <g id="secretariado-fundo">
+    <path d="M8 276L282 135 551 270 276 407Z" fill="url(#hachura)" opacity=".45"/>
+    <path d="M70 274V63L224 139V351L204 341V152L90 95V284Z" fill="var(--acento)"/>
+    <path d="M224 351V139L426 38V250Z" fill="currentColor"/>
+    <path d="M70 63L273 0 426 38 224 139Z" fill="url(#reticula)"/>
+    <path d="M244 168L408 86M244 224L408 142M244 280L408 198" stroke="var(--fundo)" stroke-width="19"/>
+    <path d="M244 168L408 86M244 224L408 142" stroke="var(--acento)" stroke-width="10"/>
+    <path d="M244 280L408 198" stroke="var(--sinal)" stroke-width="10"/>
+  </g>
+  <g id="secretariado-frente">
+    <g transform="matrix(.69 -.345 .74 .37 270 154)"><use href="#folha"/></g>
+    <g transform="matrix(.69 -.345 .74 .37 292 202)"><use href="#folha"/></g>
+    <g transform="matrix(.58 -.29 .64 .32 9 237)"><use href="#folha"/></g>
+    <path d="M258 322L434 234" stroke="var(--sinal)" stroke-width="3" stroke-dasharray="6 4"/>
+    <use href="#ponto" x="343" y="279"/>
+  </g>
+</svg>

@@ -21,15 +21,16 @@
 <link rel="preload" href="../../assets/fontes/plex-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/site.css">
 <link rel="stylesheet" href="../../assets/produtos.css">
+<link rel="stylesheet" href="../../assets/vm-cena.css">
 <link rel="stylesheet" href="../../assets/vm-fechamento.css">
 <script src="../../assets/tema.js"></script>
 <script src="../../assets/vendor/gsap.min.js" defer></script>
 <script src="../../assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="../../assets/site.js" defer></script>
 <script src="../../assets/movimento.js" defer></script>
-<script src="../../assets/vm-fechamento.js" defer></script>
+<script src="../../assets/vm-cena.js" defer></script>
 </head>
-<body class="p-licitante p-fechamento">
+<body data-vitrine="fechamento" class="p-licitante p-fechamento">
 <a class="pular" href="#conteudo">Skip to content</a>
 
 <header class="topo" id="topo">
@@ -60,8 +61,14 @@
     <div class="p-grade">
       <div>
         <p class="p-publico">For small and medium businesses <span class="selo selo-mapa">On the map</span></p>
-        <h1 class="longo">Month-end close</h1>
+        <h1 class="longo"><span class="linha">Month-end</span> <span class="linha">close</span></h1>
         <p class="lead">Brings together company finances, bank reconciliation and the hand-off to the accountant: it matches the bank statement to the entries and builds a single package of invoices, statements and receipts, with whatever did not match set apart as pending.</p>
+      </div>
+      <div class="gravura" aria-hidden="true" data-inicial="M">
+        <svg viewBox="0 0 560 420" focusable="false">
+          <use class="fundo" href="../../assets/vm-gravuras.svg#fechamento-fundo"/>
+          <use class="frente" href="../../assets/vm-gravuras.svg#fechamento-frente"/>
+        </svg>
       </div>
       <dl class="ficha">
         <div><dt>Status</dt><dd>On the map, in design</dd></div><div><dt>Brings together</dt><dd>Company finances, Bank reconciliation, Month-end close with the accountant</dd></div><div><dt>Delivers</dt><dd>One package per month for the accountant, plus the list of pending items</dd></div><div><dt>Code</dt><dd>Does not exist yet</dd></div>
@@ -75,6 +82,11 @@
     <div class="int">
       <figure class="vm-gesto" data-etapa="3" aria-label="Illustration of loose papers that match up in pairs, are stacked into a closed package for the accountant, while whatever did not match is kept apart as pending. Fictitious data.">
         <div class="vm-topo"><span class="vm-titulo">From loose paper to the month package</span><span class="painel-aviso">illustration, fictitious data</span></div>
+        <svg class="fio" viewBox="0 0 1000 42" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <use href="#percurso"/>
+          <path id="percurso" pathLength="1" d="M0 34H219L245 8H321L347 34H536L562 8H638L664 34H851L877 8H1000"/>
+          <rect width="1000" height="42"/>
+        </svg>
         <div class="vm-palco" aria-hidden="true">
           <div class="papel p-a1"><b>Invoice XML</b><i>outgoing</i><span class="barras" aria-hidden="true"></span></div><div class="papel p-a2"><b>Statement line</b><i>money in</i><span class="barras" aria-hidden="true"></span></div><div class="papel p-b1"><b>Invoice XML</b><i>incoming</i><span class="barras" aria-hidden="true"></span></div><div class="papel p-b2"><b>Statement line</b><i>money out</i><span class="barras" aria-hidden="true"></span></div><div class="papel p-c1"><b>Receipt</b><i>of payment</i><span class="barras" aria-hidden="true"></span></div><div class="papel p-c2"><b>Statement line</b><i>money out</i><span class="barras" aria-hidden="true"></span></div><div class="papel p-x1 pendente"><b>Statement line</b><i>no entry</i><span class="barras" aria-hidden="true"></span></div><div class="papel p-x2 pendente"><b>Invoice XML</b><i>no payment</i><span class="barras" aria-hidden="true"></span></div>
           <span class="par par-a"></span><span class="par par-b"></span><span class="par par-c"></span>

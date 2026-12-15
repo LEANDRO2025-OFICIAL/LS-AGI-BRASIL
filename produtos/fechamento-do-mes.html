@@ -21,15 +21,16 @@
 <link rel="preload" href="../assets/fontes/plex-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="../assets/produtos.css">
+<link rel="stylesheet" href="../assets/vm-cena.css">
 <link rel="stylesheet" href="../assets/vm-fechamento.css">
 <script src="../assets/tema.js"></script>
 <script src="../assets/vendor/gsap.min.js" defer></script>
 <script src="../assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="../assets/site.js" defer></script>
 <script src="../assets/movimento.js" defer></script>
-<script src="../assets/vm-fechamento.js" defer></script>
+<script src="../assets/vm-cena.js" defer></script>
 </head>
-<body class="p-licitante p-fechamento">
+<body data-vitrine="fechamento" class="p-licitante p-fechamento">
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
 <header class="topo" id="topo">
@@ -60,8 +61,14 @@
     <div class="p-grade">
       <div>
         <p class="p-publico">Para pequenas e médias empresas <span class="selo selo-mapa">No mapa</span></p>
-        <h1 class="longo">Fechamento do mês</h1>
+        <h1 class="longo"><span class="linha">Fechamento</span> <span class="linha">do mês</span></h1>
         <p class="lead">Reúne o financeiro da empresa, a conciliação bancária e a entrega ao contador: casa o extrato com os lançamentos e monta um pacote único de notas, extratos e comprovantes, com o que não casou separado como pendência.</p>
+      </div>
+      <div class="gravura" aria-hidden="true" data-inicial="F">
+        <svg viewBox="0 0 560 420" focusable="false">
+          <use class="fundo" href="../assets/vm-gravuras.svg#fechamento-fundo"/>
+          <use class="frente" href="../assets/vm-gravuras.svg#fechamento-frente"/>
+        </svg>
       </div>
       <dl class="ficha">
         <div><dt>Status</dt><dd>No mapa, em desenho</dd></div><div><dt>Reúne</dt><dd>Financeiro da empresa, Conciliação bancária, Fechamento do mês com o contador</dd></div><div><dt>Entrega</dt><dd>Um pacote do mês para o contador, mais a lista de pendências</dd></div><div><dt>Código</dt><dd>Ainda não existe</dd></div>
@@ -75,6 +82,11 @@
     <div class="int">
       <figure class="vm-gesto" data-etapa="3" aria-label="Ilustração de papéis soltos que se casam em pares, são empilhados num pacote fechado para o contador, enquanto o que não casou fica separado como pendência. Dados fictícios.">
         <div class="vm-topo"><span class="vm-titulo">Do papel solto ao pacote do mês</span><span class="painel-aviso">ilustração, dados fictícios</span></div>
+        <svg class="fio" viewBox="0 0 1000 42" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <use href="#percurso"/>
+          <path id="percurso" pathLength="1" d="M0 34H219L245 8H321L347 34H536L562 8H638L664 34H851L877 8H1000"/>
+          <rect width="1000" height="42"/>
+        </svg>
         <div class="vm-palco" aria-hidden="true">
           <div class="papel p-a1"><b>XML da nota</b><i>saída</i><span class="barras" aria-hidden="true"></span></div><div class="papel p-a2"><b>Linha do extrato</b><i>entrada de dinheiro</i><span class="barras" aria-hidden="true"></span></div><div class="papel p-b1"><b>XML da nota</b><i>entrada</i><span class="barras" aria-hidden="true"></span></div><div class="papel p-b2"><b>Linha do extrato</b><i>saída de dinheiro</i><span class="barras" aria-hidden="true"></span></div><div class="papel p-c1"><b>Comprovante</b><i>de pagamento</i><span class="barras" aria-hidden="true"></span></div><div class="papel p-c2"><b>Linha do extrato</b><i>saída de dinheiro</i><span class="barras" aria-hidden="true"></span></div><div class="papel p-x1 pendente"><b>Linha do extrato</b><i>sem lançamento</i><span class="barras" aria-hidden="true"></span></div><div class="papel p-x2 pendente"><b>XML da nota</b><i>sem pagamento</i><span class="barras" aria-hidden="true"></span></div>
           <span class="par par-a"></span><span class="par par-b"></span><span class="par par-c"></span>

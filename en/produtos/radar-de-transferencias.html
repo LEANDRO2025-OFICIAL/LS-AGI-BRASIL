@@ -21,15 +21,16 @@
 <link rel="preload" href="../../assets/fontes/plex-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/site.css">
 <link rel="stylesheet" href="../../assets/produtos.css">
+<link rel="stylesheet" href="../../assets/vm-cena.css">
 <link rel="stylesheet" href="../../assets/vm-radar.css">
 <script src="../../assets/tema.js"></script>
 <script src="../../assets/vendor/gsap.min.js" defer></script>
 <script src="../../assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="../../assets/site.js" defer></script>
 <script src="../../assets/movimento.js" defer></script>
-<script src="../../assets/vm-radar.js" defer></script>
+<script src="../../assets/vm-cena.js" defer></script>
 </head>
-<body class="p-orgao">
+<body data-vitrine="radar" class="p-orgao">
 <a class="pular" href="#conteudo">Skip to content</a>
 
 <header class="topo" id="topo">
@@ -60,8 +61,14 @@
     <div class="p-grade">
       <div>
         <p class="p-publico">For municipalities that want to secure funding</p>
-        <h1 class="longo">Transfer radar</h1>
+        <h1 class="longo"><span class="linha">Transfer</span> <span class="linha">radar</span></h1>
         <p class="lead">A radar for the municipality: it shows the federal and state programs and amendments with an open deadline that fit its profile, with the documents each one asks for and the cut-off date.</p>
+      </div>
+      <div class="gravura" aria-hidden="true" data-inicial="T">
+        <svg viewBox="0 0 560 420" focusable="false">
+          <use class="fundo" href="../../assets/vm-gravuras.svg#radar-fundo"/>
+          <use class="frente" href="../../assets/vm-gravuras.svg#radar-frente"/>
+        </svg>
       </div>
       <dl class="ficha">
         <div><dt>Status</dt><dd><span class="selo selo-mapa">on the map</span> Solution being designed, no pilot yet</dd></div>
@@ -76,9 +83,14 @@
   <div class="int">
     <figure class="radar" id="radar" data-fase="3">
       <div class="vr-topo"><h2 id="vr-t">One radar sweep</h2><span class="vr-aviso">illustration, fictitious programs</span></div>
+      <svg class="fio" viewBox="0 0 1000 42" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <use href="#percurso"/>
+        <path id="percurso" pathLength="1" d="M0 24H190L208 9 225 24H403L421 34 439 24H636L654 6 672 24H820L838 12 856 24H1000"/>
+        <rect width="1000" height="42"/>
+      </svg>
       <div class="vr-corpo">
         <svg class="vr-svg" viewBox="0 0 340 340" role="img" aria-label="Radar with seven fictitious programs, A to G, placed by how close the deadline is. Four fit the municipality profile: B, A, G and D.">
-          <g class="vr-aneis" fill="none">
+          <circle class="vr-escala" cx="170" cy="170" r="151" fill="none"/><g class="vr-aneis" fill="none">
             <circle cx="170" cy="170" r="60"/><circle cx="170" cy="170" r="110"/><circle cx="170" cy="170" r="160"/>
             <line x1="170" y1="10" x2="170" y2="330"/><line x1="10" y1="170" x2="330" y2="170"/>
           </g>

@@ -1,14 +1,14 @@
 /* Transição de governo: régua do mandato, caixa por fonte e cofre.
    Estado final é o padrão (sem JS, sem GSAP ou com movimento reduzido). */
 .vm-selo { font-size: 14px; vertical-align: middle; letter-spacing: 0; font-family: var(--sans); margin-left: 6px; white-space: nowrap; }
-.vm-corpo { padding: 24px 22px 28px; display: grid; gap: 34px; }
-@media (min-width: 900px) { .vm-corpo { padding: 34px 36px 38px; } }
+.vm { background: none; border: none; box-shadow: none; overflow: visible; }
+.vm-corpo { display: grid; gap: 34px; }
 .vm-sub { font-family: var(--serifa); font-size: 18px; line-height: 1.2; margin-bottom: 14px; }
 
 /* Régua */
 .vm-segs { list-style: none; display: grid; grid-template-columns: repeat(12, 1fr); gap: 3px; padding: 0; margin: 0; }
-.vm-seg { height: 22px; background: var(--azul-suave); border-radius: 3px; }
-.vm-seg.vm-jan { background: var(--ambar); height: 34px; align-self: end; }
+.vm-seg { height: 32px; background: repeating-linear-gradient(115deg, var(--azul) 0 1px, transparent 1px 6px); }
+.vm-seg.vm-jan { background: var(--ambar); height: 60px; align-self: end; }
 .vm-segs { align-items: end; }
 .vm-marcas { display: flex; justify-content: space-between; gap: 12px; margin-top: 8px; font-size: 13.5px; color: var(--suave); }
 .vm-janela { display: flex; justify-content: flex-end; margin-top: 10px; }
@@ -23,7 +23,7 @@
 .vm-fa .vm-caixa { transform: scaleX(.62); }
 .vm-fb .vm-caixa { transform: scaleX(.38); }
 .vm-fc .vm-caixa { transform: scaleX(.14); }
-.vm-desp { position: absolute; inset: 0 auto 0 0; width: 46%; display: flex; align-items: center; padding-left: 8px; border: 2px dashed var(--glosa); border-radius: 5px; background: var(--papel); }
+.vm-desp { position: absolute; inset: 0 auto 0 14%; width: max(46%, 118px); display: flex; align-items: center; padding-left: 8px; border: 2px dashed var(--glosa); border-radius: 5px; background: var(--papel); }
 .vm-desp span { font-size: 13px; font-weight: 600; color: var(--glosa); white-space: nowrap; }
 .vm-alerta { display: grid; grid-template-columns: 14px 1fr; gap: 12px; align-items: start; margin-top: 18px; padding: 14px 16px; border-left: 4px solid var(--glosa); background: var(--fundo); border-radius: 0 10px 10px 0; font-size: 15px; line-height: 1.45; }
 .vm-luz { width: 14px; height: 14px; border-radius: 50%; background: var(--glosa); margin-top: 4px; box-shadow: 0 0 0 5px color-mix(in srgb, var(--glosa) 25%, transparent); }
@@ -34,7 +34,6 @@
 .vm-svg { width: 120px; height: auto; max-width: 100%; overflow: visible; }
 .vm-corpo-c { fill: var(--noite-2); }
 .vm-tampa-r { fill: var(--azul); }
-.vm-fecho { fill: var(--ambar); }
 .vm-pacote rect { fill: var(--papel); stroke: var(--ambar); stroke-width: 2; }
 .vm-pacote path { stroke: var(--ambar); stroke-width: 2; fill: none; }
 .vm-pacote { transform: translateY(26px); }
@@ -54,28 +53,24 @@
 .vm-passos li::before { content: counter(p); position: absolute; left: 0; top: -2px; width: 34px; height: 34px; border-radius: 50%; border: 1.5px solid var(--azul); color: var(--azul); font-family: var(--serifa); font-size: 18px; display: grid; place-items: center; }
 .vm-passos li:not(:last-child)::after { content: ""; position: absolute; left: 16.5px; top: 36px; bottom: 4px; width: 1px; background: var(--linha); }
 .vm-colunas p { max-width: 38em; margin-bottom: 14px; }
-
-/* Movimento: estados iniciais só com html.mov; .vm-roda é posta pelo JS ao entrar na tela */
-@media (prefers-reduced-motion: no-preference) {
-  html.mov .vm .vm-seg.vm-jan { transform: scaleY(.5); transform-origin: bottom; }
-  html.mov .vm .vm-caixa { transform: scaleX(1); }
-  html.mov .vm .vm-desp, html.mov .vm .vm-alerta { opacity: 0; }
-  html.mov .vm .vm-luz { opacity: .25; }
-  html.mov .vm .vm-tampa { transform: translateY(-22px) rotate(-8deg); transform-origin: left bottom; }
-  html.mov .vm .vm-pacote { transform: translateY(0); }
-  html.mov .vm .vm-entrega, html.mov .vm .vm-itens { opacity: .35; }
-
-  html.mov .vm .vm-seg, html.mov .vm .vm-caixa, html.mov .vm .vm-desp, html.mov .vm .vm-alerta, html.mov .vm .vm-luz,
-  html.mov .vm .vm-tampa, html.mov .vm .vm-pacote, html.mov .vm .vm-entrega, html.mov .vm .vm-itens { transition: transform 1.6s cubic-bezier(.22,.7,.25,1), opacity .7s ease; }
-
-  html.mov .vm.vm-roda .vm-seg.vm-jan { transform: none; }
-  html.mov .vm.vm-roda .vm-fa .vm-caixa { transform: scaleX(.62); transition-delay: .5s; }
-  html.mov .vm.vm-roda .vm-fb .vm-caixa { transform: scaleX(.38); transition-delay: .7s; }
-  html.mov .vm.vm-roda .vm-fc .vm-caixa { transform: scaleX(.14); transition-delay: .9s; }
-  html.mov .vm.vm-roda .vm-desp, html.mov .vm.vm-roda .vm-alerta { opacity: 1; transition-delay: 2.5s; }
-  html.mov .vm.vm-roda .vm-luz { opacity: 1; animation: vm-pulsa 1.4s ease-in-out 2.5s 3; }
-  html.mov .vm.vm-roda .vm-pacote { transform: translateY(26px); transition-delay: 3.4s; }
-  html.mov .vm.vm-roda .vm-tampa { transform: none; transition-delay: 4.2s; }
-  html.mov .vm.vm-roda .vm-entrega, html.mov .vm.vm-roda .vm-itens { opacity: 1; transition-delay: 4.8s; }
+.vm-seg { transform-origin: bottom; --origem: scaleY(.06); }
+.vm-fonte:is(:hover,:focus-visible) .vm-trilho { outline: 2px solid var(--azul); }
+.vm-tampa { transform-origin: left bottom; }
+@media (min-width: 930px) {
+  .vm-corpo { grid-template-columns: 1.4fr 1fr; gap: 42px 64px; }
+  .vm-regua { grid-column: 1/-1; }
+  .vm-cofre { border: 0; border-left: 1px solid var(--linha); padding: 0 0 0 36px; }
 }
-@keyframes vm-pulsa { 50% { box-shadow: 0 0 0 10px color-mix(in srgb, var(--glosa) 8%, transparent); } }
+html.mov [data-cena] :is(.vm-caixa,.vm-desp,.vm-alerta,.vm-tampa,.vm-pacote) { transition: transform .54s var(--curva), opacity .32s; }
+html.mov [data-cena] .vm:is([data-fase="0"],[data-fase="1"]) .vm-caixa { transform: scaleX(1); }
+.vm-fb .vm-caixa { transition-delay: .08s; }
+.vm-fc .vm-caixa { transition-delay: .16s; }
+html.mov [data-cena] .vm:is([data-fase="0"],[data-fase="1"],[data-fase="2"]) :is(.vm-desp,.vm-alerta):not(:focus-within):not(.vm-fonte:focus-within *) { opacity: 0; transform: translateX(14px); }
+html.mov [data-cena] .vm:not([data-fase="4"]) .vm-pacote { transform: translateY(-6px); }
+html.mov [data-cena] .vm:not([data-fase="4"]) .vm-tampa { transform: translateY(-18px) rotate(-14deg); }
+html.mov [data-cena] .vm[data-fase="4"] .vm-tampa { transition-delay: .2s; }
+.vm-disco { transform-origin: 60px 65px; }
+.vm-disco circle { fill: var(--papel); stroke: var(--ambar); stroke-width: 3; }
+.vm-disco path { stroke: var(--azul); stroke-width: 3; }
+html.mov [data-cena] .vm:not([data-fase="4"]) .vm-disco { transform: rotate(-125deg); }
+html.mov [data-cena] .vm[data-fase="4"] .vm-disco { transition: transform .46s .48s var(--curva); }

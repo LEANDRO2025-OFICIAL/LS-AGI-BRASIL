@@ -21,15 +21,16 @@
 <link rel="preload" href="../../assets/fontes/plex-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/site.css">
 <link rel="stylesheet" href="../../assets/produtos.css">
+<link rel="stylesheet" href="../../assets/vm-cena.css">
 <link rel="stylesheet" href="../../assets/vm-transicao.css">
 <script src="../../assets/tema.js"></script>
 <script src="../../assets/vendor/gsap.min.js" defer></script>
 <script src="../../assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="../../assets/site.js" defer></script>
 <script src="../../assets/movimento.js" defer></script>
-<script src="../../assets/vm-transicao.js" defer></script>
+<script src="../../assets/vm-cena.js" defer></script>
 </head>
-<body class="p-orgao">
+<body data-vitrine="transicao" class="p-orgao">
 <a class="pular" href="#conteudo">Skip to content</a>
 
 <header class="topo" id="topo">
@@ -60,8 +61,14 @@
     <div class="p-grade">
       <div>
         <p class="p-publico">For city halls, municipal councils and autonomous agencies, especially at the end of a term</p>
-        <h1 class="longo">Government transition <span class="selo selo-dev vm-selo">On the map</span></h1>
+        <h1 class="longo"><span class="linha">Government</span> <span class="linha">transition</span> <span class="selo selo-dev vm-selo">On the map</span></h1>
         <p class="lead">A solution for the public body that warns when a new expense does not fit the cash of a funding source in the last two four-month periods of the term, and hands the incoming manager a vault of open contracts, deadlines and obligations.</p>
+      </div>
+      <div class="gravura" aria-hidden="true" data-inicial="G">
+        <svg viewBox="0 0 560 420" focusable="false">
+          <use class="fundo" href="../../assets/vm-gravuras.svg#transicao-fundo"/>
+          <use class="frente" href="../../assets/vm-gravuras.svg#transicao-frente"/>
+        </svg>
       </div>
       <dl class="ficha"><div><dt>Status</dt><dd>On the solutions map, in design; not live</dd></div><div><dt>Combines</dt><dd>Cash by source at the end of the term and Government transition vault</dd></div><div><dt>Legal basis</dt><dd>Art. 42 of Complementary Law 101/2000</dd></div><div><dt>Contact</dt><dd>lslicitacoes22@gmail.com</dd></div></dl>
     </div>
@@ -72,7 +79,12 @@
   <div class="int">
     <figure class="painel vm" aria-label="Illustration of the term ruler, with the last two four-month periods highlighted, the cash of three funding sources going down, the alert for an expense that does not fit and the vault handed to the incoming manager. Fictitious data.">
       <div class="painel-topo"><span class="painel-titulo">Term ruler, cash by source and transition vault</span><span class="painel-aviso">illustration, fictitious data</span></div>
-      <div class="vm-corpo" aria-hidden="true">
+      <svg class="fio" viewBox="0 0 1000 42" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <use href="#percurso"/>
+        <path id="percurso" pathLength="1" d="M0 9H336V19H614V33H852V10H1000"/>
+        <rect width="1000" height="42"/>
+      </svg>
+      <div class="vm-corpo">
         <div class="vm-regua">
           <ol class="vm-segs" role="presentation"><li class="vm-seg"></li><li class="vm-seg"></li><li class="vm-seg"></li><li class="vm-seg"></li><li class="vm-seg"></li><li class="vm-seg"></li><li class="vm-seg"></li><li class="vm-seg"></li><li class="vm-seg"></li><li class="vm-seg"></li><li class="vm-seg vm-jan"></li><li class="vm-seg vm-jan"></li></ol>
           <div class="vm-marcas"><span>start of term</span><span>December 2028</span></div>
@@ -84,11 +96,11 @@
           <p class="vm-alerta"><span class="vm-luz"></span><span><strong>Alert: the new expense on Source C does not fit the cash that remains.</strong> The solution flags it before the body takes on the obligation.</span></p>
         </div>
         <div class="vm-cofre">
-          <svg class="vm-svg" viewBox="0 0 120 96" width="120" height="96" focusable="false">
+          <svg class="vm-svg" aria-hidden="true" viewBox="0 0 120 96" width="120" height="96" focusable="false">
             <g class="vm-pacote"><rect x="38" y="6" width="44" height="26" rx="3"/><path d="M60 6v26M38 19h44"/></g>
             <rect class="vm-corpo-c" x="12" y="38" width="96" height="52" rx="6"/>
             <g class="vm-tampa"><rect class="vm-tampa-r" x="8" y="26" width="104" height="16" rx="5"/></g>
-            <rect class="vm-fecho" x="52" y="48" width="16" height="14" rx="3"/>
+            <g class="vm-disco"><circle cx="60" cy="65" r="17"/><path d="M60 52V78M47 65H73"/></g>
           </svg>
           <div>
             <p class="vm-sub">Transition vault</p>
