@@ -21,10 +21,13 @@
 <link rel="preload" href="assets/fontes/plex-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/produtos.css">
+<link rel="stylesheet" href="assets/atlas.css">
+
 <script src="assets/tema.js"></script>
 <script src="assets/vendor/gsap.min.js" defer></script>
 <script src="assets/site.js" defer></script>
 <script src="assets/movimento.js" defer></script>
+<script src="assets/atlas.js" defer></script>
 </head>
 <body class="inicio">
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -38,11 +41,9 @@
     </div>
     <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav id="menu" class="menu" aria-label="Seções">
-      <a href="#plataforma">Plataforma</a>
-      <a href="#produtos">Produtos</a>
+      <a href="#mapa">Soluções</a>
+      <a href="#produtos">Plataformas</a>
       <a href="produtos/demonstracoes.html">Demonstrações</a>
-      <a href="#mapa">Mapa de soluções</a>
-      <a href="#estagio">Onde estamos</a>
       <a href="#fundador">Fundador</a>
       <a class="menu-cta" href="#contato">Falar conosco</a>
     </nav>
@@ -54,16 +55,16 @@
 <section class="abertura">
   <div class="int abertura-grade">
     <div class="abertura-texto">
-      <p class="sobretitulo">Startup brasileira de software para o setor público e para empresas</p>
-      <h1>Plataformas para os dois lados da contratação pública, cada lado com a sua.</h1>
-      <p class="lead">A LS AGI Brasil faz software que transforma obrigação legal e dado público em rotina de trabalho com prova do que foi feito. O <strong class="nome-licitante">LS Licitante</strong> é da empresa que disputa licitações. O <strong class="nome-orgao">CicloGov</strong> é do órgão público que compra. Os dois não se misturam: cada um tem acesso, banco de dados e contrato próprios. Começamos pela contratação pública, onde o fundador trabalha há anos, e o mapa segue para controle, jurídico e gestão de empresas.</p>
+      <p class="sobretitulo">Startup brasileira de software para governo e empresas</p>
+      <h1>Obrigação vira rotina. Rotina deixa prova.</h1>
+      <p class="lead">A LS AGI Brasil constrói um ecossistema de soluções para órgãos públicos, empresas que disputam licitações e empresas privadas: compras e contratos, contas públicas, jurídico, finanças e engenharia. Começamos pela contratação pública, com o <strong class="nome-licitante">LS Licitante</strong> no ar e o <strong class="nome-orgao">CicloGov</strong> pronto para piloto.</p>
       <div class="acoes">
         <a class="botao botao-cheio" href="#contato"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>Pedir uma demonstração</a>
-        <a class="botao botao-linha" href="#produtos"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h7v16H3zM14 4h7v16h-7z"/></svg>Ver os produtos</a>
+        <a class="botao botao-linha" href="#mapa"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h7v16H3zM14 4h7v16h-7z"/></svg>Explorar as 78 soluções</a>
       </div>
     </div>
 
-    <svg class="fluxos" viewBox="0 0 700 620" aria-hidden="true" focusable="false" fill="none" stroke-linejoin="round">
+    <svg class="fluxos defs-gravura" width="0" height="0" aria-hidden="true" focusable="false">
         <defs>
           <pattern id="malha" width="64" height="32" patternUnits="userSpaceOnUse"><path d="M0 0 64 32M64 0 0 32" stroke="currentColor" stroke-width=".6"/></pattern>
           <radialGradient id="lente"><stop offset=".48" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
@@ -150,40 +151,16 @@
             </g>
           </g>
         </defs>
-        <g class="planta">
-          <path fill="url(#malha)" mask="url(#limite)" d="M0 0h700v620H0Z"/>
-          <g stroke="currentColor" stroke-width=".85">
-            <ellipse cx="340" cy="337" rx="324" ry="157" stroke-dasharray="3 6"/>
-            <ellipse cx="340" cy="337" rx="308" ry="148"/>
-            <path d="M19 306 519 56M85 498 677 202M66 270l586 293M40 173l594 297M231 36v505M479 84v515" stroke-dasharray="6 5"/>
-            <path d="M55 190V395M359 100V423M622 204V495M121 427v76M565 74v120"/>
-          </g>
-          <use href="#cruz" x="55" y="190"/><use href="#cruz" x="121" y="498"/><use href="#cruz" x="479" y="599"/>
-          <use href="#cruz" x="359" y="100"/><use href="#cruz" x="622" y="204"/>
-        </g>
-        <g class="tracos" stroke="currentColor" stroke-width="1.8">
-          <path d="M16 360 146 425 261 367M76 424 268 520 351 478M234 551 294 521 444 596M451 327 604 250 686 291M310 214 496 121 575 161M289 221 429 151V94"/>
-          <path d="M97 408 193 456 262 422M122 442 268 515 344 477M447 316 605 237 668 269M328 214 497 130 543 153" stroke-width=".8"/>
-          <g fill="var(--giz)">
-            <circle cx="16" cy="360" r="5"/><circle cx="234" cy="551" r="5"/><circle cx="686" cy="291" r="5"/><circle cx="429" cy="94" r="5"/>
-            <circle cx="268" cy="520" r="6"/><circle cx="604" cy="250" r="5"/><circle cx="496" cy="121" r="5"/>
-          </g>
-        </g>
-        <g class="fluxo-empresa">
-          <use href="#bloco" x="76" y="424"/><use href="#bloco" x="575" y="161"/>
-          <g transform="translate(222 321)">
-            <use href="#base-fluxo"/>
-            <g class="processo"><use href="#propostas" y="-30"/></g>
-          </g>
-        </g>
-        <g class="fluxo-orgao">
-          <use href="#bloco" x="444" y="596"/>
-          <g transform="translate(481 422)">
-            <use href="#base-fluxo"/>
-            <g class="processo"><use href="#atos" y="-19"/></g>
-          </g>
-        </g>
-      </svg>
+    </svg>
+    <figure class="atlas-hero" id="atlas-hero">
+      <svg class="atlas-svg" viewBox="0 0 600 560" role="img" aria-label="Atlas das 78 soluções do mapa, agrupadas em quatro constelações por público" focusable="false"><g class="const" data-publico="orgao" data-prof="0.7"><g class="c-par"><g class="c-res" data-cx="178" data-cy="168"><g class="c-rot" data-cx="178" data-cy="168"><circle class="anel" cx="178" cy="168" r="133.6"/><g class="ligas"><line class="liga liga-forte" x1="181" y1="156.7" x2="190.3" y2="192.9"/><line class="liga liga-forte" x1="181" y1="156.7" x2="148.9" y2="158.3"/><line class="liga liga-forte" x1="181" y1="156.7" x2="214.1" y2="156"/><line class="liga liga-forte" x1="190.3" y1="192.9" x2="157.4" y2="208.3"/><line class="liga liga-forte" x1="181" y1="156.7" x2="165.1" y2="126.2"/><line class="liga liga-forte" x1="190.3" y1="192.9" x2="223.3" y2="191.8"/><line class="liga liga-forte" x1="148.9" y1="158.3" x2="119.3" y2="177.8"/><line class="liga" x1="214.1" y1="156" x2="215.6" y2="124"/><line class="liga" x1="190.3" y1="192.9" x2="188" y2="229.7"/><line class="liga" x1="165.1" y1="126.2" x2="125.1" y2="126"/><line class="liga" x1="223.3" y1="191.8" x2="247.8" y2="166.5"/><line class="liga" x1="157.4" y1="208.3" x2="125.8" y2="214.6"/><line class="liga" x1="165.1" y1="126.2" x2="186" y2="96.4"/><line class="liga" x1="223.3" y1="191.8" x2="230.3" y2="225.8"/><line class="liga" x1="119.3" y1="177.8" x2="92.9" y2="153.2"/><line class="liga" x1="215.6" y1="124" x2="250.3" y2="121.8"/><line class="liga" x1="188" y1="229.7" x2="159.6" y2="246"/><line class="liga" x1="125.1" y1="126" x2="133" y2="97.3"/><line class="liga" x1="247.8" y1="166.5" x2="267.7" y2="196.5"/><line class="liga" x1="119.3" y1="177.8" x2="88.1" y2="200.3"/><line class="liga" x1="186" y1="96.4" x2="216.9" y2="85.6"/><line class="liga" x1="188" y1="229.7" x2="209.4" y2="252.6"/><line class="liga" x1="92.9" y1="153.2" x2="90.3" y2="123.6"/><line class="liga" x1="247.8" y1="166.5" x2="276.4" y2="146"/><line class="liga" x1="125.8" y1="214.6" x2="121.7" y2="247.3"/><line class="liga" x1="186" y1="96.4" x2="162.5" y2="70.9"/><line class="liga" x1="230.3" y1="225.8" x2="262.8" y2="234.2"/><line class="liga" x1="88.1" y1="200.3" x2="66.6" y2="174.8"/><line class="liga" x1="250.3" y1="121.8" x2="257.3" y2="93.8"/></g><g class="pontos"><circle class="pt pt-piloto pt-forte" data-i="4" cx="181" cy="156.7" r="5.4"/><circle class="pt pt-piloto pt-forte" data-i="11" cx="190.3" cy="192.9" r="5.4"/><circle class="pt pt-piloto pt-forte" data-i="14" cx="148.9" cy="158.3" r="5.4"/><circle class="pt pt-piloto pt-forte" data-i="15" cx="214.1" cy="156" r="5.4"/><circle class="pt pt-piloto pt-forte" data-i="16" cx="157.4" cy="208.3" r="5.4"/><circle class="pt pt-teste pt-forte" data-i="12" cx="165.1" cy="126.2" r="5.4"/><circle class="pt pt-dev pt-forte" data-i="13" cx="223.3" cy="191.8" r="5.4"/><circle class="pt pt-dev pt-forte" data-i="17" cx="119.3" cy="177.8" r="5.4"/><circle class="pt pt-hibrida pt-tenue" data-i="36" cx="215.6" cy="124" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="37" cx="188" cy="229.7" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="38" cx="125.1" cy="126" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="39" cx="247.8" cy="166.5" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="40" cx="125.8" cy="214.6" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="41" cx="186" cy="96.4" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="21" cx="230.3" cy="225.8" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="22" cx="92.9" cy="153.2" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="23" cx="250.3" cy="121.8" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="24" cx="159.6" cy="246" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="25" cx="133" cy="97.3" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="26" cx="267.7" cy="196.5" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="27" cx="88.1" cy="200.3" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="52" cx="216.9" cy="85.6" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="53" cx="209.4" cy="252.6" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="65" cx="90.3" cy="123.6" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="66" cx="276.4" cy="146" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="67" cx="121.7" cy="247.3" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="68" cx="162.5" cy="70.9" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="69" cx="262.8" cy="234.2" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="70" cx="66.6" cy="174.8" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="71" cx="257.3" cy="93.8" r="3.4"/></g></g></g><text class="rotulo-const" x="178" y="315.6" text-anchor="middle">Órgão público, 30</text></g></g><g class="const" data-publico="licitante" data-prof="1.1"><g class="c-par"><g class="c-res" data-cx="448" data-cy="140"><g class="c-rot" data-cx="448" data-cy="140"><circle class="anel" cx="448" cy="140" r="100.2"/><g class="ligas"><line class="liga liga-forte" x1="431" y1="142.9" x2="460.1" y2="114.6"/><line class="liga liga-forte" x1="431" y1="142.9" x2="459.7" y2="168.4"/><line class="liga liga-forte" x1="431" y1="142.9" x2="412.6" y2="121.5"/><line class="liga liga-forte" x1="460.1" y1="114.6" x2="493.9" y2="130"/><line class="liga liga-forte" x1="431" y1="142.9" x2="422.6" y2="178.7"/><line class="liga liga-forte" x1="460.1" y1="114.6" x2="439.3" y2="91.5"/><line class="liga liga-forte" x1="459.7" y1="168.4" x2="493.7" y2="173.5"/><line class="liga liga-forte" x1="412.6" y1="121.5" x2="386.7" y2="144.7"/><line class="liga liga-forte" x1="460.1" y1="114.6" x2="489.2" y2="95.5"/><line class="liga" x1="459.7" y1="168.4" x2="450" y2="203.2"/><line class="liga" x1="412.6" y1="121.5" x2="400.1" y2="93"/><line class="liga" x1="493.9" y1="130" x2="518.7" y2="149.7"/><line class="liga" x1="422.6" y1="178.7" x2="387.5" y2="181.2"/><line class="liga" x1="439.3" y1="91.5" x2="461.8" y2="70.4"/><line class="liga" x1="493.7" y1="173.5" x2="489.8" y2="206.1"/></g><g class="pontos"><circle class="pt pt-ar pt-forte" data-i="0" cx="431" cy="142.9" r="5.4"/><circle class="pt pt-ar pt-forte" data-i="1" cx="460.1" cy="114.6" r="5.4"/><circle class="pt pt-ar pt-forte" data-i="2" cx="459.7" cy="168.4" r="5.4"/><circle class="pt pt-ar pt-forte" data-i="3" cx="412.6" cy="121.5" r="5.4"/><circle class="pt pt-ar pt-forte" data-i="5" cx="493.9" cy="130" r="5.4"/><circle class="pt pt-ar pt-forte" data-i="6" cx="422.6" cy="178.7" r="5.4"/><circle class="pt pt-ar pt-forte" data-i="7" cx="439.3" cy="91.5" r="5.4"/><circle class="pt pt-ar pt-forte" data-i="8" cx="493.7" cy="173.5" r="5.4"/><circle class="pt pt-ar pt-forte" data-i="9" cx="386.7" cy="144.7" r="5.4"/><circle class="pt pt-ar pt-forte" data-i="10" cx="489.2" cy="95.5" r="5.4"/><circle class="pt pt-mapa pt-tenue" data-i="28" cx="450" cy="203.2" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="72" cx="400.1" cy="93" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="73" cx="518.7" cy="149.7" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="74" cx="387.5" cy="181.2" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="75" cx="461.8" cy="70.4" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="76" cx="489.8" cy="206.1" r="3.4"/></g></g></g><text class="rotulo-const" x="448" y="254.2" text-anchor="middle">Quem vende ao governo, 16</text></g></g><g class="const" data-publico="juridico" data-prof="1.5"><g class="c-par"><g class="c-res" data-cx="104" data-cy="424"><g class="c-rot" data-cx="104" data-cy="424"><circle class="anel" cx="104" cy="424" r="58.3"/><g class="ligas"><line class="liga liga-forte" x1="105" y1="441.8" x2="90.6" y2="403.8"/><line class="liga liga-forte" x1="105" y1="441.8" x2="139.5" y2="431.4"/></g><g class="pontos"><circle class="pt pt-dev pt-forte" data-i="18" cx="105" cy="441.8" r="5.4"/><circle class="pt pt-dev pt-forte" data-i="19" cx="90.6" cy="403.8" r="5.4"/><circle class="pt pt-dev pt-forte" data-i="20" cx="139.5" cy="431.4" r="5.4"/></g></g></g><text class="rotulo-const" x="104" y="496.3" text-anchor="middle">Jurídico, 3</text></g></g><g class="const" data-publico="empresa" data-prof="0.9"><g class="c-par"><g class="c-res" data-cx="398" data-cy="402"><g class="c-rot" data-cx="398" data-cy="402"><circle class="anel" cx="398" cy="402" r="131.3"/><g class="ligas"><line class="liga" x1="411.2" y1="409" x2="368.5" y2="402.6"/><line class="liga" x1="411.2" y1="409" x2="422.4" y2="380.3"/><line class="liga" x1="411.2" y1="409" x2="397.7" y2="441.7"/><line class="liga" x1="368.5" y1="402.6" x2="371.4" y2="367.9"/><line class="liga" x1="411.2" y1="409" x2="444.3" y2="412.2"/><line class="liga" x1="368.5" y1="402.6" x2="352.7" y2="430.7"/><line class="liga" x1="422.4" y1="380.3" x2="415" y2="352"/><line class="liga" x1="397.7" y1="441.7" x2="430.6" y2="452.6"/><line class="liga" x1="371.4" y1="367.9" x2="336.2" y2="382.1"/><line class="liga" x1="444.3" y1="412.2" x2="460.6" y2="379.3"/><line class="liga" x1="352.7" y1="430.7" x2="367.8" y2="464.9"/><line class="liga" x1="371.4" y1="367.9" x2="377" y2="337"/><line class="liga" x1="444.3" y1="412.2" x2="469.1" y2="434.6"/><line class="liga" x1="352.7" y1="430.7" x2="317.6" y2="421.8"/><line class="liga" x1="415" y1="352" x2="441.7" y2="340.4"/><line class="liga" x1="430.6" y1="452.6" x2="410" y2="476.4"/><line class="liga" x1="336.2" y1="382.1" x2="329.7" y2="352.2"/><line class="liga" x1="460.6" y1="379.3" x2="487.4" y2="393.2"/><line class="liga" x1="367.8" y1="464.9" x2="333.1" y2="463.1"/><line class="liga" x1="377" y1="337" x2="400.5" y2="312.2"/><line class="liga" x1="430.6" y1="452.6" x2="459.7" y2="471.1"/><line class="liga" x1="317.6" y1="421.8" x2="295.8" y2="391.2"/><line class="liga" x1="460.6" y1="379.3" x2="483.1" y2="347.5"/><line class="liga" x1="367.8" y1="464.9" x2="376.2" y2="498.8"/><line class="liga" x1="329.7" y1="352.2" x2="341.8" y2="319.4"/><line class="liga" x1="469.1" y1="434.6" x2="502.8" y2="427.9"/><line class="liga" x1="317.6" y1="421.8" x2="299.7" y2="449.7"/><line class="liga" x1="441.7" y1="340.4" x2="441" y2="303.5"/></g><g class="pontos"><circle class="pt pt-hibrida pt-tenue" data-i="42" cx="411.2" cy="409" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="43" cx="368.5" cy="402.6" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="44" cx="422.4" cy="380.3" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="45" cx="397.7" cy="441.7" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="46" cx="371.4" cy="367.9" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="47" cx="444.3" cy="412.2" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="48" cx="352.7" cy="430.7" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="49" cx="415" cy="352" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="50" cx="430.6" cy="452.6" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="51" cx="336.2" cy="382.1" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="60" cx="460.6" cy="379.3" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="61" cx="367.8" cy="464.9" r="3.4"/><circle class="pt pt-regulada pt-tenue" data-i="62" cx="377" cy="337" r="3.4"/><circle class="pt pt-regulada pt-tenue" data-i="63" cx="469.1" cy="434.6" r="3.4"/><circle class="pt pt-regulada pt-tenue" data-i="64" cx="317.6" cy="421.8" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="29" cx="441.7" cy="340.4" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="30" cx="410" cy="476.4" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="31" cx="329.7" cy="352.2" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="32" cx="487.4" cy="393.2" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="33" cx="333.1" cy="463.1" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="34" cx="400.5" cy="312.2" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="35" cx="459.7" cy="471.1" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="54" cx="295.8" cy="391.2" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="55" cx="483.1" cy="347.5" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="56" cx="376.2" cy="498.8" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="57" cx="341.8" cy="319.4" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="58" cx="502.8" cy="427.9" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="59" cx="299.7" cy="449.7" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="77" cx="441" cy="303.5" r="3.4"/></g></g></g><text class="rotulo-const" x="398" y="547.3" text-anchor="middle">Empresas privadas, 29</text></g></g></svg>
+      <figcaption class="atlas-nota">Cada ponto é uma solução do mapa. Os pontos mais fortes já têm código.</figcaption>
+    </figure>
+    <ul class="prova" aria-label="O mapa em números">
+      <li><strong data-prova="total">78</strong><span>soluções no mapa</span></li>
+      <li><strong data-prova="codigo">21</strong><span>já com código</span></li>
+      <li><strong data-prova="frentes">4</strong><span>frentes: órgão público, licitante, jurídico e empresa</span></li>
+    </ul>
     <div class="balcao" aria-label="Exemplo ilustrativo das duas plataformas, com dados fictícios">
       <div class="balcao-cartao balcao-licitante revela">
         <p class="balcao-rotulo"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 10a7 7 0 0 1 14 0q0 5 2 7H3q2-2 2-7M10 20a2 2 0 0 0 4 0"/></svg>LS Licitante, alerta do dia</p>

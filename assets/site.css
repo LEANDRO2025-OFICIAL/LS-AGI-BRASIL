@@ -404,7 +404,6 @@ html.mov .mov-item { opacity: 0; }
   --meia: light-dark(#9fdfd2, #154943);
   color: light-dark(#078a79, #46c2ad);
 }
-.planta { color: light-dark(#5681a1, #89b3e0); opacity: .54; }
 .inicio .abertura { padding-block: clamp(38px, 4.1vw, 74px) 40px; overflow: clip; }
 .inicio .abertura-grade { gap: clamp(28px, 3.6vw, 58px) 0; grid-template-columns: minmax(0, 1fr); }
 .inicio .sobretitulo { display: flex; align-items: center; gap: 12px; font-size: 14px; line-height: 1.35; margin-bottom: 19px; }
@@ -417,18 +416,18 @@ html.mov .mov-item { opacity: 0; }
 .inicio .botao-linha { border: 1px solid var(--fraco); }
 @media (min-width: 940px) {
   .inicio .abertura-grade { grid-template-columns: 49fr 51fr; }
-  .fluxos { width: 104%; margin-left: 3%; }
 }
 @media (max-width: 939px) {
   .inicio .abertura-texto { display: contents; }
   .inicio .abertura-grade { row-gap: 20px; }
   .inicio .sobretitulo, .inicio h1, .inicio .acoes { margin: 0; }
   .inicio h1 { font-size: clamp(35px, 7.35vw, 60px); }
-  .fluxos { grid-row: 3; max-width: 520px; justify-self: center; }
+  .inicio .prova { order: 1; }
+  .inicio .atlas-hero { order: 2; }
+  .inicio .balcao { order: 3; }
 }
 @media (max-width: 540px) {
   .inicio .acoes .botao { width: 100%; }
-  .fluxos { width: 108%; }
 }
 
 /* Exemplos com os dados das duas operações */

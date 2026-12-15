@@ -1,0 +1,67 @@
+/* Atlas da abertura (home). As cores vêm das variáveis do site e valem nos dois temas. */
+.defs-gravura { position: absolute; width: 0; height: 0; overflow: hidden; }
+
+.atlas-hero {
+  --a-ar: var(--verde);
+  --a-piloto: var(--azul);
+  --a-teste: var(--ambar);
+  --a-dev: light-dark(#9a3f10, #ffb08f);
+  --a-hibrida: light-dark(#006a7a, #59d6ec);
+  --a-regulada: light-dark(#993451, #ffa7bc);
+  --a-mapa: var(--fraco);
+  margin: 0;
+  min-width: 0;
+}
+.atlas-svg { display: block; width: 100%; height: auto; max-width: 640px; margin-inline: auto; overflow: visible; touch-action: pan-y; }
+.atlas-nota { margin: 8px auto 0; max-width: 46ch; text-align: center; font-size: 14px; line-height: 1.45; color: var(--suave); }
+
+.atlas-svg .anel { fill: none; stroke: var(--linha); stroke-width: 1; stroke-dasharray: 2 6; }
+.atlas-svg .liga { stroke: var(--fraco); stroke-width: .7; opacity: .4; }
+.atlas-svg .liga-forte { stroke: var(--suave); stroke-width: 1.2; opacity: .75; }
+.atlas-svg .alvo { fill: transparent; stroke: none; }
+.atlas-svg .pt { transition: transform .2s ease; transform-box: fill-box; transform-origin: center; outline: none; cursor: pointer; }
+.atlas-svg .pt-forte { stroke: var(--fundo); stroke-width: 1.5; }
+.atlas-svg .pt-tenue { fill: var(--fundo); stroke-width: 1.5; }
+.atlas-svg .pt-ar { fill: var(--a-ar); }
+.atlas-svg .pt-piloto { fill: var(--a-piloto); }
+.atlas-svg .pt-teste { fill: var(--a-teste); }
+.atlas-svg .pt-dev { fill: var(--a-dev); }
+.atlas-svg .pt-hibrida { stroke: var(--a-hibrida); }
+.atlas-svg .pt-regulada { stroke: var(--a-regulada); }
+.atlas-svg .pt-mapa { stroke: var(--a-mapa); }
+.atlas-svg .pt:hover, .atlas-svg .pt.em-foco { transform: scale(1.7); }
+.atlas-svg .pt:focus-visible { outline: 2px solid var(--tinta); outline-offset: 3px; }
+.atlas-svg .rotulo-const { font: 500 15px var(--sans); fill: var(--suave); }
+.atlas-svg .dica { opacity: 0; pointer-events: none; }
+.atlas-svg .dica.ligada { opacity: 1; }
+.atlas-svg .dica-fundo { fill: var(--noite); }
+.atlas-svg .dica-texto { font: 500 14px var(--sans); fill: #f4efe4; }
+
+.inicio .prova {
+  grid-column: 1 / -1;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 clamp(14px, 2.4vw, 36px);
+  margin: 0;
+  padding: 18px 0 0;
+  border-top: 1px solid var(--linha);
+}
+.inicio .prova li { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.inicio .prova strong { font: 600 clamp(30px, 3.2vw, 44px)/1 var(--serifa); letter-spacing: -.02em; color: var(--tinta); }
+.inicio .prova span { font-size: 14px; line-height: 1.4; color: var(--suave); }
+
+@media (max-width: 939px) {
+  .atlas-svg { max-width: 420px; }
+  .atlas-svg .rotulo-const { font-size: 19px; }
+  .atlas-svg .dica-texto { font-size: 18px; }
+  .atlas-nota { font-size: 13px; }
+  .inicio .prova { gap: 0 10px; padding-top: 14px; }
+  .inicio .prova span { font-size: 13px; }
+}
+@media (max-width: 420px) {
+  .inicio .prova strong { font-size: 28px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .atlas-svg .pt { transition: none; }
+}
