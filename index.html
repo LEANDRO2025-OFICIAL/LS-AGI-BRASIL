@@ -94,7 +94,7 @@
     <div class="numero revela"><strong>100</strong><span>dores de órgãos públicos e grandes empresas mapeadas e avaliadas</span></div>
     <div class="numero revela"><strong>54</strong><span>delas com solução em software considerada viável</span></div>
     <div class="numero revela"><strong>2</strong><span>suítes já em código: CicloGov e LS Licitante</span></div>
-    <div class="numero revela"><strong>3</strong><span>repositórios de produto com código público no GitHub</span></div>
+    <div class="numero revela"><strong>4</strong><span>páginas de apresentação públicas, com o código dos produtos privado</span></div>
   </div>
   <p class="int numeros-fonte"><span>Fonte das duas primeiras: análise interna da LS AGI Brasil, novembro de 2026.</span></p>
 </section>
@@ -154,15 +154,15 @@
         <svg class="balcao-desenho" viewBox="0 0 148 80" aria-hidden="true" focusable="false"><path d="M13 58h122M27 58V27l47-16 47 16v31M25 27h98M40 35v16m17-16v16m17-16v16m17-16v16m17-16v16M13 65h122M27 65v8m94-8v8"/></svg>
         <h3 class="prod-nome"><a href="produtos/ciclogov.html">CicloGov</a></h3>
         <p class="prod-desc">A suíte do órgão para o ciclo da contratação: plano anual, minutas da fase preparatória, contrato, fiscalização e resposta ao controle, com trilha de auditoria.<small>Só para órgãos públicos</small></p>
-        <span class="selo selo-piloto">pronto para piloto, código público</span>
+        <span class="selo selo-piloto">pronto para piloto</span>
       </li>
     </ul>
     <ul class="prods prods-apoio" role="list">
       <li class="prod"><h3 class="prod-nome"><a href="produtos/banco-de-precos.html">Banco de Preços LS</a></h3><p class="prod-desc">Pesquisa de preços para estimar o valor da contratação, com dados do PNCP e do Compras.gov.br, mediana e descarte de valores discrepantes.<small>Para o setor de compras do órgão</small></p><span class="selo selo-teste">demonstração por convite</span></li>
-      <li class="prod"><h3 class="prod-nome"><a href="produtos/licitacao-14133.html">licitacao-14133</a></h3><p class="prod-desc">Ferramenta de linha de comando que gera minutas da fase preparatória (ETP, TR e outras) a partir de dados estruturados e faz análise crítica dos documentos.<small>Para quem redige o processo no órgão</small></p><span class="selo selo-publico">código público</span></li>
+      <li class="prod"><h3 class="prod-nome"><a href="produtos/licitacao-14133.html">licitacao-14133</a></h3><p class="prod-desc">Ferramenta de linha de comando que gera minutas da fase preparatória (ETP, TR e outras) a partir de dados estruturados e faz análise crítica dos documentos.<small>Para quem redige o processo no órgão</small></p><span class="selo selo-teste">demonstração por convite</span></li>
       <li class="prod"><h3 class="prod-nome"><a href="produtos/jurisbusca.html">JurisBusca</a></h3><p class="prod-desc">Pesquisa de jurisprudência com leitura do acórdão por seções e consulta ao DataJud.<small>Para advocacia e procuradorias</small></p><span class="selo selo-dev">em desenvolvimento, base de demonstração</span></li>
     </ul>
-    <p class="prods-nota">"Em produção" quer dizer sistema no ar com usuários convidados. "Código público" quer dizer que o repositório pode ser lido e auditado no GitHub.</p>
+    <p class="prods-nota">"Em produção" quer dizer sistema no ar com usuários convidados. O código de todos os produtos é privado; o que fica público no GitHub são só as páginas de apresentação.</p>
   </div>
 </section>
 
@@ -235,7 +235,7 @@
 <section class="secao mapa" id="mapa">
   <div class="int">
     <h2 class="titulo-secao">Mapa de soluções</h2>
-    <p class="intro-secao">Este é o roadmap da LS AGI Brasil, mostrado do jeito que ele está. Cada solução tem um selo: no ar, pronto para piloto, código público, demonstração por convite, em construção, em teste ou no mapa. As que já têm página de produto levam link no nome. "No mapa" quer dizer dor estudada e solução desenhada, ainda sem código. "Híbrida" quer dizer que a solução combina software com equipamento simples ou trabalho de especialista. A ordem de construção segue um critério simples: a próxima solução começa quando a anterior tiver clientes usando.</p>
+    <p class="intro-secao">Este é o roadmap da LS AGI Brasil, mostrado do jeito que ele está. Cada solução tem um selo: no ar, pronto para piloto, demonstração por convite, em construção, em teste ou no mapa. As que já têm página de produto levam link no nome. "No mapa" quer dizer dor estudada e solução desenhada, ainda sem código. "Híbrida" quer dizer que a solução combina software com equipamento simples ou trabalho de especialista. A ordem de construção segue um critério simples: a próxima solução começa quando a anterior tiver clientes usando.</p>
 
     <div class="filtros" role="group" aria-label="Filtrar soluções por público">
       <button type="button" class="filtro ativo" data-filtro="todos" aria-pressed="true">Todas</button>
@@ -264,8 +264,8 @@
       <li class="sol" data-publico="orgao" data-status="piloto"><span class="sol-nome"><a href="produtos/ciclogov.html">Conferência com o PNCP</a></span><span class="sol-desc">Compara o que o órgão publicou com o próprio cadastro</span><span class="selo selo-piloto">pronto para piloto</span></li>
       <li class="sol" data-publico="orgao" data-status="piloto"><span class="sol-nome"><a href="produtos/ciclogov.html">Fase preparatória</a></span><span class="sol-desc">Demanda, pesquisa de preços, estudo técnico e termo de referência em sequência, como minuta</span><span class="selo selo-piloto">pronto para piloto</span></li>
       <li class="sol" data-publico="orgao" data-status="dev"><span class="sol-nome"><a href="produtos/demonstracoes.html#esfinge">Erros de envio ao Tribunal de Contas</a></span><span class="sol-desc">Explica as mensagens de inconsistência do e-Sfinge e o que corrigir</span><span class="selo selo-dev">em construção</span></li>
-      <li class="sol" data-publico="juridico" data-status="dev"><span class="sol-nome"><a href="produtos/jurisbusca.html">Pesquisa de jurisprudência</a></span><span class="sol-desc">Busca e leitura de acórdãos, sem inventar precedente. Base de demonstração fictícia</span><span class="selo selo-dev">em construção, código público</span></li>
-      <li class="sol" data-publico="juridico" data-status="dev"><span class="sol-nome"><a href="produtos/licitacao-14133.html">Gerador de minutas da Lei 14.133</a></span><span class="sol-desc">Documentos do processo gerados a partir de dados estruturados, por linha de comando</span><span class="selo selo-publico">código público</span></li>
+      <li class="sol" data-publico="juridico" data-status="dev"><span class="sol-nome"><a href="produtos/jurisbusca.html">Pesquisa de jurisprudência</a></span><span class="sol-desc">Busca e leitura de acórdãos, sem inventar precedente. Base de demonstração fictícia</span><span class="selo selo-dev">em construção</span></li>
+      <li class="sol" data-publico="juridico" data-status="dev"><span class="sol-nome"><a href="produtos/licitacao-14133.html">Gerador de minutas da Lei 14.133</a></span><span class="sol-desc">Documentos do processo gerados a partir de dados estruturados, por linha de comando</span><span class="selo selo-teste">demonstração por convite</span></li>
       <li class="sol" data-publico="juridico" data-status="dev"><span class="sol-nome">Verificador de citações</span><span class="sol-desc">Confere se o acórdão citado numa peça existe e diz o que se afirma</span><span class="selo selo-dev">em construção</span></li>
       <li class="sol" data-publico="orgao" data-status="mapa"><span class="sol-nome">Prestação de contas de transferências</span><span class="sol-desc">Conferência antes do envio ao concedente</span><span class="selo selo-mapa">no mapa</span></li>
       <li class="sol" data-publico="orgao" data-status="mapa"><span class="sol-nome">Auditor de portal da transparência</span><span class="sol-desc">Checagem periódica dos critérios exigidos, com evidência</span><span class="selo selo-mapa">no mapa</span></li>
@@ -337,7 +337,7 @@
       <div><dt>LS Licitante</dt><dd>Em produção, com acesso por convite. Em 09/12/2026 entraram a auditoria de edital, a calculadora de exequibilidade, a impugnação a partir da licitação, a análise de concorrente por CNPJ, o radar de prazos e o checklist de habilitação. <a href="produtos/ls-licitante.html">Ver a página do produto</a>.</dd></div>
       <div><dt>CicloGov</dt><dd>Contratos, Planejamento (plano anual com matriz de risco), Determinações, fase preparatória e conferência com o PNCP com código pronto para piloto; ainda sem instalação pública para visita. <a href="produtos/ciclogov.html">Ver a página do produto</a>.</dd></div>
       <div><dt>Banco de Preços LS</dt><dd>Funciona em ambiente privado, sem demonstração pública. <a href="produtos/banco-de-precos.html">Ver a página do produto</a>.</dd></div>
-      <div><dt>Código público</dt><dd>Partes do trabalho estão publicadas no GitHub para quem quiser auditar: <a href="https://github.com/LEANDRO2025-OFICIAL/fiscalize" rel="noopener">CicloGov</a>, <a href="https://github.com/LEANDRO2025-OFICIAL/jurisbusca" rel="noopener">pesquisa de jurisprudência</a> e <a href="https://github.com/LEANDRO2025-OFICIAL/licitacao-14133" rel="noopener">gerador de minutas da Lei 14.133</a>. O LS Licitante é produto comercial e tem todo o código privado.</dd></div>
+      <div><dt>Código</dt><dd>O código de todos os produtos é privado. No GitHub ficam públicas só as páginas de apresentação: <a href="https://leandro2025-oficial.github.io/fiscalize/">CicloGov</a>, <a href="https://leandro2025-oficial.github.io/jurisbusca/">pesquisa de jurisprudência</a>, <a href="https://leandro2025-oficial.github.io/licitacao-14133/">gerador de minutas da Lei 14.133</a> e <a href="https://leandro2025-oficial.github.io/ls-busca/">LS Licitante</a>.</dd></div>
       <div><dt>Mapa de soluções</dt><dd>Dores estudadas e soluções desenhadas, que entram em construção na ordem em que houver clientes para elas.</dd></div>
       <div><dt>Próximo passo</dt><dd>Pilotos acompanhados de perto, com órgãos e empresas que queiram usar o sistema na rotina e dizer o que falta.</dd></div>
     </dl>

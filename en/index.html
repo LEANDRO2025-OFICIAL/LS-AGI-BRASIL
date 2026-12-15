@@ -94,7 +94,7 @@
     <div class="numero revela"><strong>100</strong><span>pain points of public bodies and large companies mapped and assessed</span></div>
     <div class="numero revela"><strong>54</strong><span>of them with a software solution considered viable</span></div>
     <div class="numero revela"><strong>2</strong><span>suites already in code: CicloGov and LS Licitante</span></div>
-    <div class="numero revela"><strong>3</strong><span>product repositories with public code on GitHub</span></div>
+    <div class="numero revela"><strong>4</strong><span>public presentation pages, with all product code kept private</span></div>
   </div>
   <p class="int numeros-fonte"><span>Source for the first two: internal analysis by LS AGI Brasil, November 2026.</span></p>
 </section>
@@ -154,15 +154,15 @@
         <svg class="balcao-desenho" viewBox="0 0 148 80" aria-hidden="true" focusable="false"><path d="M13 58h122M27 58V27l47-16 47 16v31M25 27h98M40 35v16m17-16v16m17-16v16m17-16v16m17-16v16M13 65h122M27 65v8m94-8v8"/></svg>
         <h3 class="prod-nome"><a href="produtos/ciclogov.html">CicloGov</a></h3>
         <p class="prod-desc">The public body\'s suite for the procurement cycle: annual plan, preparation-stage drafts, contract, oversight and responses to auditors, with an audit trail.<small>Only for public bodies</small></p>
-        <span class="selo selo-piloto">ready for pilot, public code</span>
+        <span class="selo selo-piloto">ready for pilot</span>
       </li>
     </ul>
     <ul class="prods prods-apoio" role="list">
       <li class="prod"><h3 class="prod-nome"><a href="produtos/banco-de-precos.html">Banco de Preços LS (Price Database)</a></h3><p class="prod-desc">Price research with data from PNCP and Compras.gov.br, median and exclusion of outlier values.<small>For the public body's procurement office</small></p><span class="selo selo-teste">invite-only demonstration</span></li>
-      <li class="prod"><h3 class="prod-nome"><a href="produtos/licitacao-14133.html">licitacao-14133</a></h3><p class="prod-desc">Command-line tool that generates procurement file drafts (preliminary technical study, terms of reference and others) and runs a critical review to the standard of the Court of Audit.<small>For those who draft the documents of the procurement process</small></p><span class="selo selo-publico">public code</span></li>
+      <li class="prod"><h3 class="prod-nome"><a href="produtos/licitacao-14133.html">licitacao-14133</a></h3><p class="prod-desc">Command-line tool that generates procurement file drafts (preliminary technical study, terms of reference and others) and runs a critical review to the standard of the Court of Audit.<small>For those who draft the documents of the procurement process</small></p><span class="selo selo-teste">invite-only demonstration</span></li>
       <li class="prod"><h3 class="prod-nome"><a href="produtos/jurisbusca.html">JurisBusca</a></h3><p class="prod-desc">Case law search with reading of the ruling by sections and queries to DataJud.<small>For law firms and public attorneys' offices</small></p><span class="selo selo-dev">in development, demonstration database</span></li>
     </ul>
-    <p class="prods-nota">"In production" means a live system with invited users. "Public code" means the repository can be read and audited on GitHub.</p>
+    <p class="prods-nota">"In production" means a live system with invited users. All product code is private; only the presentation pages are public on GitHub.</p>
   </div>
 </section>
 
@@ -235,7 +235,7 @@
 <section class="secao mapa" id="mapa">
   <div class="int">
     <h2 class="titulo-secao">Solutions map</h2>
-    <p class="intro-secao">This is the LS AGI Brasil roadmap, shown as it stands. Each solution has a label: live, ready for pilot, public code, invite-only demonstration, in development, in testing or on the roadmap. Those that already have a product page link from the name. "On the roadmap" means the pain point has been studied and the solution designed, but there is no code yet. "Hybrid" means the solution combines software with simple equipment or specialist work. The build order follows a simple rule: the next solution starts when the previous one has clients using it.</p>
+    <p class="intro-secao">This is the LS AGI Brasil roadmap, shown as it stands. Each solution has a label: live, ready for pilot, invite-only demonstration, in development, in testing or on the roadmap. Those that already have a product page link from the name. "On the roadmap" means the pain point has been studied and the solution designed, but there is no code yet. "Hybrid" means the solution combines software with simple equipment or specialist work. The build order follows a simple rule: the next solution starts when the previous one has clients using it.</p>
 
     <div class="filtros" role="group" aria-label="Filter solutions by audience">
       <button type="button" class="filtro ativo" data-filtro="todos" aria-pressed="true">All</button>
@@ -264,8 +264,8 @@
       <li class="sol" data-publico="orgao" data-status="piloto"><span class="sol-nome"><a href="produtos/ciclogov.html">Check against PNCP</a></span><span class="sol-desc">Compares what the public body published with its own records</span><span class="selo selo-piloto">ready for pilot</span></li>
       <li class="sol" data-publico="orgao" data-status="piloto"><span class="sol-nome"><a href="produtos/ciclogov.html">Preparatory phase</a></span><span class="sol-desc">Demand, price research, technical study and terms of reference in sequence, as drafts</span><span class="selo selo-piloto">ready for pilot</span></li>
       <li class="sol" data-publico="orgao" data-status="dev"><span class="sol-nome"><a href="produtos/demonstracoes.html#esfinge">Submission errors to the Court of Audit</a></span><span class="sol-desc">Explains the e-Sfinge inconsistency messages and what to fix</span><span class="selo selo-dev">in development</span></li>
-      <li class="sol" data-publico="juridico" data-status="dev"><span class="sol-nome"><a href="produtos/jurisbusca.html">Case law search</a></span><span class="sol-desc">Search and reading of rulings, without inventing precedent. Fictitious demonstration database</span><span class="selo selo-dev">in development, public code</span></li>
-      <li class="sol" data-publico="juridico" data-status="dev"><span class="sol-nome"><a href="produtos/licitacao-14133.html">Law 14.133/2021 draft generator</a></span><span class="sol-desc">Process documents generated from structured data, by command line</span><span class="selo selo-publico">public code</span></li>
+      <li class="sol" data-publico="juridico" data-status="dev"><span class="sol-nome"><a href="produtos/jurisbusca.html">Case law search</a></span><span class="sol-desc">Search and reading of rulings, without inventing precedent. Fictitious demonstration database</span><span class="selo selo-dev">in development</span></li>
+      <li class="sol" data-publico="juridico" data-status="dev"><span class="sol-nome"><a href="produtos/licitacao-14133.html">Law 14.133/2021 draft generator</a></span><span class="sol-desc">Process documents generated from structured data, by command line</span><span class="selo selo-teste">invite-only demonstration</span></li>
       <li class="sol" data-publico="juridico" data-status="dev"><span class="sol-nome">Citation checker</span><span class="sol-desc">Checks that the ruling cited in a filing exists and says what is claimed</span><span class="selo selo-dev">in development</span></li>
       <li class="sol" data-publico="orgao" data-status="mapa"><span class="sol-nome">Accountability for transfers</span><span class="sol-desc">Check before submission to the granting body</span><span class="selo selo-mapa">on the roadmap</span></li>
       <li class="sol" data-publico="orgao" data-status="mapa"><span class="sol-nome">Transparency portal auditor</span><span class="sol-desc">Periodic check of the required criteria, with evidence</span><span class="selo selo-mapa">on the roadmap</span></li>
@@ -337,7 +337,7 @@
       <div><dt>LS Licitante</dt><dd>In production, with invite-only access. On December 9, 2026, the tender notice audit, the feasibility calculator, the challenge generated from the tender, the competitor analysis by CNPJ, the deadline radar and the qualification checklist went in. <a href="produtos/ls-licitante.html">See the product page</a>.</dd></div>
       <div><dt>CicloGov</dt><dd>Contracts, Planning (annual plan with risk matrix), Determinations, preparatory phase and PNCP check, with code ready for pilot; no public installation to visit yet. <a href="produtos/ciclogov.html">See the product page</a>.</dd></div>
       <div><dt>Banco de Preços LS</dt><dd>Works in a private environment, with no public demonstration. <a href="produtos/banco-de-precos.html">See the product page</a>.</dd></div>
-      <div><dt>Public code</dt><dd>Parts of the work are published on GitHub for anyone who wants to audit them: <a href="https://github.com/LEANDRO2025-OFICIAL/fiscalize" rel="noopener">CicloGov</a>, <a href="https://github.com/LEANDRO2025-OFICIAL/jurisbusca" rel="noopener">case law search</a> and <a href="https://github.com/LEANDRO2025-OFICIAL/licitacao-14133" rel="noopener">Law 14.133/2021 draft generator</a>. LS Licitante is a commercial product and all of its code is private.</dd></div>
+      <div><dt>Code</dt><dd>All product code is private. Only the presentation pages are public on GitHub: <a href="https://leandro2025-oficial.github.io/fiscalize/">CicloGov</a>, <a href="https://leandro2025-oficial.github.io/jurisbusca/">case law search</a>, <a href="https://leandro2025-oficial.github.io/licitacao-14133/">Law 14.133/2021 draft generator</a> and <a href="https://leandro2025-oficial.github.io/ls-busca/">LS Licitante</a>.</dd></div>
       <div><dt>Solutions map</dt><dd>Pain points studied and solutions designed, which enter development in the order in which there are clients for them.</dd></div>
       <div><dt>Next step</dt><dd>Closely supported pilots with public bodies and companies that want to use the system in their daily work and tell us what is missing.</dd></div>
     </dl>
