@@ -49,7 +49,7 @@
   function contar() {
     if (!contagem) return;
     var vis = 0, ar = 0, mapa = 0;
-    sols.forEach(function (el) { if (!el.hidden) { vis++; var st = el.getAttribute('data-status'); if (st === 'mapa' || st === 'hibrida') mapa++; else ar++; } });
+    sols.forEach(function (el) { if (!el.hidden) { vis++; var st = el.getAttribute('data-status'); if (st === 'mapa' || st === 'hibrida' || st === 'regulada') mapa++; else ar++; } });
     contagem.textContent = (doc.lang === 'en') ? (vis + ' solutions: ' + ar + ' with code and ' + mapa + ' on the roadmap.') : (vis + ' soluções: ' + ar + ' com código e ' + mapa + ' no mapa.');
   }
   botoes.forEach(function (b) {

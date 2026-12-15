@@ -598,3 +598,9 @@ html.mov .mov-item { opacity: 0; }
 }
 .inicio .contato-caixa p { max-inline-size: 52ch; }
 .inicio .contato-caixa .botao-claro { background: #edf2f3; color: #0d1b2e; overflow-wrap: anywhere; word-break: normal; }
+
+/* Mapa ampliado (15/12): números com fonte e espaço da foto do fundador */
+.problema-dados { font-size: .94em; border-left: 3px solid var(--verde); padding-left: 16px; }
+.problema-dados a { white-space: nowrap; }
+.fundador-foto { margin: 0 0 24px; max-width: 220px; }
+.fundador-foto img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 6px; }
