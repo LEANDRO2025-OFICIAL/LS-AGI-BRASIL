@@ -1,0 +1,8 @@
+/* Duas séries de colunas crescem sobre a linha dos trimestres. */
+.marcas circle { fill: var(--azul); }
+.cl1 { fill: var(--azul); }
+.cl2 { fill: var(--ambar-suave); stroke: var(--ambar); stroke-width: 1.5; stroke-dasharray: 4 3; }
+.peq { font-size: 15px; }
+.vm-palco .col rect { transform-box: fill-box; transform-origin: bottom; }
+html.mov .vm-ativo [data-etapa="0"] .prov rect,
+html.mov .vm-ativo :is([data-etapa="0"], [data-etapa="1"]) .adv rect { transform: scaleY(.15); }
