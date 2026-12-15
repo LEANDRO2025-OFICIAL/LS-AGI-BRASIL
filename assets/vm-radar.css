@@ -1,0 +1,46 @@
+/* Radar de transferências: varredura, pontos por prazo, filtro pelo perfil e lista curta. Sem movimento, fica o estado final. */
+.vr-cena { padding: 0 0 72px; }
+.radar { margin: 0; background: var(--papel); border: 1px solid var(--linha); border-radius: 20px; box-shadow: var(--sombra); overflow: hidden; }
+.vr-topo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; padding: 14px 18px; border-bottom: 1px solid var(--linha); }
+.vr-topo h2 { font-size: 15px; font-weight: 600; margin: 0; }
+.vr-aviso { font-size: 13px; color: var(--suave); }
+.vr-corpo { display: grid; gap: 20px; padding: 18px; }
+@media (min-width: 860px) { .vr-corpo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; padding: 28px; gap: 36px; } }
+.vr-svg { display: block; width: 100%; max-width: 420px; height: auto; margin: 0 auto; background: var(--noite); border-radius: 50%; }
+.vr-aneis circle, .vr-aneis line { stroke: var(--fraco); stroke-opacity: .45; stroke-width: 1; }
+.vr-aneis circle { stroke-dasharray: 3 5; }
+.vr-rot { transform-origin: 170px 170px; transform-box: view-box; }
+.vr-feixe { fill: var(--verde); fill-opacity: .22; }
+.vr-braco { stroke: var(--verde); stroke-width: 1.5; }
+.vr-centro { fill: var(--verde); }
+.pt circle { fill: var(--ambar); stroke: var(--noite); stroke-width: 2; transition: opacity .5s, fill .4s; }
+.pt text { font: 600 11px var(--sans); fill: var(--noite); pointer-events: none; }
+.pt.casa circle { fill: var(--verde); }
+.pt.casa text { fill: var(--noite); }
+
+.vr-lado p { margin: 0 0 12px; font-size: 14.5px; line-height: 1.45; color: var(--suave); }
+.vr-lado b { color: var(--tinta); font-weight: 600; }
+.vr-perfil { padding: 10px 12px; border-left: 3px solid var(--azul); background: var(--azul-suave); border-radius: 0 8px 8px 0; }
+.vr-lista { list-style: none; counter-reset: v; display: grid; gap: 0; margin: 0 0 12px; border-top: 1px solid var(--linha); }
+.vr-lista li { counter-increment: v; position: relative; padding: 10px 0 10px 40px; border-bottom: 1px solid var(--linha); font-size: 14.5px; color: var(--suave); transition: opacity .5s, transform .5s; }
+.vr-lista li::before { content: counter(v); position: absolute; left: 0; top: 9px; width: 26px; height: 26px; border-radius: 50%; background: var(--verde); color: var(--papel); font-size: 13px; font-weight: 600; text-align: center; line-height: 26px; }
+.vr-lista b { color: var(--tinta); }
+.vr-nota { font-size: 13.5px !important; }
+.vr-cap { padding: 12px 18px; font-size: 14px; color: var(--suave); border-top: 1px solid var(--linha); background: var(--fundo); }
+
+/* Estados por rolagem: só com html.mov. */
+html.mov .radar[data-fase="0"] .pt { opacity: 0; }
+html.mov .radar:not([data-fase="3"]) .pt:not(.casa) circle { opacity: 1; }
+html.mov .radar[data-fase="0"] .pt circle, html.mov .radar[data-fase="1"] .pt circle { fill: var(--ambar); }
+html.mov .radar[data-fase="2"] .pt:not(.casa), html.mov .radar[data-fase="3"] .pt:not(.casa) { opacity: .22; }
+html.mov .radar[data-fase="0"] .vr-perfil, html.mov .radar[data-fase="1"] .vr-perfil { opacity: .35; }
+html.mov .radar[data-fase="0"] .vr-lista li, html.mov .radar[data-fase="1"] .vr-lista li, html.mov .radar[data-fase="2"] .vr-lista li { opacity: 0; transform: translateY(8px); }
+html.mov .radar[data-fase="3"] .vr-lista li:nth-child(2) { transition-delay: .08s; }
+html.mov .radar[data-fase="3"] .vr-lista li:nth-child(3) { transition-delay: .16s; }
+html.mov .radar[data-fase="3"] .vr-lista li:nth-child(4) { transition-delay: .24s; }
+.pt, .vr-perfil { transition: opacity .5s; }
+
+@media (prefers-reduced-motion: no-preference) {
+  html.mov .vr-rot { animation: vr-gira 9s linear infinite; }
+}
+@keyframes vr-gira { to { transform: rotate(360deg); } }

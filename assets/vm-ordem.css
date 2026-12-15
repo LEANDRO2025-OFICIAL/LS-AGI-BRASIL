@@ -1,0 +1,65 @@
+/* Ordem cronológica: trilhos por fonte de recurso, uma nota tenta furar a fila e a fila vira publicação. */
+.q-cena { padding: 8px 0 64px; }
+.fila { background: var(--papel); border: 1px solid var(--linha); border-radius: var(--raio); padding: 24px 20px 20px; --w: 56px; --g: 10px; --q-ok: var(--verde); --q-no: var(--glosa); --q-fio: var(--linha); }
+.fila-topo { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; align-items: baseline; margin-bottom: 22px; }
+.fila-topo h2 { font-size: clamp(22px, 3vw, 28px); }
+.fila-aviso { font-size: 14px; color: var(--fraco); }
+.fila-legenda { margin-top: 20px; font-size: 14.5px; color: var(--fraco); max-width: 46em; }
+
+.trilho { padding: 12px 0 14px; border-top: 1px solid var(--linha); }
+.trilho:first-child { border-top: 0; padding-top: 0; }
+.t1 { padding-bottom: 38px; }
+.t-nome { font-size: 14.5px; color: var(--suave); margin-bottom: 10px; }
+.t-nome b { color: var(--tinta); font-weight: 600; }
+.t-fila { list-style: none; margin: 0; padding: 0; display: flex; gap: var(--g); position: relative; min-height: var(--w); }
+.t-fila::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 3px; margin-top: -1px; background: var(--q-fio); border-radius: 2px; }
+.nt { position: relative; z-index: 1; width: var(--w); height: var(--w); flex: none; display: grid; place-items: center; background: var(--azul-suave); border: 2px solid var(--azul); border-radius: 8px; transition: transform .6s, border-color .4s, background .4s; }
+.nt-l { font-family: var(--serifa); font-size: 22px; color: var(--azul); line-height: 1; }
+
+/* Etiquetas da nota que tenta furar a fila. */
+.et { position: absolute; top: calc(100% + 8px); font-size: 13px; line-height: 1.25; padding: 4px 8px; border-radius: 6px; white-space: nowrap; opacity: 0; transition: opacity .4s; }
+.et-nao { right: 0; color: var(--q-no); border: 1px dashed var(--q-no); }
+.et-sim { left: 0; color: var(--q-ok); background: var(--verde-suave); border: 1px solid var(--q-ok); }
+
+/* Estado final (e padrão sem JS ou com movimento reduzido): D passou com justificativa, a lista saiu. */
+.fura { border-color: var(--q-ok); background: var(--verde-suave); transform: translateX(calc(-3 * (var(--w) + var(--g)))); }
+.fura .nt-l { color: var(--q-ok); }
+.ced { transform: translateX(calc(var(--w) + var(--g))); }
+.fila .et-sim { opacity: 1; }
+
+.pub { margin-top: 22px; border: 1px solid var(--linha); border-left: 4px solid var(--azul); border-radius: 8px; padding: 14px 16px; background: var(--fundo); transition: opacity .6s, transform .6s; }
+.pub-t { font-family: var(--serifa); font-size: 19px; margin-bottom: 8px; }
+.pub-l { font-size: 15px; color: var(--suave); line-height: 1.45; }
+.pub-l + .pub-l { margin-top: 6px; }
+.pub-l b { color: var(--tinta); font-weight: 600; }
+.pub-j { border-top: 1px solid var(--linha); padding-top: 8px; margin-top: 10px; }
+.pub-j b { color: var(--q-ok); }
+
+.fases { list-style: none; margin: 22px 0 0; padding: 0; display: grid; gap: 10px; }
+.fs { font-size: 15px; color: var(--suave); line-height: 1.45; padding-left: 12px; border-left: 3px solid var(--linha); transition: border-color .4s, color .4s; }
+.fs b { color: var(--tinta); font-weight: 600; }
+
+@media (min-width: 760px) {
+  .fila { --w: 64px; --g: 14px; padding: 32px 36px 28px; }
+  .trilho { display: grid; grid-template-columns: 250px 1fr; gap: 0 20px; align-items: center; }
+  .t-nome { margin-bottom: 0; }
+  .fases { grid-template-columns: repeat(4, 1fr); gap: 18px; }
+}
+
+/* Estados animados: só com movimento permitido (html.mov). */
+html.mov .fila:not([data-fase="3"]):not([data-fase="4"]) .fura { transform: none; border-color: var(--azul); background: var(--azul-suave); }
+html.mov .fila:not([data-fase="3"]):not([data-fase="4"]) .fura .nt-l { color: var(--azul); }
+html.mov .fila:not([data-fase="3"]):not([data-fase="4"]) .ced { transform: none; }
+html.mov .fila:not([data-fase="3"]):not([data-fase="4"]) .et-sim { opacity: 0; }
+html.mov .fila[data-fase="2"] .fura { transform: translateY(-10px); border-color: var(--q-no); border-style: dashed; background: var(--papel); }
+html.mov .fila[data-fase="2"] .fura .nt-l { color: var(--q-no); }
+html.mov .fila[data-fase="2"] .et-nao { opacity: 1; }
+html.mov .fila[data-fase="1"] .t2 .nt, html.mov .fila[data-fase="1"] .t3 .nt { animation: q-entra .7s both; }
+html.mov .fila:not([data-fase="4"]) .pub { opacity: 0; transform: translateY(12px); }
+html.mov .fila .fs { opacity: .45; }
+html.mov .fila[data-fase="1"] .fs[data-f="1"], html.mov .fila[data-fase="2"] .fs[data-f="2"], html.mov .fila[data-fase="3"] .fs[data-f="3"], html.mov .fila[data-fase="4"] .fs[data-f="4"] { opacity: 1; border-color: var(--azul); }
+html.mov .fila[data-fase="0"] .fs { opacity: .25; }
+@keyframes q-entra { from { opacity: 0; transform: translateX(-14px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .fila *, .fila *::before, .fila *::after { transition: none !important; animation: none !important; }
+}
