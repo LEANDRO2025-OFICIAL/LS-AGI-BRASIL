@@ -1,0 +1,7 @@
+/* A exceção abre outro ramo e encerra a resposta automática. */
+.pergunta { fill: var(--fundo); stroke: var(--linha); }
+.excecao { fill: var(--ambar-suave); stroke: currentColor; }
+.pessoa { fill: none; stroke: var(--papel); stroke-width: 2; }
+html.mov .vm-ativo [data-etapa="0"] .segunda { transform: translate(40px, -16px); }
+html.mov .vm-ativo :is([data-etapa="0"], [data-etapa="1"]) .terceira { transform: translate(-30px, -16px); }
+html.mov .vm-ativo [data-etapa]:not([data-etapa="3"]) .quarta { transform: translateY(-26px); }

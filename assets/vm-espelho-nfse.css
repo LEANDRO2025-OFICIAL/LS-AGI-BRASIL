@@ -1,0 +1,16 @@
+/* As notas se alinham pela chave e se abrem para leitura da diferença. */
+.folha { fill: var(--papel); stroke: var(--fraco); stroke-width: 1.5; }
+.dobra { fill: var(--azul-suave); stroke: var(--fraco); }
+.nacional .folha { fill: var(--fundo); stroke: var(--azul); }
+.falta { fill: var(--ambar-suave); stroke: currentColor; stroke-dasharray: 5 3; }
+.vinculo { color: var(--verde); }
+.diferenca { color: var(--ambar); }
+.municipal { transform: translateX(25px); }
+.nacional { transform: translateX(-25px); }
+html.mov .vm-ativo :is([data-etapa="0"], [data-etapa="1"]) .nota { transform: none; }
+html.mov .vm-ativo [data-etapa="0"] .nacional { transform: translateY(10px); opacity: .55; }
+html.mov .vm-ativo [data-etapa="2"] .municipal { transform: translateX(106px); }
+html.mov .vm-ativo [data-etapa="2"] .nacional { transform: translateX(-115px); }
+html.mov .vm-ativo [data-etapa="2"] .nacional .folha { opacity: .55; }
+html.mov .vm-ativo [data-etapa="2"] .vinculo,
+html.mov .vm-ativo [data-etapa="2"] .municipal .titulo { opacity: 0; }
