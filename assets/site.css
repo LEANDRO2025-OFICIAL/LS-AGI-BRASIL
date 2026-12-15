@@ -340,7 +340,6 @@ html.mov .mov-item { opacity: 0; }
 .inicio a { text-decoration-thickness: 1px; text-underline-offset: .2em; }
 .inicio a:hover { text-decoration-thickness: 2px; }
 .icone { width: 1.22em; height: 1.22em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-.simbolo { width: 1.35em; margin-right: .38em; vertical-align: -.31em; }
 .inicio .marca { font: 600 22px var(--sans); letter-spacing: -.055em; }
 .inicio .marca span { color: inherit; font-weight: 400; }
 .inicio .topo { background: var(--fundo); border-color: var(--linha); backdrop-filter: none; transition: none; }
@@ -392,7 +391,7 @@ html.mov .mov-item { opacity: 0; }
 }
 
 /* Gravura isométrica da abertura e das duas plataformas */
-.cidade, .gravura {
+.fluxos, .gravura {
   --pena: light-dark(#143459, #abcaf8);
   --giz: light-dark(#fcfcf9, #10233d);
   --meia: light-dark(#c2d9ff, #21416a);
@@ -400,7 +399,7 @@ html.mov .mov-item { opacity: 0; }
   display: block;
   width: 100%;
 }
-.distrito-empresa {
+.fluxo-empresa {
   --pena: light-dark(#103e42, #a2decf);
   --meia: light-dark(#9fdfd2, #154943);
   color: light-dark(#078a79, #46c2ad);
@@ -418,18 +417,18 @@ html.mov .mov-item { opacity: 0; }
 .inicio .botao-linha { border: 1px solid var(--fraco); }
 @media (min-width: 940px) {
   .inicio .abertura-grade { grid-template-columns: 49fr 51fr; }
-  .cidade { width: 104%; margin-left: 3%; }
+  .fluxos { width: 104%; margin-left: 3%; }
 }
 @media (max-width: 939px) {
   .inicio .abertura-texto { display: contents; }
   .inicio .abertura-grade { row-gap: 20px; }
   .inicio .sobretitulo, .inicio h1, .inicio .acoes { margin: 0; }
   .inicio h1 { font-size: clamp(35px, 7.35vw, 60px); }
-  .cidade { grid-row: 3; max-width: 520px; justify-self: center; }
+  .fluxos { grid-row: 3; max-width: 520px; justify-self: center; }
 }
 @media (max-width: 540px) {
   .inicio .acoes .botao { width: 100%; }
-  .cidade { width: 108%; }
+  .fluxos { width: 108%; }
 }
 
 /* Exemplos com os dados das duas operações */
@@ -627,7 +626,7 @@ html.mov .mov-item { opacity: 0; }
   --topo: 79px;
   --barra: 80px;
 }
-.inicio .mapa h2 { font-size: clamp(40px, 6.5vw, 98px); margin: 0; }
+.inicio .mapa h2 { font-size: clamp(40px, 6.5vw, 98px); margin-bottom: 28px; }
 .inicio .mapa .intro-secao { max-width: none; font-size: 16px; line-height: 1.6; }
 @media (min-width: 880px) {
   .inicio .mapa .intro-secao { columns: 2; column-gap: 5vw; }
@@ -860,8 +859,6 @@ html.mov .mov-item { opacity: 0; }
 .inicio .prods-apoio .prod { padding-block: 28px; }
 .inicio .prods-nota { max-inline-size: 86ch; }
 .inicio .prods-apoio .prod-nome { letter-spacing: -.035em; }
-.inicio .cabeca-mapa { display: flex; align-items: center; justify-content: space-between; margin-bottom: 28px; }
-.relevo { width: 39%; color: var(--azul); }
 .inicio .mapa { padding-top: clamp(38px, 4vw, 60px); }
 .inicio .numero strong { color: var(--azul); letter-spacing: -.06em; font-size: clamp(50px, 6.2vw, 92px); }
 .inicio .numero span { font-size: 16px; line-height: 1.4; }
@@ -898,8 +895,6 @@ html.mov .mov-item { opacity: 0; }
   .inicio .intro-secao { align-self: center; }
 }
 @media (max-width: 760px) {
-  .inicio .cabeca-mapa { align-items: start; }
-  .relevo { width: 28%; flex: none; transform: scale(1.4); transform-origin: right; }
   .inicio .numero span { font-size: 14px; }
   .inicio .numero { padding-block: 22px; }
   .inicio .contato-caixa { padding-inline: 15px; }

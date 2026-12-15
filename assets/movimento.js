@@ -256,10 +256,10 @@
     }
     try {
       h.classList.add('mov');
-      $$('.cidade .edificio').forEach(function (el, i) {
+      $$('.fluxos .processo').forEach(function (el, i) {
         mover(el, [{ transform: 'translateY(-28px)' }, { transform: 'translateY(0)' }], 920, i * 180);
       });
-      mover($('.cidade .tracos'), [{ clipPath: 'inset(50% 0)' }, { clipPath: 'inset(0)' }], 1350, 0);
+      mover($('.fluxos .tracos'), [{ clipPath: 'inset(50% 0)' }, { clipPath: 'inset(0)' }], 1350, 0);
       tween = gsap.to(tempo, { ms: 1350, duration: 1.35, ease: 'power2.inOut',
         onUpdate: function () { efeitos.forEach(function (a) { a.currentTime = tempo.ms; }); },
         onComplete: encerrar });
