@@ -1,0 +1,7 @@
+/* Uma varredura desce pelos critérios e deixa a marca da conferência. */
+.quadro { fill: var(--papel); stroke: var(--linha); stroke-width: 1.5; }
+.linha { fill: var(--fundo); stroke: var(--linha); }
+.alerta { fill: var(--ambar-suave); stroke: var(--ambar); stroke-dasharray: 5 3; }
+.varre { fill: none; stroke: var(--azul); stroke-width: 2.5; transform: translateY(120px); }
+html.mov .vm-ativo :is([data-etapa="0"], [data-etapa="1"]) .varre { transform: none; }
+html.mov .vm-ativo [data-etapa="2"] .varre { transform: translateY(60px); }
