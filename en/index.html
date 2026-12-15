@@ -31,7 +31,7 @@
 
 <header class="topo" id="topo">
   <div class="int topo-linha">
-    <a class="marca" href="#topo" aria-label="LS AGI Brasil, home">LS AGI <span>Brasil</span></a>
+    <a class="marca" href="#topo" aria-label="LS AGI Brasil, home"><svg class="simbolo" viewBox="0 0 36 38" aria-hidden="true"><path fill="currentColor" d="m1 10 17-9 17 9-17 9zM1 23l17 9 17-9v5l-17 9-17-9z"/><path fill="var(--verde)" d="m1 14 17 9 17-9v5l-17 9-17-9z"/></svg>LS AGI <span>Brasil</span></a>
     <div class="controles">
       <button class="tema-botao" type="button" data-rotulo-escuro="Dark mode" data-rotulo-claro="Light mode" aria-label="Switch between light and dark mode">Dark mode</button>
       <a class="idioma" href="../" hreflang="pt-BR" lang="pt-BR" aria-label="Versão em português">PT</a>
@@ -58,14 +58,150 @@
       <h1>Software for both sides of public procurement, each side with its own product.</h1>
       <p class="lead">LS AGI Brasil builds software that turns legal obligations and public data into daily work with proof of what was done. <strong class="nome-licitante">LS Licitante</strong> belongs to the company that bids. <strong class="nome-orgao">CicloGov</strong> belongs to the public body that buys. The two never mix: each has its own access, database and contract. We start with public procurement, where the founder has worked for years, and the roadmap moves on to oversight, legal and business management.</p>
       <div class="acoes">
-        <a class="botao botao-cheio" href="#contato">Request a demonstration</a>
-        <a class="botao botao-linha" href="#produtos">See the products</a>
+        <a class="botao botao-cheio" href="#contato"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>Request a demonstration</a>
+        <a class="botao botao-linha" href="#produtos"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>See the products</a>
       </div>
     </div>
 
+    <svg class="cidade" viewBox="0 0 700 620" aria-hidden="true" focusable="false" fill="none" stroke-linejoin="round">
+        <defs>
+          <pattern id="malha" width="64" height="32" patternUnits="userSpaceOnUse"><path d="M0 0 64 32M64 0 0 32" stroke="currentColor" stroke-width=".6"/></pattern>
+          <radialGradient id="lente"><stop offset=".48" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+          <mask id="limite"><ellipse cx="350" cy="326" rx="415" ry="323" fill="url(#lente)"/></mask>
+          <pattern id="hachura" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M1 0v4" stroke="var(--pena)" stroke-width=".85"/></pattern>
+          <g id="cruz" stroke="currentColor"><path d="M0 -6V6M-6 0H6"/></g>
+          <g id="deck" stroke="var(--pena)" stroke-width="1.3">
+            <path d="M-180 0 0 -90 180 0V14L0 104 -180 14Z" fill="var(--meia)"/>
+            <path d="M0 104 180 14V0L0 90Z" fill="url(#hachura)"/>
+            <path d="M-180 0 0 -90 180 0 0 90Z" fill="var(--giz)"/>
+            <path d="M-180 5 0 95 180 5M0 90v14"/>
+          </g>
+          <g id="ilha">
+            <use href="#deck" y="31" opacity=".3"/>
+            <use href="#deck" y="16"/>
+            <path d="M-177 4 0 92 177 4V17L0 106 -177 17Z" fill="currentColor"/>
+            <use href="#deck"/>
+            <path d="M-162 0 0 -81 162 0 0 81Z" stroke="currentColor" stroke-width=".8"/>
+            <path d="M-150 0H150M0 -77V77" stroke="currentColor" stroke-dasharray="2 5"/>
+          </g>
+          <g id="arvore" stroke="var(--pena)" stroke-width="1.2">
+            <ellipse rx="10" ry="4" fill="var(--meia)"/>
+            <path d="M0 -6C-17 -6 -7 -44 0 -44S17 -6 0 -6" fill="var(--meia)"/>
+            <path d="M0 -44C9 -38 15 -5 0 -6" fill="currentColor"/>
+            <path d="M0 0V-34M0 -14l-5 -7M0 -23l4 -5" fill="none"/>
+          </g>
+          <g id="bloco" stroke="var(--pena)" stroke-width="1.3">
+            <path d="M-13 0V-13L0 -20 13 -13V0L0 7Z" fill="var(--meia)"/>
+            <path d="M0 7V-6L13 -13V0Z" fill="currentColor"/>
+            <path d="M-13 -13 0 -20 13 -13 0 -6Z" fill="var(--giz)"/>
+          </g>
+          <g id="piso" stroke="var(--pena)">
+            <path fill="var(--meia)" d="M0 0v-20h96V0Z"/>
+            <path fill="currentColor" d="M4 -16H92V-4H4Z"/>
+            <path d="M9 -16v12m5 -12v12m6 -12v12m6 -12v12m6 -12v12m6 -12v12m6 -12v12m6 -12v12m6 -12v12m6 -12v12m6 -12v12m6 -12v12m6 -12v12m6 -12v12" stroke="var(--giz)" stroke-width="1.3"/>
+            <path d="M0 0h96v-3H0Z" fill="var(--giz)"/>
+          </g>
+          <g id="andares">
+            <use href="#piso"/><use href="#piso" y="-20"/><use href="#piso" y="-40"/><use href="#piso" y="-60"/><use href="#piso" y="-80"/>
+          </g>
+          <g id="torre" stroke="var(--pena)" stroke-width="1.4">
+            <g transform="matrix(1 .5 0 1 -96 0)">
+              <use href="#andares"/><use href="#andares" y="-100"/>
+              <path d="M0 0v-200h5V0Zm32 0v-200h5V0Zm32 0v-200h5V0Zm27 0v-200h5V0Z" fill="var(--giz)"/>
+            </g>
+            <g transform="matrix(1 -.5 0 1 0 48)">
+              <use href="#andares"/><use href="#andares" y="-100"/>
+              <path fill="var(--pena)" opacity=".36" d="M0 0v-200h96V0Z"/>
+              <path d="M0 0v-200h6V0ZM25 0v-200h5V0Zm32 0v-200h5V0Zm34 0v-200h5V0Z" fill="var(--meia)"/>
+            </g>
+            <use href="#deck" transform="translate(0 -205) scale(.55)"/>
+            <path d="M-82 -205 0 -246 82 -205 0 -164Z" fill="var(--meia)"/>
+            <path d="M-82 -205 0 -246 82 -205M0 -246v7l-75 37M0 -239l75 37"/>
+            <use href="#deck" transform="translate(0 -218) scale(.24 .24)"/>
+            <path d="M-30 -218 0 -233 30 -218 0 -203Z" fill="url(#hachura)"/>
+            <path d="M25 -214v-63M30 -212v-38"/>
+          </g>
+          <g id="coluna" stroke="var(--pena)" stroke-width="1.3">
+            <path d="M-7 -3 -6 -81H6L7 -3Z" fill="var(--giz)"/>
+            <path d="M-4 -6v-72M0 -6v-72M4 -6v-72" stroke="currentColor"/>
+            <path d="M-10 0v-6h20v6Zm0 -86h20v7h-20Z" fill="var(--meia)"/>
+          </g>
+          <g id="templo" stroke="var(--pena)" stroke-width="1.4">
+            <use href="#deck" transform="scale(.77 .57)"/>
+            <use href="#deck" transform="translate(0 -8) scale(.72 .57)"/>
+            <use href="#deck" transform="translate(0 -16) scale(.67 .57)"/>
+            <g transform="matrix(1 .5 0 1 -114 -16)">
+              <path d="M0 0v-94h141V0Z" fill="var(--meia)"/>
+              <path d="M10 -8v-62h16v62Zm21 0v-62h16v62Zm21 0v-62h16v62Zm21 0v-62h16v62Zm21 0v-62h16v62Zm21 0v-62h16v62Z" fill="currentColor"/>
+              <use href="#coluna" x="10"/><use href="#coluna" x="34"/><use href="#coluna" x="58"/>
+              <use href="#coluna" x="82"/><use href="#coluna" x="106"/><use href="#coluna" x="130"/>
+            </g>
+            <g transform="matrix(1 -.5 0 1 27 54.5)">
+              <path d="M0 0v-94h87V0Z" fill="currentColor"/>
+              <use href="#coluna" x="11"/><use href="#coluna" x="33"/><use href="#coluna" x="55"/><use href="#coluna" x="77"/>
+              <path d="M0 0v-94h87V0Z" fill="url(#hachura)" opacity=".6"/>
+            </g>
+            <path fill="var(--meia)" d="M-121 -126 28 -52 121 -98v19L28 -32 -121 -107Z"/>
+            <path d="M-121 -112 28 -38 121 -85M28 -38v6"/>
+            <path fill="currentColor" d="M-125 -128 -29 -176 48 -178 125 -101 29 -53Z"/>
+            <path fill="var(--meia)" d="M-48 -132 48 -180 125 -104 29 -55Z"/>
+            <path d="M-44 -130 32 -56m-68 -78 76 74m-68 -78 76 74m-68 -78 76 74m-68 -78 76 74m-68 -78 76 74m-68 -78 76 74m-68 -78 76 74m-68 -78 76 74m-68 -78 76 74m-68 -78 76 74m-68 -78 76 74" stroke="currentColor"/>
+            <g transform="matrix(1 .5 0 1 -125 -126)">
+              <path d="M0 9V-3L77 -42 154 -3V9Z" fill="var(--giz)"/>
+              <path d="M14 -3 77 -34 140 -3Z" fill="var(--meia)"/>
+              <circle cx="77" cy="-16" r="8" fill="currentColor"/>
+              <path d="M0 2H154"/>
+            </g>
+            <path d="M-48 -129v-54"/>
+            <path d="M-48 -181q12 2 22 -5t20 -3v22q-10 -4 -20 3t-22 5Z" fill="currentColor"/>
+          </g>
+        </defs>
+        <g class="planta">
+          <path fill="url(#malha)" mask="url(#limite)" d="M0 0h700v620H0Z"/>
+          <g stroke="currentColor" stroke-width=".85">
+            <ellipse cx="340" cy="337" rx="324" ry="157" stroke-dasharray="3 6"/>
+            <ellipse cx="340" cy="337" rx="308" ry="148"/>
+            <path d="M19 306 519 56M85 498 677 202M66 270l586 293M40 173l594 297M231 36v505M479 84v515" stroke-dasharray="6 5"/>
+            <path d="M55 190V395M359 100V423M622 204V495M121 427v76M565 74v120"/>
+          </g>
+          <use href="#cruz" x="55" y="190"/><use href="#cruz" x="121" y="498"/><use href="#cruz" x="479" y="599"/>
+          <use href="#cruz" x="359" y="100"/><use href="#cruz" x="622" y="204"/>
+        </g>
+        <g class="tracos" stroke="currentColor" stroke-width="1.8">
+          <path d="M16 360 146 425 261 367M76 424 268 520 351 478M234 551 294 521 444 596M451 327 604 250 686 291M310 214 496 121 575 161M289 221 429 151V94"/>
+          <path d="M97 408 193 456 262 422M122 442 268 515 344 477M447 316 605 237 668 269M328 214 497 130 543 153" stroke-width=".8"/>
+          <g fill="var(--giz)">
+            <circle cx="16" cy="360" r="5"/><circle cx="234" cy="551" r="5"/><circle cx="686" cy="291" r="5"/><circle cx="429" cy="94" r="5"/>
+            <circle cx="268" cy="520" r="6"/><circle cx="604" cy="250" r="5"/><circle cx="496" cy="121" r="5"/>
+          </g>
+        </g>
+        <g class="distrito-empresa">
+          <use href="#bloco" x="76" y="424"/><use href="#bloco" x="575" y="161"/>
+          <g transform="translate(222 321)">
+            <use href="#ilha"/>
+            <g class="edificio">
+              <use href="#torre" y="-13"/>
+              <use href="#arvore" x="-126"/><use href="#arvore" x="-104" y="11"/>
+              <use href="#arvore" x="115"/><use href="#arvore" x="92" y="11"/>
+              <use href="#arvore" x="-65" y="32"/><use href="#arvore" x="-42" y="44"/>
+            </g>
+          </g>
+        </g>
+        <g class="distrito-orgao">
+          <use href="#bloco" x="444" y="596"/>
+          <g transform="translate(481 422)">
+            <use href="#ilha"/>
+            <g class="edificio">
+              <use href="#templo" y="-9"/>
+              <use href="#arvore" x="136"/><use href="#arvore" x="113" y="12"/><use href="#arvore" x="90" y="24"/>
+              <use href="#arvore" x="-140"/><use href="#arvore" x="-118" y="12"/>
+            </g>
+          </g>
+        </g>
+      </svg>
     <div class="balcao" aria-label="Illustrative example of the two platforms, with fictitious data">
       <div class="balcao-cartao balcao-licitante revela">
-        <p class="balcao-rotulo">LS Licitante, daily alert</p>
+        <p class="balcao-rotulo"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 10a7 7 0 0 1 14 0q0 5 2 7H3q2-2 2-7M10 20a2 2 0 0 0 4 0"/></svg>LS Licitante, daily alert</p>
         <p class="balcao-objeto">Purchase of cleaning supplies for school units</p>
         <dl class="balcao-dados">
           <div><dt>Public body</dt><dd>Example Municipality City Hall</dd></div>
@@ -75,7 +211,7 @@
         <p class="balcao-aviso">Municipal certificate expires before the session. Renew by January 14.</p>
       </div>
       <div class="balcao-cartao balcao-orgao revela">
-        <p class="balcao-rotulo">CicloGov, measurement no. 4</p>
+        <p class="balcao-rotulo"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 20V4m0 16h18M8 16v-5m5 5V6m5 10v-3"/></svg>CicloGov, measurement no. 4</p>
         <div class="medicao">
           <div><span>Measured</span><strong>R$ 182,400.00</strong></div>
           <div><span>Deduction (glosa)</span><strong class="glosa">R$ 6,120.00</strong></div>
@@ -143,16 +279,16 @@
   <div class="int">
     <h2 class="titulo-secao">Products that already work</h2>
     <p class="intro-secao">Five products have code running today. Each has a page covering what it does, what it does not do yet, the stage it is at and how to get access.</p>
-    <ul class="balcao-duplo balcao-produtos" data-mov-balcao role="list">
+    <ul class="balcao-duplo balcao-produtos" role="list">
       <li class="balcao-lado lado-licitante">
-        <svg class="balcao-desenho" viewBox="0 0 148 80" aria-hidden="true" focusable="false"><path d="M19 58h114M34 58V19h72v39M45 19v-8h72v47M48 31h44m-44 9h44m-44 9h27M19 65h114M34 65v8m83-8v8"/></svg>
+        <svg class="gravura" viewBox="-127 -300 254 365" fill="none" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#torre"/></svg>
         <h3 class="prod-nome"><a href="produtos/ls-licitante.html">LS Licitante</a></h3>
         <p class="prod-desc">The bidding company\'s platform, from finding the tender to a ready proposal: PNCP search, notice audit, per-item pricing, qualification, filings and deadlines.<small>Only for companies that sell to government</small></p>
         <span class="selo selo-ar">in production, invite-only</span>
       </li>
       <li class="balcao-divisoria" role="presentation" aria-hidden="true"></li>
       <li class="balcao-lado lado-orgao">
-        <svg class="balcao-desenho" viewBox="0 0 148 80" aria-hidden="true" focusable="false"><path d="M13 58h122M27 58V27l47-16 47 16v31M25 27h98M40 35v16m17-16v16m17-16v16m17-16v16m17-16v16M13 65h122M27 65v8m94-8v8"/></svg>
+        <svg class="gravura" viewBox="-149 -212 298 308" fill="none" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#templo"/></svg>
         <h3 class="prod-nome"><a href="produtos/ciclogov.html">CicloGov</a></h3>
         <p class="prod-desc">The public body\'s platform for the procurement cycle: annual plan, preparation-stage drafts, contract, oversight and responses to auditors, with an audit trail.<small>Only for public bodies</small></p>
         <span class="selo selo-piloto">ready for pilot</span>
@@ -235,17 +371,52 @@
 
 <section class="secao mapa" id="mapa">
   <div class="int">
-    <h2 class="titulo-secao">Solutions map</h2>
+    <div class="cabeca-mapa">
+      <h2 class="titulo-secao" id="titulo-mapa">Solutions map</h2>
+      <svg class="relevo" viewBox="0 0 600 200" fill="none" stroke="currentColor" aria-hidden="true" focusable="false">
+      <defs>
+        <path id="cota" d="M-210 0C-155 -34 -119 31 -62 -23S65 -108 97 -64 145 -67 230 -96 346 -103 381 -27"/>
+        <g id="curvas">
+          <use href="#cota"/><use href="#cota" y="8"/><use href="#cota" y="16"/><use href="#cota" y="24"/>
+        </g>
+        <linearGradient id="bordas"><stop stop-color="white" stop-opacity="0"/><stop offset=".55" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+        <mask id="recorte"><path d="M0 0h600v200H0z" fill="url(#bordas)" stroke="none"/></mask>
+      </defs>
+      <g mask="url(#recorte)" opacity=".48">
+        <g transform="translate(215 124)">
+          <use href="#curvas" transform="scale(1.38 1.3)"/>
+          <use href="#curvas" transform="translate(0 36) scale(1.32 1.24)"/>
+          <use href="#curvas" transform="translate(0 71) scale(1.22 1.17)"/>
+          <use href="#curvas" transform="translate(0 106) scale(1.15 1.1)"/>
+          <use href="#curvas" transform="translate(0 138)"/>
+        </g>
+        <path d="M0 100h600M350 0v200M200 0v200M500 0v200" stroke-dasharray="4 6"/>
+      </g>
+      <g transform="translate(350 100)">
+        <circle r="72" fill="var(--fundo)"/>
+        <circle r="63" stroke-width="8" stroke-dasharray="1 5.597"/>
+        <circle r="57"/><path d="M-84 0H84M0 -86V86"/>
+        <g transform="rotate(28)" stroke-width="1.6">
+          <path d="M0 -54 13 0 0 54 -13 0Z" fill="var(--fundo)"/>
+          <path d="M0 -54 13 0 0 54Z" fill="currentColor"/>
+          <circle r="4" fill="var(--fundo)"/>
+        </g>
+      </g>
+    </svg>
+    </div>
     <p class="intro-secao">This is the LS AGI Brasil roadmap, shown as it stands. Each solution has a label: live, ready for pilot, invite-only demonstration, in development, in testing or on the roadmap. Those that already have a product page link from the name. "On the roadmap" means the pain point has been studied and the solution designed, but there is no code yet. "Hybrid" means the solution combines software with simple equipment or specialist work. The build order follows a simple rule: the next solution starts when the previous one has clients using it. "Regulated" means the activity requires authorization from the Central Bank of Brazil or the CVM, the securities regulator: in those cases LS AGI Brasil only works with an authorized institution as a partner and does not make investment recommendations of its own.</p>
 
+    <div class="atlas">
     <div class="filtros" role="group" aria-label="Filter solutions by audience">
-      <button type="button" class="filtro ativo" data-filtro="todos" aria-pressed="true">All</button>
-      <button type="button" class="filtro" data-filtro="orgao" aria-pressed="false">Public body</button>
-      <button type="button" class="filtro" data-filtro="licitante" aria-pressed="false">Those who sell to government</button>
-      <button type="button" class="filtro" data-filtro="juridico" aria-pressed="false">Legal</button>
-      <button type="button" class="filtro" data-filtro="empresa" aria-pressed="false">Private companies</button>
+      <button type="button" class="filtro ativo" data-filtro="todos" aria-pressed="true"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>All</button>
+      <button type="button" class="filtro" data-filtro="orgao" aria-pressed="false"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 9l10-6 10 6H2ZM5 12v6m5-6v6m4-6v6m5-6v6M2 21h20"/></svg>Public body</button>
+      <button type="button" class="filtro" data-filtro="licitante" aria-pressed="false"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h18v13H3zM8 7V4h8v3M3 11l9 3 9-3M12 13v3"/></svg>Those who sell to government</button>
+      <button type="button" class="filtro" data-filtro="juridico" aria-pressed="false"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v17m-5 1h10M3 7l18-2M5 7l-4 8a5 5 0 0 0 8 0L5 7Zm14-2-4 8a5 5 0 0 0 8 0l-4-8Z"/></svg>Legal</button>
+      <button type="button" class="filtro" data-filtro="empresa" aria-pressed="false"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21V3h12v18M15 9h6v12H2M7 7h4m-4 4h4m-4 4h4"/></svg>Private companies</button>
     </div>
-    <p class="mapa-contagem" aria-live="polite"></p>
+    <div class="painel-mapa">
+      <span class="mapa-contagem" aria-live="polite"></span>
+    </div>
     <ul class="sols">
       <li class="sol" data-publico="licitante" data-status="ar"><span class="sol-nome"><a href="produtos/ls-licitante.html">Tender search and alerts</a></span><span class="sol-desc">Open tender notices on PNCP matched to the company's line of business</span><span class="selo selo-ar">live</span></li>
       <li class="sol" data-publico="licitante" data-status="ar"><span class="sol-nome"><a href="produtos/demonstracoes.html#habilitacao">Qualification checklist</a></span><span class="sol-desc">Documents required by the notice matched against the company vault on the session date</span><span class="selo selo-ar">live</span></li>
@@ -326,6 +497,7 @@
       <li class="sol" data-publico="licitante" data-status="mapa"><span class="sol-nome">Tenders reserved for individual micro-entrepreneurs</span><span class="sol-desc">Search for tenders reserved for MEIs, which take effect on 1 January 2027</span><span class="selo selo-mapa">on the roadmap</span></li>
       <li class="sol" data-publico="empresa" data-status="mapa"><span class="sol-nome">Month-end close with the accountant</span><span class="sol-desc">Incoming and outgoing invoice XML, bank statements and receipts delivered in one package to the accounting firm</span><span class="selo selo-mapa">on the roadmap</span></li>
     </ul>
+    </div>
     <p class="mapa-nota">We also offer, as a service, the modernization of legacy systems with AI, for public bodies and companies.</p>
   </div>
 </section>
@@ -334,19 +506,23 @@
   <div class="int">
     <h2 class="titulo-secao">How we work</h2>
     <div class="principios-grade">
-      <div class="principio revela">
+      <div class="principio">
+        <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6l9-4 9 4-9 4-9-4Zm0 5 9 4 9-4M3 16l9 4 9-4"/></svg>
         <h3>Official data in</h3>
         <p>The platforms read public sources through open interfaces: the National Public Procurement Portal, Compras.gov.br open data and official legislation databases. We do not use unauthorized access to third-party systems.</p>
       </div>
-      <div class="principio revela">
+      <div class="principio">
+        <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H5V3h1Zm3 10 2 2 5-5"/></svg>
         <h3>Proof out</h3>
         <p>Each relevant action is recorded with author, date and a code that chains the record to the previous one. If anyone alters the history, the chain exposes it.</p>
       </div>
-      <div class="principio revela">
+      <div class="principio">
+        <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM4 21v-2a8 6 0 0 1 16 0v2"/></svg>
         <h3>The person decides</h3>
         <p>Where there is artificial intelligence, it organizes and drafts. The civil servant or bidder is the one who approves, signs and answers for the result. Anything that cannot be confirmed in an official source is marked "to be checked".</p>
       </div>
-      <div class="principio revela">
+      <div class="principio">
+        <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2 3 6v6q0 6 9 10 9-4 9-10V6ZM8 12l3 3 5-6"/></svg>
         <h3>Each client in its own space</h3>
         <p>The data of a public body or a company is kept separate from the others, with role-based permissions and security reviewed before each release.</p>
       </div>
@@ -415,7 +591,7 @@
 
 <footer class="rodape">
   <div class="int rodape-linha">
-    <p><span class="marca marca-rodape">LS AGI <span>Brasil</span></span> Solutions for public bodies and companies.</p>
+    <p><span class="marca marca-rodape"><svg class="simbolo" viewBox="0 0 36 38" aria-hidden="true"><path fill="currentColor" d="m1 10 17-9 17 9-17 9zM1 23l17 9 17-9v5l-17 9-17-9z"/><path fill="var(--verde)" d="m1 14 17 9 17-9v5l-17 9-17-9z"/></svg>LS AGI <span>Brasil</span></span> Solutions for public bodies and companies.</p>
     <p class="rodape-nota">Examples and screens on this page use fictitious data.</p>
   </div>
 </footer>
