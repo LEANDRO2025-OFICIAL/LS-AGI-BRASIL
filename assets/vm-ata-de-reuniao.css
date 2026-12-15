@@ -1,0 +1,9 @@
+/* O traçado se comprime acima da fala e dá lugar à minuta. */
+.sinal { fill: none; stroke: var(--verde); stroke-width: 5; stroke-linecap: round; }
+.onda { transform-origin: 230px 85px; transform: scale(.82, .45); }
+.fala { fill: var(--suave); font: 600 21px var(--serifa); }
+html.mov .vm-ativo [data-etapa="0"] .onda { transform: translateY(76px) scale(1, 1.75); }
+html.mov .vm-ativo [data-etapa="1"] .onda { transform: translateY(34px) scale(.95, 1); }
+html.mov .vm-ativo [data-etapa="1"] .fala { transform: translateY(72px); }
+html.mov .vm-ativo :is([data-etapa="0"], [data-etapa="1"]) .terceira { transform: translateY(-26px); }
+html.mov .vm-ativo [data-etapa]:not([data-etapa="3"]) .quarta { transform: translateX(-25px); }

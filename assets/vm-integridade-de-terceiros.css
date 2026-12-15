@@ -1,0 +1,8 @@
+/* Uma ficha atravessa as camadas de consulta. */
+.plano { fill: var(--fundo); stroke: var(--linha); }
+.luz { opacity: .24; }
+.documento rect { fill: var(--noite-2); stroke: var(--azul); }
+.documento text { fill: #fffdf9; }
+html.mov .vm-ativo [data-etapa="0"] .documento { transform: translateY(-201px); }
+html.mov .vm-ativo [data-etapa="1"] .documento { transform: translateY(-165px); }
+html.mov .vm-ativo [data-etapa="2"] .documento { transform: translateY(-83px); }

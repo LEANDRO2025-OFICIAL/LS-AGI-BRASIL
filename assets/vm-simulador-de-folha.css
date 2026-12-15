@@ -1,0 +1,11 @@
+/* A origem do acréscimo coincide com a folha atual. */
+.escala { fill: none; stroke: var(--suave); stroke-width: 14; stroke-dasharray: 1 9; }
+.vm-palco .base .traco:last-of-type { stroke-width: 3; }
+.aumento { fill: none; stroke: currentColor; stroke-width: 8; transform-origin: 159px 163px; }
+.aviso { fill: var(--ambar-suave); }
+html.mov .vm-ativo [data-etapa="0"] .aumento { transform: scaleX(0); }
+html.mov .vm-ativo [data-etapa="0"] .ponteiro { transform: translateX(-214px); }
+html.mov .vm-ativo [data-etapa="1"] .aumento { transform: scaleX(.5); }
+html.mov .vm-ativo [data-etapa="1"] .ponteiro { transform: translateX(-107px); }
+html.mov .vm-ativo [data-etapa="2"] .aumento { transform: scaleX(.85); }
+html.mov .vm-ativo [data-etapa="2"] .ponteiro { transform: translateX(-32.1px); }

@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'none'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Service invoice mirror | Discrepancies by invoice and field | LS AGI Brasil</title>
+<meta name="description" content="A solution in design. This proposed check will compare municipal service invoices with records in the national system and give municipal teams a list of missing records and mismatched fields.">
+<link rel="canonical" href="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/en/produtos/espelho-nfse.html">
+<link rel="alternate" hreflang="pt-BR" href="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/espelho-nfse.html">
+<link rel="alternate" hreflang="en" href="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/en/produtos/espelho-nfse.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Service invoice mirror | Discrepancies by invoice and field | LS AGI Brasil">
+<meta property="og:description" content="A solution in design. This proposed check will compare municipal service invoices with records in the national system and give municipal teams a list of missing records and mismatched fields.">
+<meta property="og:url" content="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/en/produtos/espelho-nfse.html">
+<meta property="og:locale" content="en_US">
+<meta name="theme-color" content="#10203a">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fontes/serifa-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fontes/plex-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/produtos.css">
+<link rel="stylesheet" href="../../assets/vm-etapas.css">
+<link rel="stylesheet" href="../../assets/vm-espelho-nfse.css">
+<script src="../../assets/tema.js"></script>
+<script src="../../assets/vendor/gsap.min.js" defer></script>
+<script src="../../assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../assets/site.js" defer></script>
+<script src="../../assets/movimento.js" defer></script>
+<script src="../../assets/vm-etapas.js" defer></script>
+</head>
+<body class="p-orgao">
+<a class="pular" href="#conteudo">Skip to content</a>
+
+<header class="topo" id="topo">
+  <div class="int topo-linha">
+    <a class="marca" href="../index.html" aria-label="LS AGI Brasil, home page">LS AGI <span>Brasil</span></a>
+    <div class="controles">
+      <button class="tema-botao" type="button" data-rotulo-escuro="Dark mode" data-rotulo-claro="Light mode" aria-label="Switch between light and dark mode">Dark mode</button>
+      <a class="idioma" href="../../produtos/espelho-nfse.html" hreflang="pt-BR" lang="pt-BR" aria-label="Versão em português">PT</a>
+    </div>
+    <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" class="menu" aria-label="Products">
+      <a href="ls-licitante.html">LS Licitante</a>
+      <a href="ciclogov.html">CicloGov</a>
+      <a href="banco-de-precos.html">Banco de Preços</a>
+      <a href="licitacao-14133.html">licitacao-14133</a>
+      <a href="jurisbusca.html">JurisBusca</a>
+      <a href="demonstracoes.html">Walkthroughs</a>
+      <a class="menu-cta" href="../index.html#contato">Contact us</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<section class="p-abertura">
+  <div class="int">
+    <p class="p-volta"><a href="../index.html#produtos">All products</a></p>
+    <div class="p-grade">
+      <div>
+        <p class="p-publico">For municipal teams <span class="selo selo-mapa">on the roadmap</span></p>
+        <h1 class="longo">Service invoice mirror</h1>
+        <p class="lead">This proposed check will compare municipal service invoices with records in the national system and give municipal teams a list of missing records and mismatched fields.</p>
+      </div>
+      <dl class="ficha">
+        <div><dt>Status</dt><dd>On the roadmap, in design</dd></div>
+        <div><dt>Input</dt><dd>Municipal invoice and national record</dd></div>
+        <div><dt>Output</dt><dd>Discrepancies by invoice and field</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="vm-trilho" aria-label="The same invoice in both systems">
+  <div class="vm-fixo">
+    <div class="int">
+      <figure class="vm-gesto painel" data-etapa="3">
+        <div class="vm-topo painel-topo">
+          <span class="vm-titulo painel-titulo">The same invoice in both systems</span>
+          <span class="painel-aviso">illustration, fictional data</span>
+        </div>
+        <svg class="vm-palco" viewBox="0 0 460 300" aria-hidden="true" focusable="false">
+          <g class="nota municipal mover">
+            <path class="folha" d="M19 23h175l26 26v203H19z"/>
+            <path class="dobra" d="M194 23v26h26z"/>
+            <text x="35" y="62" class="titulo mover">Municipal</text>
+            <path class="fio" d="M35 78h150M35 155h150"/>
+            <text x="35" y="106" class="detalhe">Key</text>
+            <text x="35" y="135" class="positivo">Matches</text>
+            <text x="35" y="181" class="detalhe">Service</text>
+            <text x="35" y="216">Repair</text>
+          </g>
+          <g class="nota nacional mover">
+            <path class="folha mover" d="M240 23h175l26 26v203H240z"/>
+            <path class="dobra" d="M415 23v26h26z"/>
+            <text x="256" y="62" class="titulo">National</text>
+            <path class="fio" d="M256 78h150M256 155h150"/>
+            <text x="256" y="106" class="detalhe">Key</text>
+            <text x="256" y="135" class="positivo">Matches</text>
+            <text x="256" y="181" class="detalhe">Service</text>
+            <g class="mover quarta atencao">
+              <rect class="falta" x="251" y="191" width="177" height="36" rx="4"/>
+              <text x="261" y="216">Missing</text>
+            </g>
+          </g>
+          <path class="traco mover segunda vinculo" d="M168 124h53m-7-7 7 7-7 7"/>
+          <path class="traco mover quarta diferenca" d="M150 210h71m-7-7 7 7-7 7"/>
+          <text x="230" y="285" class="centro mover quarta atencao">Check the description</text>
+        </svg>
+        <ol class="vm-etapas" aria-label="Illustration steps">
+          <li><strong>Source.</strong> The municipal invoice describes the service.</li>
+          <li><strong>Match.</strong> The key locates the national record.</li>
+          <li><strong>Overlay.</strong> Corresponding fields line up.</li>
+          <li><strong>Difference.</strong> The service description is missing.</li>
+        </ol>
+        <figcaption class="vm-legenda painel-legenda">In this illustration, the keys match. Only the municipal invoice has a service description.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="p-fatos">
+  <div class="int">
+    <dl class="estagio-lista">
+      <div>
+        <dt>The problem</dt>
+        <dd><p><strong>An issued invoice can arrive incomplete.</strong> To tell a missing field from a missing invoice, staff have to find the corresponding record and compare the two sources.</p></dd>
+      </div>
+      <div>
+        <dt>How it will work</dt>
+        <dd>
+          <ol class="vm-passos">
+            <li><strong>Gather the records.</strong> Staff will select municipal invoices and available national records for the same period.</li>
+            <li><strong>Match by key.</strong> The check will look for each invoice’s counterpart and set aside unmatched invoices.</li>
+            <li><strong>Compare fields.</strong> For each pair, staff will see matching, missing and conflicting values side by side.</li>
+            <li><strong>Check the source.</strong> Staff will verify the discrepancy in the source system before deciding whether to correct it.</li>
+          </ol>
+        </dd>
+      </div>
+      <div>
+        <dt>What the public body receives</dt>
+        <dd><p>The municipality will receive a queue of unmatched invoices and a draft reconciliation report. For each discrepancy, the report will show the field and the content found in each system.</p></dd>
+      </div>
+      <div>
+        <dt>Limitations</dt>
+        <dd>
+          <p><strong>Update delays can explain a missing record.</strong> The comparison will depend on available records and will never issue, change or cancel invoices.</p>
+          <p>The solution is in the design stage. All documents will be drafts for the signer to review.</p>
+        </dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<section class="secao contato p-acesso" id="acesso">
+  <div class="int contato-caixa">
+    <h2>How to reach us</h2>
+    <p>Which field usually needs a manual check in your municipality? Describe the issue without attaching invoices or tax data.</p>
+    <div class="p-acesso-links">
+      <a class="botao botao-claro" href="mailto:lslicitacoes22@gmail.com?subject=Service%20invoice%20mirror">Write to lslicitacoes22@gmail.com</a>
+    </div>
+  </div>
+</section>
+
+<section class="p-outros">
+  <div class="int">
+    <p>Other LS AGI Brasil products</p>
+    <ul>
+        <li><a href="ls-licitante.html">LS Licitante</a></li>
+        <li><a href="ciclogov.html">CicloGov</a></li>
+        <li><a href="banco-de-precos.html">Banco de Preços</a></li>
+        <li><a href="jurisbusca.html">JurisBusca</a></li>
+        <li><a href="../index.html#mapa">Solutions map</a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="int rodape-linha">
+    <p><span class="marca marca-rodape">LS AGI <span>Brasil</span></span> Solutions for public bodies and companies.</p>
+    <p class="rodape-nota">Illustrations on this page use fictitious data.</p>
+  </div>
+</footer>
+</body>
+</html>

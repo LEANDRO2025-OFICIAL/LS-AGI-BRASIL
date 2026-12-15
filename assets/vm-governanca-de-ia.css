@@ -1,0 +1,15 @@
+/* A posição inicial independe da faixa de risco. A fila termina na porta. */
+.baixo { fill: var(--verde-suave); }
+.medio { fill: var(--azul-suave); }
+.alto { fill: var(--ambar-suave); }
+.uso text { text-anchor: middle; fill: var(--papel); }
+.porta { color: var(--tinta); }
+.macaneta { stroke: var(--papel); stroke-width: 4; }
+html.mov .vm-ativo [data-etapa="0"] .resumo { transform: translate(-64px, 162px) rotate(-5deg); }
+html.mov .vm-ativo [data-etapa="0"] .suporte { transform: translate(35px, -121px) rotate(6deg); }
+html.mov .vm-ativo [data-etapa="0"] .selecao { transform: translate(-94px, -105px) rotate(3deg); }
+html.mov .vm-ativo [data-etapa="1"] .resumo { transform: translate(-20px, 70px); }
+html.mov .vm-ativo [data-etapa="1"] .selecao { transform: translate(5px, -140px); }
+html.mov .vm-ativo [data-etapa="1"] .suporte { transform: translate(-55px, 70px); }
+html.mov .vm-ativo [data-etapa="2"] .uso { transform: translateX(-28px); }
+html.mov .vm-ativo [data-etapa="2"] .porta { transform: translateX(24px); }
