@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://leandro2025-oficial.github.io/LS-AGI-BRASIL/sitemap.xml
+Sitemap: https://lsagi.com.br/sitemap.xml
