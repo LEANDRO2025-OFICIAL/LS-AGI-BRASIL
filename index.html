@@ -58,14 +58,135 @@
       <h1>Software para os dois lados da contratação pública, cada lado com o seu produto.</h1>
       <p class="lead">A LS AGI Brasil faz software que transforma obrigação legal e dado público em rotina de trabalho com prova do que foi feito. O <strong class="nome-licitante">LS Licitante</strong> é da empresa que disputa licitações. O <strong class="nome-orgao">CicloGov</strong> é do órgão público que compra. Os dois não se misturam: cada um tem acesso, banco de dados e contrato próprios. Começamos pela contratação pública, onde o fundador trabalha há anos, e o mapa segue para controle, jurídico e gestão de empresas.</p>
       <div class="acoes">
-        <a class="botao botao-cheio" href="#contato">Pedir uma demonstração</a>
-        <a class="botao botao-linha" href="#produtos">Ver os produtos</a>
+        <a class="botao botao-cheio" href="#contato"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>Pedir uma demonstração</a>
+        <a class="botao botao-linha" href="#produtos"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h7v16H3zM14 4h7v16h-7z"/></svg>Ver os produtos</a>
       </div>
     </div>
 
+    <svg class="fluxos" viewBox="0 0 700 620" aria-hidden="true" focusable="false" fill="none" stroke-linejoin="round">
+        <defs>
+          <pattern id="malha" width="64" height="32" patternUnits="userSpaceOnUse"><path d="M0 0 64 32M64 0 0 32" stroke="currentColor" stroke-width=".6"/></pattern>
+          <radialGradient id="lente"><stop offset=".48" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+          <mask id="limite"><ellipse cx="350" cy="326" rx="415" ry="323" fill="url(#lente)"/></mask>
+          <pattern id="hachura" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M1 0v4" stroke="var(--pena)" stroke-width=".85"/></pattern>
+          <g id="cruz" stroke="currentColor"><path d="M0 -6V6M-6 0H6"/></g>
+          <g id="base-fluxo" stroke="var(--pena)" stroke-width="1.4">
+            <path d="M-180 0 0 -90 180 0V22L0 112 -180 22Z" fill="var(--meia)"/>
+            <path d="M0 112 180 22V0L0 90Z" fill="url(#hachura)"/>
+            <path d="M-180 7 0 97 180 7v6L0 103 -180 13Z" fill="currentColor"/>
+            <path d="M-180 0 0 -90 180 0 0 90Z" fill="var(--giz)"/>
+            <path d="M-162 0 0 -81 162 0 0 81Z" stroke="currentColor" stroke-width=".9"/>
+            <path d="M-148 0H148M0 -75V75" stroke="currentColor" stroke-dasharray="2 5"/>
+          </g>
+          <g id="bloco" stroke="var(--pena)" stroke-width="1.3">
+            <path d="M-13 0V-13L0 -20 13 -13V0L0 7Z" fill="var(--meia)"/>
+            <path d="M0 7V-6L13 -13V0Z" fill="currentColor"/>
+            <path d="M-13 -13 0 -20 13 -13 0 -6Z" fill="var(--giz)"/>
+          </g>
+          <!-- LS Licitante -->
+          <g id="folha" stroke="var(--pena)" stroke-width="1.8">
+            <path d="M0 -39v-137h116l24 24V-39Z" fill="var(--giz)"/>
+            <path d="M116 -176v24h24Z" fill="var(--meia)"/>
+            <path d="M15 -153h55" stroke="currentColor" stroke-width="8"/>
+            <path d="M15 -136h93M15 -128h64M15 -111h109v65H15Z"/>
+            <path d="M15 -98h109M15 -85h109M15 -72h109M15 -59h109M32 -111v65M93 -111v65" stroke-width="1"/>
+            <path d="M37 -92h35m-35 13h49m-49 13h20m-20 13h41" stroke="currentColor" stroke-width="4"/>
+          </g>
+          <g id="propostas" stroke="var(--pena)" stroke-width="1.8" stroke-linejoin="round">
+            <path d="M-126 -24 -24 -75 126 0 24 51Z" fill="var(--meia)"/>
+            <g transform="matrix(1 .5 0 1 -24 -75)">
+              <path d="M0 0v-139h53l14 14h83V0Z" fill="currentColor"/>
+              <use href="#folha" x="0" y="7"/>
+            </g>
+            <use href="#folha" transform="matrix(1 .5 0 1 -56 -46)"/>
+            <use href="#folha" transform="matrix(1 .5 0 1 -86 -17)"/>
+            <path d="M24 51 126 0v-111L24 -60Z" fill="var(--meia)"/>
+            <path d="M24 51 126 0v-111L24 -60Z" fill="url(#hachura)"/>
+            <path d="M24 51 126 0v-98L105 -87 90 -64 24 -31Z" fill="currentColor"/>
+            <path d="M24 34 126 -17M24 41 126 -10" stroke="var(--giz)" stroke-width="1.3"/>
+            <g transform="matrix(1 .5 0 1 -126 -24)">
+              <path d="M0 0v-92h55l12 12h83V0Z" fill="currentColor"/>
+              <path d="M0 -82h49l12 12h89" stroke="var(--giz)" stroke-width="1.3"/>
+              <path d="M12 -61h124v48H12Z" fill="var(--giz)"/>
+              <path d="M23 -48h45m-45 11h68m-68 10h42" stroke-width="3"/>
+              <path d="M101 -37l8 8 15 -19" stroke="currentColor" stroke-width="6"/>
+            </g>
+          </g>
+          <!-- CicloGov -->
+          <g id="ato" stroke="var(--pena)" stroke-width="1.6">
+            <path d="M-32 -9 0 -25 32 -9V7L0 23 -32 7Z" fill="var(--meia)"/>
+            <path d="M32 -9V7L0 23V7Z" fill="currentColor"/>
+            <path d="M-32 -9 0 -25 32 -9 0 7Z" fill="var(--giz)"/>
+            <path d="M-13 -9l14 -7m-8 10 14 -7m-8 10 9 -4" stroke="currentColor" stroke-width="2.8"/>
+          </g>
+          <g id="atos" stroke="var(--pena)" stroke-width="1.8" stroke-linejoin="round">
+            <ellipse rx="117" ry="58.5" fill="var(--meia)"/>
+            <ellipse rx="90" ry="45" fill="var(--giz)"/>
+            <path d="M-114 -5v-83M114 -5v-83M-81 38v-86M81 38v-86M0 54v-84" stroke-dasharray="4 5" stroke="currentColor" stroke-width="1.3"/>
+            <g transform="translate(0 -91)">
+              <path d="M-116 0a116 58 0 0 1 232 0v12a116 58 0 0 0 -232 0Z" fill="currentColor"/>
+              <ellipse rx="116" ry="58" stroke="var(--pena)" stroke-width="13"/>
+              <ellipse rx="116" ry="58" stroke="var(--meia)" stroke-width="10"/>
+              <ellipse rx="116" ry="58" stroke="currentColor" stroke-dasharray="3 4"/>
+              <use href="#ato" y="-58"/>
+              <use href="#ato" x="-82" y="-41"/><use href="#ato" x="82" y="-41"/>
+              <path d="M-116 0a116 58 0 0 0 232 0v12a116 58 0 0 1 -232 0Z" fill="currentColor"/>
+              <path d="M-116 0a116 58 0 0 0 232 0" stroke="var(--pena)" stroke-width="13"/>
+              <path d="M-116 0a116 58 0 0 0 232 0" stroke="var(--meia)" stroke-width="10"/>
+              <path d="M-116 0a116 58 0 0 0 232 0" stroke="currentColor" stroke-dasharray="3 4"/>
+              <use href="#ato" x="-116"/><use href="#ato" x="116"/>
+              <use href="#ato" x="-82" y="41"/><use href="#ato" x="82" y="41"/>
+              <use href="#ato" y="58"/>
+              <ellipse rx="64" ry="32" stroke-dasharray="4 5" stroke="currentColor"/>
+              <path d="M-58 0v-125M58 0v-125M0 31v-126" stroke="currentColor" stroke-dasharray="3 4"/>
+              <g transform="translate(0 -76)">
+                <path d="M-71 -63a71 35.5 0 0 0 142 0v22a71 35.5 0 0 1 -142 0Z" fill="currentColor"/>
+                <path d="M-71 -51a71 35.5 0 0 0 142 0v10a71 35.5 0 0 1 -142 0Z" fill="var(--meia)"/>
+                <ellipse cy="-63" rx="71" ry="35.5" fill="var(--giz)"/>
+                <ellipse cy="-63" rx="61" ry="30.5" stroke-dasharray="1.5 5" stroke-width="5"/>
+                <ellipse cy="-63" rx="51" ry="25.5" fill="currentColor"/>
+                <path d="M-26 -62l19 10 34 -22" stroke="var(--giz)" stroke-width="8"/>
+              </g>
+            </g>
+          </g>
+        </defs>
+        <g class="planta">
+          <path fill="url(#malha)" mask="url(#limite)" d="M0 0h700v620H0Z"/>
+          <g stroke="currentColor" stroke-width=".85">
+            <ellipse cx="340" cy="337" rx="324" ry="157" stroke-dasharray="3 6"/>
+            <ellipse cx="340" cy="337" rx="308" ry="148"/>
+            <path d="M19 306 519 56M85 498 677 202M66 270l586 293M40 173l594 297M231 36v505M479 84v515" stroke-dasharray="6 5"/>
+            <path d="M55 190V395M359 100V423M622 204V495M121 427v76M565 74v120"/>
+          </g>
+          <use href="#cruz" x="55" y="190"/><use href="#cruz" x="121" y="498"/><use href="#cruz" x="479" y="599"/>
+          <use href="#cruz" x="359" y="100"/><use href="#cruz" x="622" y="204"/>
+        </g>
+        <g class="tracos" stroke="currentColor" stroke-width="1.8">
+          <path d="M16 360 146 425 261 367M76 424 268 520 351 478M234 551 294 521 444 596M451 327 604 250 686 291M310 214 496 121 575 161M289 221 429 151V94"/>
+          <path d="M97 408 193 456 262 422M122 442 268 515 344 477M447 316 605 237 668 269M328 214 497 130 543 153" stroke-width=".8"/>
+          <g fill="var(--giz)">
+            <circle cx="16" cy="360" r="5"/><circle cx="234" cy="551" r="5"/><circle cx="686" cy="291" r="5"/><circle cx="429" cy="94" r="5"/>
+            <circle cx="268" cy="520" r="6"/><circle cx="604" cy="250" r="5"/><circle cx="496" cy="121" r="5"/>
+          </g>
+        </g>
+        <g class="fluxo-empresa">
+          <use href="#bloco" x="76" y="424"/><use href="#bloco" x="575" y="161"/>
+          <g transform="translate(222 321)">
+            <use href="#base-fluxo"/>
+            <g class="processo"><use href="#propostas" y="-30"/></g>
+          </g>
+        </g>
+        <g class="fluxo-orgao">
+          <use href="#bloco" x="444" y="596"/>
+          <g transform="translate(481 422)">
+            <use href="#base-fluxo"/>
+            <g class="processo"><use href="#atos" y="-19"/></g>
+          </g>
+        </g>
+      </svg>
     <div class="balcao" aria-label="Exemplo ilustrativo das duas plataformas, com dados fictícios">
       <div class="balcao-cartao balcao-licitante revela">
-        <p class="balcao-rotulo">LS Licitante, alerta do dia</p>
+        <p class="balcao-rotulo"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 10a7 7 0 0 1 14 0q0 5 2 7H3q2-2 2-7M10 20a2 2 0 0 0 4 0"/></svg>LS Licitante, alerta do dia</p>
         <p class="balcao-objeto">Aquisição de material de limpeza para unidades escolares</p>
         <dl class="balcao-dados">
           <div><dt>Órgão</dt><dd>Prefeitura de Município Exemplo</dd></div>
@@ -75,7 +196,7 @@
         <p class="balcao-aviso">Certidão municipal vence antes da sessão. Renove até 14/01.</p>
       </div>
       <div class="balcao-cartao balcao-orgao revela">
-        <p class="balcao-rotulo">CicloGov, medição nº 4</p>
+        <p class="balcao-rotulo"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 20V4m0 16h18M8 16v-5m5 5V6m5 10v-3"/></svg>CicloGov, medição nº 4</p>
         <div class="medicao">
           <div><span>Medido</span><strong>R$ 182.400,00</strong></div>
           <div><span>Glosa</span><strong class="glosa">R$ 6.120,00</strong></div>
@@ -143,16 +264,16 @@
   <div class="int">
     <h2 class="titulo-secao">Produtos que já funcionam</h2>
     <p class="intro-secao">Cinco produtos têm código rodando hoje, cada um com uma função e um público. Cada página diz o que o produto faz, o que ainda não faz, o estágio em que está e como ter acesso.</p>
-    <ul class="balcao-duplo balcao-produtos" data-mov-balcao role="list">
+    <ul class="balcao-duplo balcao-produtos" role="list">
       <li class="balcao-lado lado-licitante">
-        <svg class="balcao-desenho" viewBox="0 0 148 80" aria-hidden="true" focusable="false"><path d="M19 58h114M34 58V19h72v39M45 19v-8h72v47M48 31h44m-44 9h44m-44 9h27M19 65h114M34 65v8m83-8v8"/></svg>
+        <svg class="gravura" viewBox="-157 -275 314 345" fill="none" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#propostas"/></svg>
         <h3 class="prod-nome"><a href="produtos/ls-licitante.html">LS Licitante</a></h3>
         <p class="prod-desc">A plataforma da empresa licitante, da licitação encontrada à proposta pronta: busca no PNCP, auditoria de edital, proposta com preço por item, habilitação, peças e prazos.<small>Só para empresas que vendem ao governo</small></p>
         <span class="selo selo-ar">em produção, por convite</span>
       </li>
       <li class="balcao-divisoria" role="presentation" aria-hidden="true"></li>
       <li class="balcao-lado lado-orgao">
-        <svg class="balcao-desenho" viewBox="0 0 148 80" aria-hidden="true" focusable="false"><path d="M13 58h122M27 58V27l47-16 47 16v31M25 27h98M40 35v16m17-16v16m17-16v16m17-16v16m17-16v16M13 65h122M27 65v8m94-8v8"/></svg>
+        <svg class="gravura" viewBox="-157 -275 314 345" fill="none" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#atos"/></svg>
         <h3 class="prod-nome"><a href="produtos/ciclogov.html">CicloGov</a></h3>
         <p class="prod-desc">A plataforma do órgão para o ciclo da contratação: plano anual, minutas da fase preparatória, contrato, fiscalização e resposta ao controle, com trilha de auditoria.<small>Só para órgãos públicos</small></p>
         <span class="selo selo-piloto">pronto para piloto</span>
@@ -235,17 +356,20 @@
 
 <section class="secao mapa" id="mapa">
   <div class="int">
-    <h2 class="titulo-secao">Mapa de soluções</h2>
+    <h2 class="titulo-secao" id="titulo-mapa">Mapa de soluções</h2>
     <p class="intro-secao">Este é o roadmap da LS AGI Brasil, mostrado do jeito que ele está. Cada solução tem um selo: no ar, pronto para piloto, demonstração por convite, em construção, em teste ou no mapa. As que já têm página de produto levam link no nome. "No mapa" quer dizer dor estudada e solução desenhada, ainda sem código. "Híbrida" quer dizer que a solução combina software com equipamento simples ou trabalho de especialista. "Regulada" quer dizer que a atividade depende de autorização do Banco Central ou da CVM: nesses casos a LS AGI Brasil só entra com instituição autorizada como parceira e não faz recomendação de investimento por conta própria. A ordem de construção segue um critério simples: a próxima solução começa quando a anterior tiver clientes usando.</p>
 
+    <div class="atlas">
     <div class="filtros" role="group" aria-label="Filtrar soluções por público">
-      <button type="button" class="filtro ativo" data-filtro="todos" aria-pressed="true">Todas</button>
-      <button type="button" class="filtro" data-filtro="orgao" aria-pressed="false">Órgão público</button>
-      <button type="button" class="filtro" data-filtro="licitante" aria-pressed="false">Quem vende ao governo</button>
-      <button type="button" class="filtro" data-filtro="juridico" aria-pressed="false">Jurídico</button>
-      <button type="button" class="filtro" data-filtro="empresa" aria-pressed="false">Empresas privadas</button>
+      <button type="button" class="filtro ativo" data-filtro="todos" aria-pressed="true"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>Todas</button>
+      <button type="button" class="filtro" data-filtro="orgao" aria-pressed="false"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 1-9 9M3 8V3h5M8 12l3 3 5-6"/></svg>Órgão público</button>
+      <button type="button" class="filtro" data-filtro="licitante" aria-pressed="false"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h18v13H3zM8 7V4h8v3M3 11l9 3 9-3M12 13v3"/></svg>Quem vende ao governo</button>
+      <button type="button" class="filtro" data-filtro="juridico" aria-pressed="false"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h14v18H6a2 2 0 0 1-2-2ZM4 19a2 2 0 0 1 2-2h14M9 3v9l3-2 3 2V3"/></svg>Jurídico</button>
+      <button type="button" class="filtro" data-filtro="empresa" aria-pressed="false"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v16H3ZM3 9h18M10 9v11M14 13h3m-3 3h3"/></svg>Empresas privadas</button>
     </div>
-    <p class="mapa-contagem" aria-live="polite"></p>
+    <div class="painel-mapa">
+      <span class="mapa-contagem" aria-live="polite"></span>
+    </div>
     <ul class="sols">
       <li class="sol" data-publico="licitante" data-status="ar"><span class="sol-nome"><a href="produtos/ls-licitante.html">Busca e alertas de licitações</a></span><span class="sol-desc">Editais abertos no PNCP com aderência ao ramo da empresa</span><span class="selo selo-ar">no ar</span></li>
       <li class="sol" data-publico="licitante" data-status="ar"><span class="sol-nome"><a href="produtos/demonstracoes.html#habilitacao">Checklist de habilitação</a></span><span class="sol-desc">Documentos do edital conferidos com o cofre da empresa na data da sessão</span><span class="selo selo-ar">no ar</span></li>
@@ -326,6 +450,7 @@
       <li class="sol" data-publico="licitante" data-status="mapa"><span class="sol-nome">Licitações exclusivas para MEI</span><span class="sol-desc">Busca das disputas reservadas ao microempreendedor individual, que passam a valer em 1º/1/2027</span><span class="selo selo-mapa">no mapa</span></li>
       <li class="sol" data-publico="empresa" data-status="mapa"><span class="sol-nome">Fechamento do mês com o contador</span><span class="sol-desc">XML de entrada e saída, extratos e comprovantes entregues num pacote ao escritório de contabilidade</span><span class="selo selo-mapa">no mapa</span></li>
     </ul>
+    </div>
     <p class="mapa-nota">Também oferecemos, como serviço, a modernização de sistemas antigos com IA, para órgãos e empresas.</p>
   </div>
 </section>
@@ -334,19 +459,23 @@
   <div class="int">
     <h2 class="titulo-secao">Como trabalhamos</h2>
     <div class="principios-grade">
-      <div class="principio revela">
+      <div class="principio">
+        <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6a9 3 0 1 0 18 0 9 3 0 1 0-18 0Zm0 0v12a9 3 0 0 0 18 0V6M3 12a9 3 0 0 0 18 0"/></svg>
         <h3>Dado oficial na entrada</h3>
         <p>As plataformas leem fontes públicas pelas interfaces abertas: Portal Nacional de Contratações Públicas, dados abertos do Compras.gov.br e bases oficiais de legislação. Não usamos acesso não autorizado a sistemas de terceiros.</p>
       </div>
-      <div class="principio revela">
+      <div class="principio">
+        <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H5V3h1Zm3 10 2 2 5-5"/></svg>
         <h3>Prova na saída</h3>
         <p>Cada ação relevante fica registrada com autor, data e um código que encadeia o registro ao anterior. Se alguém alterar o histórico, a cadeia denuncia.</p>
       </div>
-      <div class="principio revela">
+      <div class="principio">
+        <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM4 21v-2a8 6 0 0 1 16 0v2"/></svg>
         <h3>A pessoa decide</h3>
         <p>Onde há inteligência artificial, ela organiza e redige. Quem aprova, assina e responde é o servidor ou o licitante. O que não puder ser confirmado em fonte oficial sai marcado como "a conferir".</p>
       </div>
-      <div class="principio revela">
+      <div class="principio">
+        <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 10h16v11H4ZM7 10V7a5 5 0 0 1 10 0v3m-5 4v3"/></svg>
         <h3>Cada cliente no seu espaço</h3>
         <p>Os dados de um órgão ou de uma empresa ficam separados dos demais, com permissões por papel e segurança revisada antes de cada publicação.</p>
       </div>
