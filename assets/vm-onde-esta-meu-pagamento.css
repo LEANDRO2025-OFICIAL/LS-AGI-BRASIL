@@ -1,0 +1,9 @@
+/* Três notas correm por um trilho de quatro paradas; a que fica parada vira âmbar. */
+.parada circle { fill: var(--papel); stroke: var(--linha); stroke-width: 2; }
+.ponto circle { fill: var(--azul); }
+.trecho { fill: none; stroke: var(--azul); stroke-width: 4; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 0; }
+.anel { fill: none; stroke: var(--ambar); stroke-width: 3; stroke-dasharray: 6 4; }
+.pago { fill: var(--verde); }
+.peq { font-size: 14px; }
+html.mov .vm-ativo .trecho { transition: stroke-dashoffset .9s ease; }
+html.mov .vm-ativo [data-etapa="0"] .trecho { stroke-dashoffset: 1; }

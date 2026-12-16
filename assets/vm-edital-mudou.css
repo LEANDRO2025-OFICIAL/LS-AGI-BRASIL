@@ -1,0 +1,11 @@
+/* Duas folhas lado a lado: a linha retirada, a incluída e a seta até o item da proposta. */
+.folha { fill: var(--papel); stroke: var(--azul); stroke-width: 2; }
+.barra { fill: var(--linha); }
+.ret { fill: var(--ambar); }
+.inc { fill: var(--verde); }
+.caixa { fill: var(--papel); stroke: var(--linha); stroke-width: 1.5; }
+.alerta { fill: none; stroke: var(--ambar); stroke-width: 3; stroke-dasharray: 6 4; }
+.seta { fill: none; stroke: var(--ambar); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 0; }
+.peq { font-size: 14px; }
+html.mov .vm-ativo .seta { transition: stroke-dashoffset .8s ease; }
+html.mov .vm-ativo [data-etapa="2"] .seta { stroke-dashoffset: 1; }

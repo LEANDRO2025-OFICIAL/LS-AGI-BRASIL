@@ -1,0 +1,10 @@
+/* Um pedido de viagem percorre três paradas; fora da regra, volta para ajuste. */
+.ficha-p { fill: var(--azul); }
+.parada { fill: var(--papel); stroke: var(--azul); stroke-width: 2; }
+.alerta { fill: none; stroke: var(--ambar); stroke-width: 3; stroke-dasharray: 6 4; }
+.volta { fill: none; stroke: var(--ambar); stroke-width: 2.5; stroke-dasharray: 1; stroke-dashoffset: 0; }
+.ok { fill: none; stroke: var(--verde); stroke-width: 3.5; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 0; }
+.anel { fill: none; stroke: var(--verde); stroke-width: 3; }
+.peq { font-size: 14px; }
+html.mov .vm-ativo .ok, html.mov .vm-ativo .volta { transition: stroke-dashoffset .9s ease; }
+html.mov .vm-ativo [data-etapa="0"] :is(.ok, .volta), html.mov .vm-ativo [data-etapa="1"] .ok { stroke-dashoffset: 1; }
