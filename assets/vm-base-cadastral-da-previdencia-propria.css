@@ -1,0 +1,9 @@
+/* Registros passam por um filtro: os válidos seguem, os com pendência caem em lista à parte. */
+.reg { fill: var(--papel); stroke: var(--linha); stroke-width: 1.5; }
+.ok { fill: var(--papel); stroke: var(--verde); stroke-width: 2; }
+.pend { fill: none; stroke: var(--ambar); stroke-width: 2.5; stroke-dasharray: 6 4; }
+.filtro { fill: var(--realce); stroke: var(--azul); stroke-width: 2; }
+.rota { fill: none; stroke: var(--azul); stroke-width: 2.5; stroke-dasharray: 1; stroke-dashoffset: 0; }
+.peq { font-size: 14px; }
+html.mov .vm-ativo .rota { transition: stroke-dashoffset .9s ease; }
+html.mov .vm-ativo [data-etapa="0"] .rota, html.mov .vm-ativo [data-etapa="1"] .rota { stroke-dashoffset: 1; }
