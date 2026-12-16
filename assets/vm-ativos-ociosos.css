@@ -1,0 +1,5 @@
+/* Três máquinas em linha do tempo: operação em verde, paradas em âmbar, repetição alinhada. */
+.op { fill: var(--verde); }
+.par { fill: var(--ambar); }
+.alerta { fill: none; stroke: var(--ambar); stroke-width: 3; stroke-dasharray: 6 4; }
+.peq { font-size: 14px; }

@@ -1,0 +1,6 @@
+/* Uma necessidade se desdobra em três folhas, cada uma com carimbo de minuta. */
+.folha { fill: var(--papel); stroke: var(--azul); stroke-width: 2; }
+.carimbo { fill: none; stroke: var(--ambar); stroke-width: 2; stroke-dasharray: 5 3; }
+.pred { color: var(--azul); }
+.peq { font-size: 14px; }
+html.mov .vm-ativo .folha { transition: transform .6s ease, opacity .6s ease; }

@@ -1,0 +1,8 @@
+/* A geração vira créditos, os créditos descem para duas faturas e uma delas fica marcada. */
+.caixa { fill: var(--papel); stroke: var(--azul); stroke-width: 2; }
+.cred { fill: var(--verde); stroke: var(--papel); stroke-width: 2; }
+.desce { stroke: var(--azul); stroke-width: 2.5; stroke-dasharray: 1; stroke-dashoffset: 0; }
+.alerta { fill: none; stroke: var(--ambar); stroke-width: 3; stroke-dasharray: 6 4; }
+.peq { font-size: 14px; }
+html.mov .vm-ativo .desce { stroke: var(--azul); stroke-width: 2.5; transition: stroke-dashoffset .9s ease; }
+html.mov .vm-ativo [data-etapa="0"] .desce { stroke: var(--azul); stroke-width: 2.5; stroke-dashoffset: 1; }

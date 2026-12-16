@@ -1,0 +1,9 @@
+/* Linha de base pactuada, linha do período e a área entre as duas como ganho apurado. */
+.eixo { fill: none; stroke: var(--linha); stroke-width: 2; }
+.linha-base { fill: none; stroke: var(--azul); stroke-width: 2.5; stroke-dasharray: 8 6; }
+.linha-per { fill: none; stroke: var(--verde); stroke-width: 3.5; stroke-linejoin: round; stroke-linecap: round; }
+.area-ganho { fill: var(--verde); fill-opacity: .22; }
+.area-ajuste { fill: var(--ambar); fill-opacity: .32; }
+.peq { font-size: 14px; }
+html.mov .vm-ativo .linha-per { stroke-dasharray: 1; transition: stroke-dashoffset .9s ease; }
+html.mov .vm-ativo [data-etapa="0"] .linha-per { stroke-dashoffset: 1; }

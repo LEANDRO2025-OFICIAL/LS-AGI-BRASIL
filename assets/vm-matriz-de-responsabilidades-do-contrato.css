@@ -1,0 +1,8 @@
+/* A folha do contrato se desdobra numa grade de quem, quando e evidência. */
+.folha { fill: var(--papel); stroke: var(--azul); stroke-width: 2; }
+.cel { fill: var(--papel); stroke: var(--linha); stroke-width: 1.5; }
+.vazia { fill: none; stroke: var(--ambar); stroke-width: 3; stroke-dasharray: 6 4; }
+.peq { font-size: 14px; }
+.liga { fill: none; stroke: var(--azul); stroke-width: 2; stroke-dasharray: 1; stroke-dashoffset: 0; }
+html.mov .vm-ativo .liga { transition: stroke-dashoffset .8s ease; }
+html.mov .vm-ativo [data-etapa="0"] .liga { stroke-dashoffset: 1; }

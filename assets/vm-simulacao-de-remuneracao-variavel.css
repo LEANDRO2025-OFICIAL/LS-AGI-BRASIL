@@ -1,0 +1,9 @@
+/* A regra é aplicada sobre o histórico e uma barra estoura o teto. */
+.regra { fill: var(--realce); stroke: var(--azul); stroke-width: 2; }
+.barra-h { fill: var(--linha); }
+.barra-p { fill: var(--azul); transform-box: fill-box; transform-origin: left center; }
+.barra-p.estoura { fill: var(--ambar); }
+.teto { fill: none; stroke: var(--ambar); stroke-width: 2.5; stroke-dasharray: 6 4; }
+.peq { font-size: 14px; }
+html.mov .vm-ativo .barra-p { transition: transform .8s ease; }
+html.mov .vm-ativo [data-etapa="0"] .barra-p, html.mov .vm-ativo [data-etapa="1"] .barra-p, html.mov .vm-ativo [data-etapa="2"] .barra-p { transform: scaleX(.2); }
