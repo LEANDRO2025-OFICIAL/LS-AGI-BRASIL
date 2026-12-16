@@ -1,0 +1,8 @@
+/* O risco desce na matriz depois que o controle é ligado. */
+.cel { fill: var(--azul-suave); stroke: var(--papel); stroke-width: 2; }
+.cel-alta { fill: var(--ambar-suave); }
+.cel-baixa { fill: var(--verde-suave); }
+.ponto { fill: var(--glosa); stroke: var(--papel); stroke-width: 2; }
+.trilha { fill: none; stroke: var(--suave); stroke-width: 2; stroke-dasharray: 5 5; }
+.pilula { fill: var(--verde-suave); stroke: var(--verde); stroke-width: 1.5; }
+html.mov .vm-ativo :is([data-etapa="0"], [data-etapa="1"]) .ponto { transform: translate(70px, -112px); }
