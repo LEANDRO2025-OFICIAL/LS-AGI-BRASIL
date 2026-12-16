@@ -1,0 +1,6 @@
+/* O recurso percorre o caminho e para onde a publicação não chegou. */
+.no { fill: var(--papel); stroke: var(--azul); stroke-width: 2; }
+.elo { fill: none; stroke: var(--suave); stroke-width: 2; }
+.lacuna { fill: none; stroke: var(--ambar); stroke-width: 3; stroke-dasharray: 6 5; }
+.ponto { fill: var(--azul); }
+html.mov .vm-ativo [data-etapa="0"] .ponto-ini { transform: translateX(-230px); }

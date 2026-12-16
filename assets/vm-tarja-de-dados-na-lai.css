@@ -1,0 +1,11 @@
+/* A tarja cobre os trechos confirmados e o registro anota o que foi ocultado. */
+.folha { fill: var(--papel); stroke: var(--linha); stroke-width: 1.5; }
+.texto { fill: var(--linha); }
+.marca-trecho { fill: none; stroke: var(--ambar); stroke-width: 2; stroke-dasharray: 5 3; }
+.tarja { fill: var(--tinta); }
+.titulo-reg { font-weight: 600; }
+.peq { font-size: 15px; }
+.registro { fill: var(--azul-suave); stroke: var(--azul); stroke-width: 1.5; }
+.vm-palco .tarja { transform-box: fill-box; transform-origin: left; }
+html.mov .vm-ativo [data-etapa="0"] .tarja { transform: scaleX(.1); }
+html.mov .vm-ativo [data-etapa="1"] .tarja { transform: scaleX(.1); }

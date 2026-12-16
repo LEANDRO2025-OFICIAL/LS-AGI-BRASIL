@@ -1,0 +1,6 @@
+/* A grade por unidade se completa coluna a coluna e uma pendência fica à vista. */
+.cab { fill: var(--suave); font-size: 15px; font-weight: 600; }
+.ok { fill: var(--verde-suave); stroke: var(--verde); stroke-width: 1.5; }
+.pend { fill: var(--ambar-suave); stroke: var(--ambar); stroke-width: 1.5; stroke-dasharray: 5 3; }
+.visto { fill: none; stroke: var(--verde); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.peq { font-size: 14px; }
