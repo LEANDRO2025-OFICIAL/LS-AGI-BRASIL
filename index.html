@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'none'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
-<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
 <title>LS AGI Brasil | Soluções para órgãos públicos e empresas</title>
 <meta name="description" content="LS AGI Brasil: plataforma de soluções para órgãos públicos e empresas, começando pela contratação pública. CicloGov para o órgão, LS Licitante para quem vende ao governo, páginas de cada produto e um mapa de soluções em construção.">
 <link rel="canonical" href="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/">
@@ -15,27 +15,23 @@
 <meta property="og:description" content="Uma plataforma, muitas soluções para órgãos públicos e empresas. Dados oficiais, trilha de auditoria e a pessoa no controle.">
 <meta property="og:url" content="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/">
 <meta property="og:locale" content="pt_BR">
-<meta name="theme-color" content="#10203a">
+<meta name="theme-color" content="#08162b">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fontes/serifa-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fontes/plex-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
-<link rel="stylesheet" href="assets/produtos.css">
-<link rel="stylesheet" href="assets/atlas.css">
-<link rel="stylesheet" href="assets/home-efeitos.css">
-
+<link rel="stylesheet" href="assets/inicio.css">
 <script src="assets/tema.js"></script>
-<script src="assets/vendor/gsap.min.js" defer></script>
-<script src="assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="assets/site.js" defer></script>
-<script src="assets/movimento.js" defer></script>
-<script src="assets/atlas.js" defer></script>
-<script src="assets/home-efeitos.js" defer></script>
+<script src="assets/papeis.js" defer></script>
+<script src="assets/inicio.js" defer></script>
+<script src="assets/corrente.js" defer></script>
+<script src="assets/mapa.js" defer></script>
 </head>
 <body class="inicio">
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-<header class="topo" id="topo">
+<header class="topo noite-atras" id="topo">
   <div class="int topo-linha">
     <a class="marca" href="#topo" aria-label="LS AGI Brasil, início">LS AGI <span>Brasil</span></a>
     <div class="controles">
@@ -55,302 +51,221 @@
 
 <main id="conteudo">
 
-<section class="abertura">
-  <div class="int abertura-grade">
-    <div class="abertura-texto">
+<section class="cena noite">
+  <div class="cena-fixo">
+    <canvas class="cena-tela" aria-hidden="true"></canvas>
+    <div class="passo passo-abre int">
       <p class="sobretitulo">Startup brasileira de software para governo e empresas</p>
-      <h1>Obrigação vira rotina. Rotina deixa prova.</h1>
-      <p class="lead">A LS AGI Brasil constrói um ecossistema de soluções para órgãos públicos, empresas que disputam licitações e empresas privadas: compras e contratos, contas públicas, jurídico, finanças e engenharia. Começamos pela contratação pública, com o <strong class="nome-licitante">LS Licitante</strong> no ar e o <strong class="nome-orgao">CicloGov</strong> pronto para piloto.</p>
-      <div class="acoes">
-        <a class="botao botao-cheio" href="#contato"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>Pedir uma demonstração</a>
-        <a class="botao botao-linha" href="#mapa"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h7v16H3zM14 4h7v16h-7z"/></svg>Explorar as 78 soluções</a>
+      <h1>Obrigação vira rotina. <br>Rotina deixa prova.</h1>
+      <div class="abre-pe">
+        <p class="lead">A LS AGI Brasil constrói um ecossistema de soluções para órgãos públicos, empresas que disputam licitações e empresas privadas: compras e contratos, contas públicas, jurídico, finanças e engenharia. Começamos pela contratação pública, com o <strong class="nome-licitante">LS Licitante</strong> no ar e o <strong class="nome-orgao">CicloGov</strong> pronto para piloto.</p>
+        <div class="acoes">
+          <a class="botao botao-cheio" href="#contato">Pedir uma demonstração</a>
+          <a class="botao botao-linha" href="#mapa">Explorar as 78 soluções</a>
+        </div>
       </div>
     </div>
+    <div class="passo passo-dor int">
+      <h2>Muita obrigação, pouca ferramenta.</h2>
+      <p>A mesma dor aparece no órgão que compra, na empresa que vende e na empresa privada: regra complexa, dado espalhado e pouca prova do que foi feito.</p>
+      <ul class="dores" role="list">
+          <li><strong>11.469</strong><span>obras com recursos federais paralisadas, de 22.621 mapeadas</span><a href="https://portal.tcu.gov.br/imprensa/noticias/metade-das-obras-financiadas-com-recursos-federais-estao-paradas" rel="noopener">TCU, julho de 2025</a></li>
+          <li><strong>86,4%</strong><span>dos registros de contratações do PNCP examinados tinham inconsistência ou falha</span><a href="https://portal.tcu.gov.br/imprensa/noticias/aplicacao-da-nova-lei-de-licitacoes-pela-administracao-publica-apresenta-falhas" rel="noopener">TCU, Acórdão 53/2025, Plenário</a></li>
+          <li><strong>9,4 mi</strong><span>de CNPJs inadimplentes, com R$ 247,8 bilhões em dívidas negativadas</span><a href="https://www.serasaexperian.com.br/sala-de-imprensa/indicadores/novo-recorde-inadimplencia-das-empresas-chegou-a-94-milhoes-em-setembro-revela-serasa-experian/" rel="noopener">Serasa Experian, setembro de 2026</a></li>
+          <li><strong>47%</strong><span>de 511 pequenas e médias empresas culpam a má gestão financeira pelo fechamento de empresas</span><a href="https://www.serasaexperian.com.br/sala-de-imprensa/pmes/47-das-pmes-acreditam-que-ma-gestao-financeira-e-o-principal-motivo-para-fechamento-de-empresas-percentual-superior-ao-da-falta-de-credito-e-carga-tributaria-aponta-pesquisa-da-serasa-experian/" rel="noopener">Serasa Experian, 2026</a></li>
+      </ul>
+    </div>
+    <div class="passo passo-ordem int">
+      <h2>O rito é um só. A base também.</h2>
+      <p>Desde a Lei 14.133/2021, União, estados e os 5.570 municípios seguem o mesmo rito: planejar, pesquisar preços, licitar, fiscalizar e registrar tudo no Portal Nacional de Contratações Públicas. O que hoje vive em planilhas soltas e pastas físicas entra em ordem.</p>
+    </div>
+    <div class="passo passo-prova int">
+      <h2>Cada ato fica preso ao anterior.</h2>
+      <p>Cada ação relevante fica registrada com autor, data e um código que encadeia o registro ao anterior. Se alguém alterar o histórico, a cadeia denuncia.</p>
+      <a class="botao botao-cheio" href="#prova">Tentar adulterar um registro</a>
+    </div>
+  </div>
+</section>
 
-    <svg class="fluxos defs-gravura" width="0" height="0" aria-hidden="true" focusable="false">
-        <defs>
-          <pattern id="malha" width="64" height="32" patternUnits="userSpaceOnUse"><path d="M0 0 64 32M64 0 0 32" stroke="currentColor" stroke-width=".6"/></pattern>
-          <radialGradient id="lente"><stop offset=".48" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
-          <mask id="limite"><ellipse cx="350" cy="326" rx="415" ry="323" fill="url(#lente)"/></mask>
-          <pattern id="hachura" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M1 0v4" stroke="var(--pena)" stroke-width=".85"/></pattern>
-          <g id="cruz" stroke="currentColor"><path d="M0 -6V6M-6 0H6"/></g>
-          <g id="base-fluxo" stroke="var(--pena)" stroke-width="1.4">
-            <path d="M-180 0 0 -90 180 0V22L0 112 -180 22Z" fill="var(--meia)"/>
-            <path d="M0 112 180 22V0L0 90Z" fill="url(#hachura)"/>
-            <path d="M-180 7 0 97 180 7v6L0 103 -180 13Z" fill="currentColor"/>
-            <path d="M-180 0 0 -90 180 0 0 90Z" fill="var(--giz)"/>
-            <path d="M-162 0 0 -81 162 0 0 81Z" stroke="currentColor" stroke-width=".9"/>
-            <path d="M-148 0H148M0 -75V75" stroke="currentColor" stroke-dasharray="2 5"/>
-          </g>
-          <g id="bloco" stroke="var(--pena)" stroke-width="1.3">
-            <path d="M-13 0V-13L0 -20 13 -13V0L0 7Z" fill="var(--meia)"/>
-            <path d="M0 7V-6L13 -13V0Z" fill="currentColor"/>
-            <path d="M-13 -13 0 -20 13 -13 0 -6Z" fill="var(--giz)"/>
-          </g>
-          <!-- LS Licitante -->
-          <g id="folha" stroke="var(--pena)" stroke-width="1.8">
-            <path d="M0 -39v-137h116l24 24V-39Z" fill="var(--giz)"/>
-            <path d="M116 -176v24h24Z" fill="var(--meia)"/>
-            <path d="M15 -153h55" stroke="currentColor" stroke-width="8"/>
-            <path d="M15 -136h93M15 -128h64M15 -111h109v65H15Z"/>
-            <path d="M15 -98h109M15 -85h109M15 -72h109M15 -59h109M32 -111v65M93 -111v65" stroke-width="1"/>
-            <path d="M37 -92h35m-35 13h49m-49 13h20m-20 13h41" stroke="currentColor" stroke-width="4"/>
-          </g>
-          <g id="propostas" stroke="var(--pena)" stroke-width="1.8" stroke-linejoin="round">
-            <path d="M-126 -24 -24 -75 126 0 24 51Z" fill="var(--meia)"/>
-            <g transform="matrix(1 .5 0 1 -24 -75)">
-              <path d="M0 0v-139h53l14 14h83V0Z" fill="currentColor"/>
-              <use href="#folha" x="0" y="7"/>
-            </g>
-            <use href="#folha" transform="matrix(1 .5 0 1 -56 -46)"/>
-            <use href="#folha" transform="matrix(1 .5 0 1 -86 -17)"/>
-            <path d="M24 51 126 0v-111L24 -60Z" fill="var(--meia)"/>
-            <path d="M24 51 126 0v-111L24 -60Z" fill="url(#hachura)"/>
-            <path d="M24 51 126 0v-98L105 -87 90 -64 24 -31Z" fill="currentColor"/>
-            <path d="M24 34 126 -17M24 41 126 -10" stroke="var(--giz)" stroke-width="1.3"/>
-            <g transform="matrix(1 .5 0 1 -126 -24)">
-              <path d="M0 0v-92h55l12 12h83V0Z" fill="currentColor"/>
-              <path d="M0 -82h49l12 12h89" stroke="var(--giz)" stroke-width="1.3"/>
-              <path d="M12 -61h124v48H12Z" fill="var(--giz)"/>
-              <path d="M23 -48h45m-45 11h68m-68 10h42" stroke-width="3"/>
-              <path d="M101 -37l8 8 15 -19" stroke="currentColor" stroke-width="6"/>
-            </g>
-          </g>
-          <!-- CicloGov -->
-          <g id="ato" stroke="var(--pena)" stroke-width="1.6">
-            <path d="M-32 -9 0 -25 32 -9V7L0 23 -32 7Z" fill="var(--meia)"/>
-            <path d="M32 -9V7L0 23V7Z" fill="currentColor"/>
-            <path d="M-32 -9 0 -25 32 -9 0 7Z" fill="var(--giz)"/>
-            <path d="M-13 -9l14 -7m-8 10 14 -7m-8 10 9 -4" stroke="currentColor" stroke-width="2.8"/>
-          </g>
-          <g id="atos" stroke="var(--pena)" stroke-width="1.8" stroke-linejoin="round">
-            <ellipse rx="117" ry="58.5" fill="var(--meia)"/>
-            <ellipse rx="90" ry="45" fill="var(--giz)"/>
-            <path d="M-114 -5v-83M114 -5v-83M-81 38v-86M81 38v-86M0 54v-84" stroke-dasharray="4 5" stroke="currentColor" stroke-width="1.3"/>
-            <g transform="translate(0 -91)">
-              <path d="M-116 0a116 58 0 0 1 232 0v12a116 58 0 0 0 -232 0Z" fill="currentColor"/>
-              <ellipse rx="116" ry="58" stroke="var(--pena)" stroke-width="13"/>
-              <ellipse rx="116" ry="58" stroke="var(--meia)" stroke-width="10"/>
-              <ellipse rx="116" ry="58" stroke="currentColor" stroke-dasharray="3 4"/>
-              <use href="#ato" y="-58"/>
-              <use href="#ato" x="-82" y="-41"/><use href="#ato" x="82" y="-41"/>
-              <path d="M-116 0a116 58 0 0 0 232 0v12a116 58 0 0 1 -232 0Z" fill="currentColor"/>
-              <path d="M-116 0a116 58 0 0 0 232 0" stroke="var(--pena)" stroke-width="13"/>
-              <path d="M-116 0a116 58 0 0 0 232 0" stroke="var(--meia)" stroke-width="10"/>
-              <path d="M-116 0a116 58 0 0 0 232 0" stroke="currentColor" stroke-dasharray="3 4"/>
-              <use href="#ato" x="-116"/><use href="#ato" x="116"/>
-              <use href="#ato" x="-82" y="41"/><use href="#ato" x="82" y="41"/>
-              <use href="#ato" y="58"/>
-              <ellipse rx="64" ry="32" stroke-dasharray="4 5" stroke="currentColor"/>
-              <path d="M-58 0v-125M58 0v-125M0 31v-126" stroke="currentColor" stroke-dasharray="3 4"/>
-              <g transform="translate(0 -76)">
-                <path d="M-71 -63a71 35.5 0 0 0 142 0v22a71 35.5 0 0 1 -142 0Z" fill="currentColor"/>
-                <path d="M-71 -51a71 35.5 0 0 0 142 0v10a71 35.5 0 0 1 -142 0Z" fill="var(--meia)"/>
-                <ellipse cy="-63" rx="71" ry="35.5" fill="var(--giz)"/>
-                <ellipse cy="-63" rx="61" ry="30.5" stroke-dasharray="1.5 5" stroke-width="5"/>
-                <ellipse cy="-63" rx="51" ry="25.5" fill="currentColor"/>
-                <path d="M-26 -62l19 10 34 -22" stroke="var(--giz)" stroke-width="8"/>
-              </g>
-            </g>
-          </g>
-        </defs>
-    </svg>
-    <figure class="atlas-hero" id="atlas-hero">
-      <svg class="atlas-svg" viewBox="0 0 600 560" role="img" aria-label="Atlas das 78 soluções do mapa, agrupadas em quatro constelações por público" focusable="false"><g class="const" data-publico="orgao" data-prof="0.7"><g class="c-par"><g class="c-res" data-cx="178" data-cy="168"><g class="c-rot" data-cx="178" data-cy="168"><circle class="anel" cx="178" cy="168" r="133.6"/><g class="ligas"><line class="liga liga-forte" x1="181" y1="156.7" x2="190.3" y2="192.9"/><line class="liga liga-forte" x1="181" y1="156.7" x2="148.9" y2="158.3"/><line class="liga liga-forte" x1="181" y1="156.7" x2="214.1" y2="156"/><line class="liga liga-forte" x1="190.3" y1="192.9" x2="157.4" y2="208.3"/><line class="liga liga-forte" x1="181" y1="156.7" x2="165.1" y2="126.2"/><line class="liga liga-forte" x1="190.3" y1="192.9" x2="223.3" y2="191.8"/><line class="liga liga-forte" x1="148.9" y1="158.3" x2="119.3" y2="177.8"/><line class="liga" x1="214.1" y1="156" x2="215.6" y2="124"/><line class="liga" x1="190.3" y1="192.9" x2="188" y2="229.7"/><line class="liga" x1="165.1" y1="126.2" x2="125.1" y2="126"/><line class="liga" x1="223.3" y1="191.8" x2="247.8" y2="166.5"/><line class="liga" x1="157.4" y1="208.3" x2="125.8" y2="214.6"/><line class="liga" x1="165.1" y1="126.2" x2="186" y2="96.4"/><line class="liga" x1="223.3" y1="191.8" x2="230.3" y2="225.8"/><line class="liga" x1="119.3" y1="177.8" x2="92.9" y2="153.2"/><line class="liga" x1="215.6" y1="124" x2="250.3" y2="121.8"/><line class="liga" x1="188" y1="229.7" x2="159.6" y2="246"/><line class="liga" x1="125.1" y1="126" x2="133" y2="97.3"/><line class="liga" x1="247.8" y1="166.5" x2="267.7" y2="196.5"/><line class="liga" x1="119.3" y1="177.8" x2="88.1" y2="200.3"/><line class="liga" x1="186" y1="96.4" x2="216.9" y2="85.6"/><line class="liga" x1="188" y1="229.7" x2="209.4" y2="252.6"/><line class="liga" x1="92.9" y1="153.2" x2="90.3" y2="123.6"/><line class="liga" x1="247.8" y1="166.5" x2="276.4" y2="146"/><line class="liga" x1="125.8" y1="214.6" x2="121.7" y2="247.3"/><line class="liga" x1="186" y1="96.4" x2="162.5" y2="70.9"/><line class="liga" x1="230.3" y1="225.8" x2="262.8" y2="234.2"/><line class="liga" x1="88.1" y1="200.3" x2="66.6" y2="174.8"/><line class="liga" x1="250.3" y1="121.8" x2="257.3" y2="93.8"/></g><g class="pontos"><circle class="pt pt-piloto pt-forte" data-i="4" cx="181" cy="156.7" r="5.4"/><circle class="pt pt-piloto pt-forte" data-i="11" cx="190.3" cy="192.9" r="5.4"/><circle class="pt pt-piloto pt-forte" data-i="14" cx="148.9" cy="158.3" r="5.4"/><circle class="pt pt-piloto pt-forte" data-i="15" cx="214.1" cy="156" r="5.4"/><circle class="pt pt-piloto pt-forte" data-i="16" cx="157.4" cy="208.3" r="5.4"/><circle class="pt pt-teste pt-forte" data-i="12" cx="165.1" cy="126.2" r="5.4"/><circle class="pt pt-dev pt-forte" data-i="13" cx="223.3" cy="191.8" r="5.4"/><circle class="pt pt-dev pt-forte" data-i="17" cx="119.3" cy="177.8" r="5.4"/><circle class="pt pt-hibrida pt-tenue" data-i="36" cx="215.6" cy="124" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="37" cx="188" cy="229.7" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="38" cx="125.1" cy="126" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="39" cx="247.8" cy="166.5" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="40" cx="125.8" cy="214.6" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="41" cx="186" cy="96.4" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="21" cx="230.3" cy="225.8" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="22" cx="92.9" cy="153.2" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="23" cx="250.3" cy="121.8" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="24" cx="159.6" cy="246" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="25" cx="133" cy="97.3" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="26" cx="267.7" cy="196.5" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="27" cx="88.1" cy="200.3" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="52" cx="216.9" cy="85.6" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="53" cx="209.4" cy="252.6" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="65" cx="90.3" cy="123.6" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="66" cx="276.4" cy="146" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="67" cx="121.7" cy="247.3" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="68" cx="162.5" cy="70.9" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="69" cx="262.8" cy="234.2" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="70" cx="66.6" cy="174.8" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="71" cx="257.3" cy="93.8" r="3.4"/></g></g></g><text class="rotulo-const" x="178" y="315.6" text-anchor="middle">Órgão público, 30</text></g></g><g class="const" data-publico="licitante" data-prof="1.1"><g class="c-par"><g class="c-res" data-cx="448" data-cy="140"><g class="c-rot" data-cx="448" data-cy="140"><circle class="anel" cx="448" cy="140" r="100.2"/><g class="ligas"><line class="liga liga-forte" x1="431" y1="142.9" x2="460.1" y2="114.6"/><line class="liga liga-forte" x1="431" y1="142.9" x2="459.7" y2="168.4"/><line class="liga liga-forte" x1="431" y1="142.9" x2="412.6" y2="121.5"/><line class="liga liga-forte" x1="460.1" y1="114.6" x2="493.9" y2="130"/><line class="liga liga-forte" x1="431" y1="142.9" x2="422.6" y2="178.7"/><line class="liga liga-forte" x1="460.1" y1="114.6" x2="439.3" y2="91.5"/><line class="liga liga-forte" x1="459.7" y1="168.4" x2="493.7" y2="173.5"/><line class="liga liga-forte" x1="412.6" y1="121.5" x2="386.7" y2="144.7"/><line class="liga liga-forte" x1="460.1" y1="114.6" x2="489.2" y2="95.5"/><line class="liga" x1="459.7" y1="168.4" x2="450" y2="203.2"/><line class="liga" x1="412.6" y1="121.5" x2="400.1" y2="93"/><line class="liga" x1="493.9" y1="130" x2="518.7" y2="149.7"/><line class="liga" x1="422.6" y1="178.7" x2="387.5" y2="181.2"/><line class="liga" x1="439.3" y1="91.5" x2="461.8" y2="70.4"/><line class="liga" x1="493.7" y1="173.5" x2="489.8" y2="206.1"/></g><g class="pontos"><circle class="pt pt-ar pt-forte" data-i="0" cx="431" cy="142.9" r="5.4"/><circle class="pt pt-ar pt-forte" data-i="1" cx="460.1" cy="114.6" r="5.4"/><circle class="pt pt-ar pt-forte" data-i="2" cx="459.7" cy="168.4" r="5.4"/><circle class="pt pt-ar pt-forte" data-i="3" cx="412.6" cy="121.5" r="5.4"/><circle class="pt pt-ar pt-forte" data-i="5" cx="493.9" cy="130" r="5.4"/><circle class="pt pt-ar pt-forte" data-i="6" cx="422.6" cy="178.7" r="5.4"/><circle class="pt pt-ar pt-forte" data-i="7" cx="439.3" cy="91.5" r="5.4"/><circle class="pt pt-ar pt-forte" data-i="8" cx="493.7" cy="173.5" r="5.4"/><circle class="pt pt-ar pt-forte" data-i="9" cx="386.7" cy="144.7" r="5.4"/><circle class="pt pt-ar pt-forte" data-i="10" cx="489.2" cy="95.5" r="5.4"/><circle class="pt pt-mapa pt-tenue" data-i="28" cx="450" cy="203.2" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="72" cx="400.1" cy="93" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="73" cx="518.7" cy="149.7" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="74" cx="387.5" cy="181.2" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="75" cx="461.8" cy="70.4" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="76" cx="489.8" cy="206.1" r="3.4"/></g></g></g><text class="rotulo-const" x="448" y="254.2" text-anchor="middle">Quem vende ao governo, 16</text></g></g><g class="const" data-publico="juridico" data-prof="1.5"><g class="c-par"><g class="c-res" data-cx="104" data-cy="424"><g class="c-rot" data-cx="104" data-cy="424"><circle class="anel" cx="104" cy="424" r="58.3"/><g class="ligas"><line class="liga liga-forte" x1="105" y1="441.8" x2="90.6" y2="403.8"/><line class="liga liga-forte" x1="105" y1="441.8" x2="139.5" y2="431.4"/></g><g class="pontos"><circle class="pt pt-dev pt-forte" data-i="18" cx="105" cy="441.8" r="5.4"/><circle class="pt pt-dev pt-forte" data-i="19" cx="90.6" cy="403.8" r="5.4"/><circle class="pt pt-dev pt-forte" data-i="20" cx="139.5" cy="431.4" r="5.4"/></g></g></g><text class="rotulo-const" x="104" y="496.3" text-anchor="middle">Jurídico, 3</text></g></g><g class="const" data-publico="empresa" data-prof="0.9"><g class="c-par"><g class="c-res" data-cx="398" data-cy="402"><g class="c-rot" data-cx="398" data-cy="402"><circle class="anel" cx="398" cy="402" r="131.3"/><g class="ligas"><line class="liga" x1="411.2" y1="409" x2="368.5" y2="402.6"/><line class="liga" x1="411.2" y1="409" x2="422.4" y2="380.3"/><line class="liga" x1="411.2" y1="409" x2="397.7" y2="441.7"/><line class="liga" x1="368.5" y1="402.6" x2="371.4" y2="367.9"/><line class="liga" x1="411.2" y1="409" x2="444.3" y2="412.2"/><line class="liga" x1="368.5" y1="402.6" x2="352.7" y2="430.7"/><line class="liga" x1="422.4" y1="380.3" x2="415" y2="352"/><line class="liga" x1="397.7" y1="441.7" x2="430.6" y2="452.6"/><line class="liga" x1="371.4" y1="367.9" x2="336.2" y2="382.1"/><line class="liga" x1="444.3" y1="412.2" x2="460.6" y2="379.3"/><line class="liga" x1="352.7" y1="430.7" x2="367.8" y2="464.9"/><line class="liga" x1="371.4" y1="367.9" x2="377" y2="337"/><line class="liga" x1="444.3" y1="412.2" x2="469.1" y2="434.6"/><line class="liga" x1="352.7" y1="430.7" x2="317.6" y2="421.8"/><line class="liga" x1="415" y1="352" x2="441.7" y2="340.4"/><line class="liga" x1="430.6" y1="452.6" x2="410" y2="476.4"/><line class="liga" x1="336.2" y1="382.1" x2="329.7" y2="352.2"/><line class="liga" x1="460.6" y1="379.3" x2="487.4" y2="393.2"/><line class="liga" x1="367.8" y1="464.9" x2="333.1" y2="463.1"/><line class="liga" x1="377" y1="337" x2="400.5" y2="312.2"/><line class="liga" x1="430.6" y1="452.6" x2="459.7" y2="471.1"/><line class="liga" x1="317.6" y1="421.8" x2="295.8" y2="391.2"/><line class="liga" x1="460.6" y1="379.3" x2="483.1" y2="347.5"/><line class="liga" x1="367.8" y1="464.9" x2="376.2" y2="498.8"/><line class="liga" x1="329.7" y1="352.2" x2="341.8" y2="319.4"/><line class="liga" x1="469.1" y1="434.6" x2="502.8" y2="427.9"/><line class="liga" x1="317.6" y1="421.8" x2="299.7" y2="449.7"/><line class="liga" x1="441.7" y1="340.4" x2="441" y2="303.5"/></g><g class="pontos"><circle class="pt pt-hibrida pt-tenue" data-i="42" cx="411.2" cy="409" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="43" cx="368.5" cy="402.6" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="44" cx="422.4" cy="380.3" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="45" cx="397.7" cy="441.7" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="46" cx="371.4" cy="367.9" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="47" cx="444.3" cy="412.2" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="48" cx="352.7" cy="430.7" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="49" cx="415" cy="352" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="50" cx="430.6" cy="452.6" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="51" cx="336.2" cy="382.1" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="60" cx="460.6" cy="379.3" r="3.4"/><circle class="pt pt-hibrida pt-tenue" data-i="61" cx="367.8" cy="464.9" r="3.4"/><circle class="pt pt-regulada pt-tenue" data-i="62" cx="377" cy="337" r="3.4"/><circle class="pt pt-regulada pt-tenue" data-i="63" cx="469.1" cy="434.6" r="3.4"/><circle class="pt pt-regulada pt-tenue" data-i="64" cx="317.6" cy="421.8" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="29" cx="441.7" cy="340.4" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="30" cx="410" cy="476.4" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="31" cx="329.7" cy="352.2" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="32" cx="487.4" cy="393.2" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="33" cx="333.1" cy="463.1" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="34" cx="400.5" cy="312.2" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="35" cx="459.7" cy="471.1" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="54" cx="295.8" cy="391.2" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="55" cx="483.1" cy="347.5" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="56" cx="376.2" cy="498.8" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="57" cx="341.8" cy="319.4" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="58" cx="502.8" cy="427.9" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="59" cx="299.7" cy="449.7" r="3.4"/><circle class="pt pt-mapa pt-tenue" data-i="77" cx="441" cy="303.5" r="3.4"/></g></g></g><text class="rotulo-const" x="398" y="547.3" text-anchor="middle">Empresas privadas, 29</text></g></g></svg>
-      <figcaption class="atlas-nota">Cada ponto é uma solução do mapa. Os pontos mais fortes já têm código.</figcaption>
-    </figure>
-    <ul class="prova" aria-label="O mapa em números">
-      <li><strong data-prova="total">78</strong><span>soluções no mapa</span></li>
-      <li><strong data-prova="codigo">21</strong><span>já com código</span></li>
-      <li><strong data-prova="frentes">4</strong><span>frentes: órgão público, licitante, jurídico e empresa</span></li>
-    </ul>
-    <div class="balcao" aria-label="Exemplo ilustrativo das duas plataformas, com dados fictícios">
-      <div class="balcao-cartao balcao-licitante revela">
-        <p class="balcao-rotulo"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 10a7 7 0 0 1 14 0q0 5 2 7H3q2-2 2-7M10 20a2 2 0 0 0 4 0"/></svg>LS Licitante, alerta do dia</p>
-        <p class="balcao-objeto">Aquisição de material de limpeza para unidades escolares</p>
-        <dl class="balcao-dados">
+<section class="corrente noite" id="prova" data-integro="confere" data-alterado="alterado" data-solto="elo rompido" data-tudo-certo="Cadeia íntegra. Os quatro registros conferem." data-rompeu="O registro {n} foi alterado. A cadeia denuncia {q} registros que não conferem mais.">
+  <div class="int">
+    <div class="corrente-topo surge">
+      <h2>Tente apagar o rastro</h2>
+      <p>Quatro registros de um contrato fictício, presos um ao outro por um código calculado agora, no seu navegador. Mude qualquer valor e veja o que acontece com os seguintes. É o mesmo princípio da trilha de auditoria das plataformas.</p>
+    </div>
+    <ol class="elos" role="list">
+      <li class="elo" data-situacao="integro">
+        <p class="elo-topo"><span class="elo-ato">Medição nº 4 registrada</span><span class="elo-selo">confere</span></p>
+        <p class="elo-autor">Fiscal do contrato, 12/01, 09h14</p>
+        <label class="elo-valor">Valor em R$<input type="text" inputmode="decimal" maxlength="16" autocomplete="off" spellcheck="false" value="182.400,00" disabled></label>
+        <p class="elo-hash">código anterior<code class="elo-anterior"></code></p>
+        <p class="elo-hash">código deste registro<code class="elo-codigo"></code></p>
+      </li>
+      <li class="elo" data-situacao="integro">
+        <p class="elo-topo"><span class="elo-ato">Glosa aplicada</span><span class="elo-selo">confere</span></p>
+        <p class="elo-autor">Fiscal do contrato, 12/01, 09h31</p>
+        <label class="elo-valor">Valor em R$<input type="text" inputmode="decimal" maxlength="16" autocomplete="off" spellcheck="false" value="6.120,00" disabled></label>
+        <p class="elo-hash">código anterior<code class="elo-anterior"></code></p>
+        <p class="elo-hash">código deste registro<code class="elo-codigo"></code></p>
+      </li>
+      <li class="elo" data-situacao="integro">
+        <p class="elo-topo"><span class="elo-ato">Pagamento autorizado</span><span class="elo-selo">confere</span></p>
+        <p class="elo-autor">Gestora do contrato, 13/01, 14h05</p>
+        <label class="elo-valor">Valor em R$<input type="text" inputmode="decimal" maxlength="16" autocomplete="off" spellcheck="false" value="176.280,00" disabled></label>
+        <p class="elo-hash">código anterior<code class="elo-anterior"></code></p>
+        <p class="elo-hash">código deste registro<code class="elo-codigo"></code></p>
+      </li>
+      <li class="elo" data-situacao="integro">
+        <p class="elo-topo"><span class="elo-ato">Processo conferido</span><span class="elo-selo">confere</span></p>
+        <p class="elo-autor">Controle interno, 15/01, 10h22</p>
+        <label class="elo-valor">Valor em R$<input type="text" inputmode="decimal" maxlength="16" autocomplete="off" spellcheck="false" value="176.280,00" disabled></label>
+        <p class="elo-hash">código anterior<code class="elo-anterior"></code></p>
+        <p class="elo-hash">código deste registro<code class="elo-codigo"></code></p>
+      </li>
+    </ol>
+    <div class="corrente-pe">
+      <p class="corrente-estado" role="status">Cadeia íntegra. Os quatro registros conferem.</p>
+      <div class="corrente-botoes">
+        <button class="botao botao-cheio corrente-forcar" type="button" data-valor="120,00">Reduzir a glosa para R$ 120,00</button>
+        <button class="botao botao-linha corrente-voltar" type="button" hidden>Restaurar os valores</button>
+      </div>
+    </div>
+    <p class="nota">Órgão, pessoas, datas e valores são fictícios. Nada do que você digita sai do seu aparelho.</p>
+  </div>
+</section>
+
+<section class="placar" aria-label="O que já existe em números">
+  <div class="int">
+    <ul role="list"><li class="surge"><strong>100</strong><span>dores de órgãos públicos e grandes empresas mapeadas e avaliadas</span></li><li class="surge"><strong>54</strong><span>delas com solução em software considerada viável</span></li><li class="surge"><strong>78</strong><span>soluções no mapa, em quatro frentes</span></li><li class="surge"><strong>21</strong><span>já com código</span></li></ul>
+    <p class="nota">Fonte das duas primeiras: análise interna da LS AGI Brasil, novembro de 2026.</p>
+  </div>
+</section>
+
+<section class="produtos" id="produtos">
+  <div class="int abre-secao surge" id="suites">
+    <h2>Em operação: as duas plataformas que já existem em código</h2>
+    <p>A contratação pública tem dois lados, com rotinas, regras de compra e riscos diferentes. Por isso cada lado tem sua plataforma, com acesso, banco de dados e contratação próprios. São as primeiras construídas sobre a base comum.</p>
+  </div>
+  <div class="plats">
+    <article class="plat plat-licitante noite" aria-labelledby="t-licitante">
+      <div class="int">
+        <div class="plat-topo">
+          <div>
+            <p class="plat-publico">Para empresas que vendem ao governo</p>
+            <h3 id="t-licitante">LS Licitante</h3>
+            <p class="plat-resumo">A plataforma da empresa que disputa licitações, fase por fase da Lei 14.133: encontra a licitação, lê o edital, monta a proposta, organiza a habilitação, prepara as peças e cobra os prazos.</p>
+          </div>
+          <div class="aviso" data-rola>
+          <p class="balcao-rotulo"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 10a7 7 0 0 1 14 0q0 5 2 7H3q2-2 2-7M10 20a2 2 0 0 0 4 0"/></svg>LS Licitante, alerta do dia</p>
+          <p class="balcao-objeto">Aquisição de material de limpeza para unidades escolares</p>
+          <dl class="balcao-dados">
           <div><dt>Órgão</dt><dd>Prefeitura de Município Exemplo</dd></div>
           <div><dt>Propostas até</dt><dd class="prazo">em 11 dias úteis</dd></div>
           <div><dt>Aderência ao seu ramo</dt><dd>alta</dd></div>
-        </dl>
-        <p class="balcao-aviso">Certidão municipal vence antes da sessão. Renove até 14/01.</p>
-      </div>
-      <div class="balcao-cartao balcao-orgao revela">
-        <p class="balcao-rotulo"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 20V4m0 16h18M8 16v-5m5 5V6m5 10v-3"/></svg>CicloGov, medição nº 4</p>
-        <div class="medicao">
-          <div><span>Medido</span><strong>R$ 182.400,00</strong></div>
-          <div><span>Glosa</span><strong class="glosa">R$ 6.120,00</strong></div>
-          <div><span>A pagar</span><strong>R$ 176.280,00</strong></div>
+          </dl>
+          <p class="balcao-aviso">Certidão municipal vence antes da sessão. Renove até 14/01.</p>
+          <p class="nota">Exemplo ilustrativo. Órgão, valores e datas são fictícios.</p>
+          </div>
         </div>
-        <p class="trilha">Aprovada pela fiscal do contrato. Registro encadeado na trilha de auditoria.</p>
+        <div class="plat-listas">
+          <div>
+            <p class="selo selo-ar">em produção, acesso por convite</p>
+            <ul class="feitos" role="list">
+          <li>Busca de licitações do PNCP com filtros e recomendações por ramo da empresa</li>
+          <li>Alertas, calendário, funil de acompanhamento e radar de prazos</li>
+          <li>Proposta: preço por item, faixa de preços homologados, alertas de exequibilidade e de preço acima do estimado, planilhas de custos e proposta comercial em Word</li>
+          <li>Auditoria de edital pela Lei 14.133, a partir do PDF publicado, de arquivo enviado ou de texto colado</li>
+          <li>Checklist de habilitação: documentos pedidos no edital conferidos com o cofre da empresa na data da sessão</li>
+          <li>Esclarecimento, impugnação, recurso e contrarrazões com prazo calculado, além de reequilíbrio e defesa em processo de sanção, para revisão de quem assina</li>
+          <li>Análise de concorrente pelo CNPJ, com dados públicos</li>
+          <li>Certidões, documentos, declarações e contratos em um só lugar</li>
+            </ul>
+          </div>
+          <div>
+            <p class="selo selo-dev">ainda não</p>
+            <ul class="feitos faltam" role="list">
+          <li>Outros portais de compras além do PNCP</li>
+          <li>Envio real de lances: o robô faz só simulação e ensaio da disputa</li>
+          <li>Envio da proposta ao portal: o documento sai em Word e a empresa registra no portal</li>
+          <li>Cadastro aberto ao público</li>
+            </ul>
+          </div>
+        </div>
+        <p class="plat-links"><a href="produtos/ls-licitante.html">Página do LS Licitante: o que faz, limites e acesso</a> <a href="produtos/demonstracoes.html">Veja os módulos por dentro</a></p>
       </div>
-      <p class="ficticio-nota">Exemplo ilustrativo. Órgão, valores e datas são fictícios.</p>
-    </div>
+    </article>
+    <article class="plat plat-orgao noite" aria-labelledby="t-ciclogov">
+      <div class="int">
+        <div class="plat-topo">
+          <div>
+            <p class="plat-publico">Para prefeituras, câmaras, autarquias e consórcios</p>
+            <h3 id="t-ciclogov">CicloGov</h3>
+            <p class="plat-resumo">O ciclo da contratação do órgão em um só lugar, do plano anual à prestação de contas, com cada ato registrado de forma que o controle interno e o Tribunal de Contas possam conferir depois.</p>
+            <p class="selo selo-piloto">pronto para piloto</p>
+          </div>
+          <figure class="monitor" data-rola>
+            <img src="assets/img/ciclogov-contratos.webp" width="1800" height="1000" loading="lazy" decoding="async" alt="Tela inicial do módulo de contratos, com contratos vigentes, valor sob fiscalização, medições aguardando decisão e gráfico de valor medido por mês.">
+            <figcaption class="nota">Tela real do módulo de contratos, que nasceu como Fiscalize e hoje faz parte do CicloGov. Órgão, pessoas e valores são fictícios.</figcaption>
+          </figure>
+        </div>
+        <ol class="etapas" role="list" aria-label="Do plano anual à resposta ao Tribunal de Contas">
+          <li><h4>Planejar</h4><p>Plano de contratações anual com matriz de risco e importação do plano publicado no PNCP</p></li><li><h4>Preparar</h4><p>Demanda, pesquisa de preços, estudo técnico preliminar, termo de referência e edital, como minuta</p></li><li><h4>Fiscalizar</h4><p>Contratos, medições, glosas, recebimentos, ocorrências e evidências</p></li><li><h4>Provar</h4><p>Trilha de auditoria encadeada e dossiê do contrato em PDF</p></li><li><h4>Responder</h4><p>Determinações do TCU, do TCE e da CGU acompanhadas com prazo, responsável e evidência</p></li>
+        </ol>
+        <p class="plat-links"><a href="produtos/ciclogov.html">Página do CicloGov: o que faz, limites e acesso</a></p>
+      </div>
+    </article>
   </div>
-</section>
-
-
-<section class="numeros" aria-label="A LS AGI Brasil em números">
-  <div class="int numeros-grade">
-    <div class="numero revela"><strong>100</strong><span>dores de órgãos públicos e grandes empresas mapeadas e avaliadas</span></div>
-    <div class="numero revela"><strong>54</strong><span>delas com solução em software considerada viável</span></div>
-    <div class="numero revela"><strong>2</strong><span>plataformas já em código: CicloGov e LS Licitante</span></div>
-    <div class="numero revela"><strong>4</strong><span>páginas de apresentação públicas, com o código dos produtos privado</span></div>
-  </div>
-  <p class="int numeros-fonte"><span>Fonte das duas primeiras: análise interna da LS AGI Brasil, novembro de 2026.</span></p>
-</section>
-
-<section class="secao problema">
-  <div class="int problema-grade">
-    <div>
-      <h2>Muita obrigação, pouca ferramenta. Começamos onde a dor é maior.</h2>
-    </div>
-    <div class="problema-texto">
-      <p>Com a Lei 14.133/2021, União, estados e os 5.570 municípios brasileiros passaram a seguir o mesmo rito: planejar, pesquisar preços, licitar, fiscalizar e registrar tudo no Portal Nacional de Contratações Públicas. São mais documentos e mais controles, e muitos setores de compras trabalham com equipe pequena, planilhas soltas e pastas físicas.</p>
-      <p>Do outro lado do balcão, a empresa que vende ao governo precisa acompanhar editais espalhados por milhares de órgãos, manter certidões em dia e responder a prazos curtos. Quem não tem equipe dedicada perde a licitação antes de começar.</p>
-      <p>O mesmo padrão aparece em controle interno, prestação de contas, jurídico, compliance e gestão de terceiros nas empresas: regra complexa, dado espalhado e pouca prova do que foi feito. Os dados para resolver boa parte disso já são públicos. Falta transformá-los em rotina de trabalho.</p>
-      <p class="problema-dados">Alguns números conferidos na fonte. O Tribunal de Contas da União contou 11.469 obras com recursos federais paralisadas, de 22.621 mapeadas, em julho de 2025 (<a href="https://portal.tcu.gov.br/imprensa/noticias/metade-das-obras-financiadas-com-recursos-federais-estao-paradas" rel="noopener">TCU</a>). No acompanhamento da Lei 14.133, o mesmo tribunal achou inconsistência ou falha em 86,4% dos registros de contratações do PNCP examinados (<a href="https://portal.tcu.gov.br/imprensa/noticias/aplicacao-da-nova-lei-de-licitacoes-pela-administracao-publica-apresenta-falhas" rel="noopener">Acórdão 53/2025, Plenário</a>). Nas empresas, 9,4 milhões de CNPJs estavam inadimplentes em setembro de 2026, 8,9 milhões deles micro e pequenas, com R$ 247,8 bilhões em dívidas negativadas (<a href="https://www.serasaexperian.com.br/sala-de-imprensa/indicadores/novo-recorde-inadimplencia-das-empresas-chegou-a-94-milhoes-em-setembro-revela-serasa-experian/" rel="noopener">Serasa Experian</a>), e 47% das 511 pequenas e médias empresas ouvidas pela Serasa em 2026 apontam a má gestão financeira como principal motivo de fechamento de empresas (<a href="https://www.serasaexperian.com.br/sala-de-imprensa/pmes/47-das-pmes-acreditam-que-ma-gestao-financeira-e-o-principal-motivo-para-fechamento-de-empresas-percentual-superior-ao-da-falta-de-credito-e-carga-tributaria-aponta-pesquisa-da-serasa-experian/" rel="noopener">Serasa Experian</a>).</p>
-    </div>
-  </div>
-</section>
-
-
-<section class="secao plataforma" id="plataforma">
-  <div class="int">
-    <h2 class="titulo-secao">Uma base comum, várias soluções em cima dela</h2>
-    <p class="intro-secao">Cada nova solução não começa do zero. Todas usam a mesma base: conexão com fontes oficiais, motor de regras amarrado ao texto da lei, trilha de auditoria e separação de dados por cliente. É isso que permite crescer em número de soluções sem perder qualidade.</p>
-    <div class="camadas" role="list">
-      <div class="camada camada-clientes revela" role="listitem">
-        <span class="camada-nome">Quem usa</span>
-        <div class="camada-itens"><span>Prefeituras e câmaras</span><span>Controle interno</span><span>Empresas que vendem ao governo</span><span>Jurídico e compliance</span><span>Empresas privadas</span></div>
-      </div>
-      <div class="camada camada-suites revela" role="listitem">
-        <span class="camada-nome">Plataformas e soluções</span>
-        <div class="camada-itens"><span class="forte">CicloGov</span><span class="forte">LS Licitante</span><span>Jurídico</span><span>Compliance e terceiros</span><span>Novas soluções do mapa</span></div>
-      </div>
-      <div class="camada camada-base revela" role="listitem">
-        <span class="camada-nome">Base comum</span>
-        <div class="camada-itens"><span>Motor de regras com artigo de lei</span><span>Trilha de auditoria encadeada</span><span>Isolamento por cliente</span><span>IA com revisão humana</span></div>
-      </div>
-      <div class="camada camada-fontes revela" role="listitem">
-        <span class="camada-nome">Fontes oficiais</span>
-        <div class="camada-itens"><span>PNCP</span><span>Compras.gov.br dados abertos</span><span>Portal da Transparência</span><span>DataJud</span><span>Legislação no Planalto</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="secao produtos" id="produtos">
-  <div class="int">
-    <h2 class="titulo-secao">Produtos que já funcionam</h2>
-    <p class="intro-secao">Cinco produtos têm código rodando hoje, cada um com uma função e um público. Cada página diz o que o produto faz, o que ainda não faz, o estágio em que está e como ter acesso.</p>
-    <ul class="balcao-duplo balcao-produtos" role="list">
-      <li class="balcao-lado lado-licitante">
-        <svg class="gravura" viewBox="-157 -275 314 345" fill="none" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#propostas"/></svg>
-        <h3 class="prod-nome"><a href="produtos/ls-licitante.html">LS Licitante</a></h3>
-        <p class="prod-desc">A plataforma da empresa licitante, da licitação encontrada à proposta pronta: busca no PNCP, auditoria de edital, proposta com preço por item, habilitação, peças e prazos.<small>Só para empresas que vendem ao governo</small></p>
-        <span class="selo selo-ar">em produção, por convite</span>
-      </li>
-      <li class="balcao-divisoria" role="presentation" aria-hidden="true"></li>
-      <li class="balcao-lado lado-orgao">
-        <svg class="gravura" viewBox="-157 -275 314 345" fill="none" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#atos"/></svg>
-        <h3 class="prod-nome"><a href="produtos/ciclogov.html">CicloGov</a></h3>
-        <p class="prod-desc">A plataforma do órgão para o ciclo da contratação: plano anual, minutas da fase preparatória, contrato, fiscalização e resposta ao controle, com trilha de auditoria.<small>Só para órgãos públicos</small></p>
-        <span class="selo selo-piloto">pronto para piloto</span>
-      </li>
-    </ul>
-    <ul class="prods prods-apoio" role="list">
+  <div class="int apoio">
+    <h3>E mais três produtos com código rodando</h3>
+    <ul class="prods" role="list">
       <li class="prod"><h3 class="prod-nome"><a href="produtos/banco-de-precos.html">Banco de Preços LS</a></h3><p class="prod-desc">Pesquisa de preços para estimar o valor da contratação, com dados do PNCP e do Compras.gov.br, mediana e descarte de valores discrepantes.<small>Para o setor de compras do órgão</small></p><span class="selo selo-teste">demonstração por convite</span></li>
       <li class="prod"><h3 class="prod-nome"><a href="produtos/licitacao-14133.html">licitacao-14133</a></h3><p class="prod-desc">Ferramenta de linha de comando que gera minutas da fase preparatória (ETP, TR e outras) a partir de dados estruturados e faz análise crítica dos documentos.<small>Para quem redige o processo no órgão</small></p><span class="selo selo-teste">demonstração por convite</span></li>
       <li class="prod"><h3 class="prod-nome"><a href="produtos/jurisbusca.html">JurisBusca</a></h3><p class="prod-desc">Pesquisa de jurisprudência com leitura do acórdão por seções e consulta ao DataJud.<small>Para advocacia e procuradorias</small></p><span class="selo selo-dev">em desenvolvimento, base de demonstração</span></li>
     </ul>
-    <p class="prods-nota">"Em produção" quer dizer sistema no ar com usuários convidados. O código de todos os produtos é privado; o que fica público no GitHub são só as páginas de apresentação.</p>
+    <p class="nota">"Em produção" quer dizer sistema no ar com usuários convidados. O código de todos os produtos é privado; o que fica público no GitHub são só as páginas de apresentação.</p>
   </div>
 </section>
 
-<section class="secao suites" id="suites">
-  <div class="int">
-    <h2 class="titulo-secao">Em operação: as duas plataformas que já existem em código</h2>
-    <p class="intro-secao">A contratação pública tem dois lados, com rotinas, regras de compra e riscos diferentes. Por isso cada lado tem sua plataforma, com acesso, banco de dados e contratação próprios. São as primeiras construídas sobre a base comum.</p>
-
-    <div class="balcao-duplo balcao-suites">
-      <article class="suite suite-orgao balcao-lado lado-orgao" aria-labelledby="t-ciclogov">
-        <div class="suite-cabeca">
-          <p class="suite-publico">Para prefeituras, câmaras, autarquias e consórcios</p>
-          <h3 id="t-ciclogov">CicloGov</h3>
-          <p class="suite-resumo">O ciclo da contratação do órgão em um só lugar, do plano anual à prestação de contas, com cada ato registrado de forma que o controle interno e o Tribunal de Contas possam conferir depois.</p>
-        </div>
-
-        <ol class="ciclo" aria-label="Etapas cobertas pelo CicloGov">
-          <li class="ciclo-etapa pronto"><span class="ciclo-nome">Planejar</span><span class="ciclo-desc">Plano de contratações anual com matriz de risco e importação do plano publicado no PNCP</span><span class="selo selo-pronto">pronto para piloto</span></li>
-          <li class="ciclo-etapa pronto"><span class="ciclo-nome">Preparar</span><span class="ciclo-desc">Demanda, pesquisa de preços, estudo técnico preliminar, termo de referência e edital, como minuta</span><span class="selo selo-pronto">pronto para piloto</span></li>
-          <li class="ciclo-etapa pronto"><span class="ciclo-nome">Fiscalizar</span><span class="ciclo-desc">Contratos, medições, glosas, recebimentos, ocorrências e evidências</span><span class="selo selo-pronto">pronto para piloto</span></li>
-          <li class="ciclo-etapa pronto"><span class="ciclo-nome">Provar</span><span class="ciclo-desc">Trilha de auditoria encadeada e dossiê do contrato em PDF</span><span class="selo selo-pronto">pronto para piloto</span></li>
-          <li class="ciclo-etapa pronto"><span class="ciclo-nome">Responder</span><span class="ciclo-desc">Determinações do TCU, do TCE e da CGU acompanhadas com prazo, responsável e evidência</span><span class="selo selo-pronto">pronto para piloto</span></li>
-        </ol>
-
-        <figure class="tela">
-          <img src="assets/img/ciclogov-contratos.webp" width="1800" height="1000" decoding="async" alt="Tela inicial do módulo de contratos, com contratos vigentes, valor sob fiscalização, medições aguardando decisão e gráfico de valor medido por mês.">
-          <figcaption>Tela real do módulo de contratos, que nasceu como Fiscalize e hoje faz parte do CicloGov. Órgão, pessoas e valores são fictícios.</figcaption>
-        </figure>
-        <p class="suite-mais"><a href="produtos/ciclogov.html">Página do CicloGov: o que faz, limites e acesso</a></p>
-      </article>
-
-      <article class="suite suite-licitante balcao-lado lado-licitante" aria-labelledby="t-licitante">
-        <div class="suite-cabeca">
-          <p class="suite-publico">Para empresas que vendem ao governo</p>
-          <h3 id="t-licitante">LS Licitante</h3>
-          <p class="suite-resumo">A plataforma da empresa que disputa licitações, fase por fase da Lei 14.133: encontra a licitação, lê o edital, monta a proposta, organiza a habilitação, prepara as peças e cobra os prazos.</p>
-        </div>
-
-        <div class="colunas-status">
-          <div>
-            <p class="status-titulo"><span class="selo selo-pronto">em produção, acesso por convite</span></p>
-            <ul class="lista">
-              <li>Busca de licitações do PNCP com filtros e recomendações por ramo da empresa</li>
-              <li>Alertas, calendário, funil de acompanhamento e radar de prazos</li>
-              <li>Proposta: preço por item, faixa de preços homologados, alertas de exequibilidade e de preço acima do estimado, planilhas de custos e proposta comercial em Word</li>
-              <li>Auditoria de edital pela Lei 14.133, a partir do PDF publicado, de arquivo enviado ou de texto colado</li>
-              <li>Checklist de habilitação: documentos pedidos no edital conferidos com o cofre da empresa na data da sessão</li>
-              <li>Esclarecimento, impugnação, recurso e contrarrazões com prazo calculado, além de reequilíbrio e defesa em processo de sanção, para revisão de quem assina</li>
-              <li>Análise de concorrente pelo CNPJ, com dados públicos</li>
-              <li>Certidões, documentos, declarações e contratos em um só lugar</li>
-            </ul>
-          </div>
-          <div>
-            <p class="status-titulo"><span class="selo selo-dev">ainda não</span></p>
-            <ul class="lista">
-              <li>Outros portais de compras além do PNCP</li>
-              <li>Envio real de lances: o robô faz só simulação e ensaio da disputa</li>
-              <li>Envio da proposta ao portal: o documento sai em Word e a empresa registra no portal</li>
-              <li>Cadastro aberto ao público</li>
-            </ul>
-          </div>
-        </div>
-        <p class="suite-mais"><a href="produtos/ls-licitante.html">Página do LS Licitante: o que faz, limites e acesso</a> · <a href="produtos/demonstracoes.html">Veja os módulos por dentro</a></p>
-      </article>
+<section class="base" id="plataforma">
+  <div class="int base-grade">
+    <div>
+      <h2 class="surge">Uma base comum, várias soluções em cima dela</h2>
+      <p class="surge">Cada nova solução não começa do zero. Todas usam a mesma base: conexão com fontes oficiais, motor de regras amarrado ao texto da lei, trilha de auditoria e separação de dados por cliente. É isso que permite crescer em número de soluções sem perder qualidade.</p>
+      <ol class="base-lista" role="list">
+        <li><h3>Quem usa</h3><p>Prefeituras e câmaras, Controle interno, Empresas que vendem ao governo, Jurídico e compliance, Empresas privadas</p></li>
+        <li><h3>Plataformas e soluções</h3><p>CicloGov, LS Licitante, Jurídico, Compliance e terceiros, Novas soluções do mapa</p></li>
+        <li><h3>Base comum</h3><p>Motor de regras com artigo de lei, Trilha de auditoria encadeada, Isolamento por cliente, IA com revisão humana</p></li>
+        <li><h3>Fontes oficiais</h3><p>PNCP, Compras.gov.br dados abertos, Portal da Transparência, DataJud, Legislação no Planalto</p></li>
+      </ol>
     </div>
+    <div class="pilha" data-rola aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   </div>
 </section>
 
-
-<section class="secao mapa" id="mapa">
+<section class="mapa noite" id="mapa">
   <div class="int">
-    <h2 class="titulo-secao" id="titulo-mapa">Mapa de soluções</h2>
-    <p class="intro-secao">Este é o roadmap da LS AGI Brasil, mostrado do jeito que ele está. Cada solução tem um selo: no ar, pronto para piloto, demonstração por convite, em construção, em teste ou no mapa. As que já têm página de produto levam link no nome. "No mapa" quer dizer dor estudada e solução desenhada, ainda sem código. "Híbrida" quer dizer que a solução combina software com equipamento simples ou trabalho de especialista. "Regulada" quer dizer que a atividade depende de autorização do Banco Central ou da CVM: nesses casos a LS AGI Brasil só entra com instituição autorizada como parceira e não faz recomendação de investimento por conta própria. A ordem de construção segue um critério simples: a próxima solução começa quando a anterior tiver clientes usando.</p>
-
-    <div class="atlas">
-    <div class="filtros" role="group" aria-label="Filtrar soluções por público">
-      <button type="button" class="filtro ativo" data-filtro="todos" aria-pressed="true"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>Todas</button>
-      <button type="button" class="filtro" data-filtro="orgao" aria-pressed="false"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 1-9 9M3 8V3h5M8 12l3 3 5-6"/></svg>Órgão público</button>
-      <button type="button" class="filtro" data-filtro="licitante" aria-pressed="false"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h18v13H3zM8 7V4h8v3M3 11l9 3 9-3M12 13v3"/></svg>Quem vende ao governo</button>
-      <button type="button" class="filtro" data-filtro="juridico" aria-pressed="false"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h14v18H6a2 2 0 0 1-2-2ZM4 19a2 2 0 0 1 2-2h14M9 3v9l3-2 3 2V3"/></svg>Jurídico</button>
-      <button type="button" class="filtro" data-filtro="empresa" aria-pressed="false"><svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v16H3ZM3 9h18M10 9v11M14 13h3m-3 3h3"/></svg>Empresas privadas</button>
+    <div class="abre-secao surge">
+      <h2 id="titulo-mapa">78 soluções, cada uma com o estágio real</h2>
+      <details class="selos"><summary>O que significa cada selo</summary><p>Este é o roadmap da LS AGI Brasil, mostrado do jeito que ele está. Cada solução tem um selo: no ar, pronto para piloto, demonstração por convite, em construção, em teste ou no mapa. As que já têm página de produto levam link no nome. "No mapa" quer dizer dor estudada e solução desenhada, ainda sem código. "Híbrida" quer dizer que a solução combina software com equipamento simples ou trabalho de especialista. "Regulada" quer dizer que a atividade depende de autorização do Banco Central ou da CVM: nesses casos a LS AGI Brasil só entra com instituição autorizada como parceira e não faz recomendação de investimento por conta própria. A ordem de construção segue um critério simples: a próxima solução começa quando a anterior tiver clientes usando.</p></details>
     </div>
-    <div class="painel-mapa">
-      <span class="mapa-contagem" aria-live="polite"></span>
+    <div class="mapa-grade">
+      <figure class="atlas">
+        <svg class="atlas-svg" viewBox="0 0 600 560" role="img" aria-label="Mapa das 78 soluções em quatro constelações, uma por público" focusable="false"></svg>
+        <figcaption class="nota">Cada ponto é uma solução. Os mais fortes já têm código. Toque em um deles para ir até ela.</figcaption>
+      </figure>
+      <div>
+        <div class="mapa-controles">
+          <label class="busca-mapa">Qual é a sua dor?<input type="search" placeholder="Ex.: contrato, prazo, folha" maxlength="60" autocomplete="off" spellcheck="false"></label>
+          <div class="filtros" role="group" aria-label="Filtrar soluções por público">
+      <button type="button" class="filtro" data-filtro="todos" aria-pressed="true">Todas</button>
+      <button type="button" class="filtro" data-filtro="orgao" aria-pressed="false">Órgão público</button>
+      <button type="button" class="filtro" data-filtro="licitante" aria-pressed="false">Quem vende ao governo</button>
+      <button type="button" class="filtro" data-filtro="juridico" aria-pressed="false">Jurídico</button>
+      <button type="button" class="filtro" data-filtro="empresa" aria-pressed="false">Empresas privadas</button>
     </div>
-    <ul class="sols">
+          <p class="mapa-contagem" role="status" data-texto="{t} soluções: {c} com código e {m} no mapa." data-vazio="Nenhuma solução com esse termo. Escreva para nós e conte a dor."></p>
+        </div>
+        <ul class="sols" role="list">
       <li class="sol" data-publico="licitante" data-status="ar"><span class="sol-nome"><a href="produtos/ls-licitante.html">Busca e alertas de licitações</a></span><span class="sol-desc">Editais abertos no PNCP com aderência ao ramo da empresa</span><span class="selo selo-ar">no ar</span></li>
       <li class="sol" data-publico="licitante" data-status="ar"><span class="sol-nome"><a href="produtos/demonstracoes.html#habilitacao">Checklist de habilitação</a></span><span class="sol-desc">Documentos do edital conferidos com o cofre da empresa na data da sessão</span><span class="selo selo-ar">no ar</span></li>
       <li class="sol" data-publico="licitante" data-status="ar"><span class="sol-nome">Certidões e documentos</span><span class="sol-desc">Aviso antes do vencimento que derruba a habilitação</span><span class="selo selo-ar">no ar</span></li>
@@ -430,44 +345,37 @@
       <li class="sol" data-publico="licitante" data-status="mapa"><span class="sol-nome"><a href="produtos/licitacoes-exclusivas-para-mei.html">Licitações exclusivas para MEI</a></span><span class="sol-desc">Busca das disputas reservadas ao microempreendedor individual, que passam a valer em 1º/1/2027</span><span class="selo selo-mapa">no mapa</span></li>
       <li class="sol" data-publico="empresa" data-status="mapa"><span class="sol-nome"><a href="produtos/fechamento-do-mes.html">Fechamento do mês com o contador</a></span><span class="sol-desc">XML de entrada e saída, extratos e comprovantes entregues num pacote ao escritório de contabilidade</span><span class="selo selo-mapa">no mapa</span></li>
     </ul>
+        <button class="botao botao-linha mapa-mais" type="button" aria-expanded="false" data-mais="Mostrar as 78 soluções" data-menos="Mostrar menos" hidden>Mostrar as 78 soluções</button>
+        <p class="nota">Também oferecemos, como serviço, a modernização de sistemas antigos com IA, para órgãos e empresas.</p>
+      </div>
     </div>
-    <p class="mapa-nota">Também oferecemos, como serviço, a modernização de sistemas antigos com IA, para órgãos e empresas.</p>
   </div>
 </section>
 
-<section class="secao principios" id="principios">
+<section class="metodo" id="principios">
   <div class="int">
-    <h2 class="titulo-secao">Como trabalhamos</h2>
-    <div class="principios-grade">
-      <div class="principio">
-        <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6a9 3 0 1 0 18 0 9 3 0 1 0-18 0Zm0 0v12a9 3 0 0 0 18 0V6M3 12a9 3 0 0 0 18 0"/></svg>
-        <h3>Dado oficial na entrada</h3>
-        <p>As plataformas leem fontes públicas pelas interfaces abertas: Portal Nacional de Contratações Públicas, dados abertos do Compras.gov.br e bases oficiais de legislação. Não usamos acesso não autorizado a sistemas de terceiros.</p>
+    <h2 class="surge">Como trabalhamos</h2>
+    <div class="principios">
+      <div class="surge"><h3>Dado oficial na entrada</h3><p>As plataformas leem fontes públicas pelas interfaces abertas: Portal Nacional de Contratações Públicas, dados abertos do Compras.gov.br e bases oficiais de legislação. Não usamos acesso não autorizado a sistemas de terceiros.</p></div><div class="surge"><h3>Prova na saída</h3><p>Cada ação relevante fica registrada com autor, data e um código que encadeia o registro ao anterior. Se alguém alterar o histórico, a cadeia denuncia.</p></div><div class="surge"><h3>A pessoa decide</h3><p>Onde há inteligência artificial, ela organiza e redige. Quem aprova, assina e responde é o servidor ou o licitante. O que não puder ser confirmado em fonte oficial sai marcado como "a conferir".</p></div><div class="surge"><h3>Cada cliente no seu espaço</h3><p>Os dados de um órgão ou de uma empresa ficam separados dos demais, com permissões por papel e segurança revisada antes de cada publicação.</p></div>
+    </div>
+    <div class="medidor surge">
+      <div>
+        <h3>Este site se mede na sua frente</h3>
+        <p>Segurança que não se confere é promessa. Estes números são lidos agora, no seu navegador, e valem para esta página.</p>
       </div>
-      <div class="principio">
-        <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H5V3h1Zm3 10 2 2 5-5"/></svg>
-        <h3>Prova na saída</h3>
-        <p>Cada ação relevante fica registrada com autor, data e um código que encadeia o registro ao anterior. Se alguém alterar o histórico, a cadeia denuncia.</p>
-      </div>
-      <div class="principio">
-        <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM4 21v-2a8 6 0 0 1 16 0v2"/></svg>
-        <h3>A pessoa decide</h3>
-        <p>Onde há inteligência artificial, ela organiza e redige. Quem aprova, assina e responde é o servidor ou o licitante. O que não puder ser confirmado em fonte oficial sai marcado como "a conferir".</p>
-      </div>
-      <div class="principio">
-        <svg class="icone" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 10h16v11H4ZM7 10V7a5 5 0 0 1 10 0v3m-5 4v3"/></svg>
-        <h3>Cada cliente no seu espaço</h3>
-        <p>Os dados de um órgão ou de uma empresa ficam separados dos demais, com permissões por papel e segurança revisada antes de cada publicação.</p>
-      </div>
+      <dl>
+        <div><dt>cookies visíveis nesta página</dt><dd data-mede="cookies">...</dd></div><div><dt>arquivos vindos de outros domínios</dt><dd data-mede="terceiros">...</dd></div><div><dt>formulários que coletam dados</dt><dd data-mede="formularios">...</dd></div><div><dt>arquivos carregados, todos deste endereço</dt><dd data-mede="arquivos">...</dd></div>
+      </dl>
+      <p class="nota">Só a escolha entre modo claro e escuro fica guardada, no seu aparelho. A hospedagem é do GitHub Pages, que pode registrar acessos por conta própria.</p>
     </div>
   </div>
 </section>
 
-<section class="secao estagio" id="estagio">
+<section class="estagio" id="estagio">
   <div class="int estagio-grade">
-    <div>
+    <div class="estagio-titulo surge">
       <h2>Onde estamos, sem enfeite</h2>
-      <p class="intro-secao">A LS AGI Brasil é uma empresa em estágio inicial. Preferimos mostrar o estado real de cada parte do que prometer o que ainda não existe.</p>
+      <p>A LS AGI Brasil é uma empresa em estágio inicial. Preferimos mostrar o estado real de cada parte do que prometer o que ainda não existe.</p>
     </div>
     <dl class="estagio-lista">
       <div><dt>LS Licitante</dt><dd>Em produção, com acesso por convite. Em 09/12/2026 entraram a auditoria de edital, a calculadora de exequibilidade, a impugnação a partir da licitação, a análise de concorrente por CNPJ, o radar de prazos e o checklist de habilitação. <a href="produtos/ls-licitante.html">Ver a página do produto</a>.</dd></div>
@@ -480,43 +388,34 @@
   </div>
 </section>
 
-<section class="secao fundador" id="fundador">
-  <div class="int fundador-grade">
-    <div class="fundador-numeros">
-      <figure class="fundador-foto revela"><img src="assets/img/fundador-400.webp" srcset="assets/img/fundador-400.webp 400w, assets/img/fundador-800.webp 800w" sizes="(min-width: 900px) 300px, 70vw" alt="Leandro Santos, fundador da LS AGI Brasil, de terno azul-marinho e braços cruzados em um escritório" width="400" height="600" loading="lazy" decoding="async"></figure>
-      <div class="fundador-numero fundador-orgao revela">
-        <strong>R$ 69,1 mi</strong>
-        <span>de relevância na área pública, em 39 processos licitatórios do acervo</span>
-      </div>
-      <div class="fundador-numero revela">
-        <strong>R$ 72,6 mi</strong>
-        <span>em arremates na área privada, em 54 contratos</span>
-      </div>
-      <p class="fundador-fonte">Valores levantados pelo fundador. O detalhamento é apresentado em reunião.</p>
+<section class="autor" id="fundador">
+  <div class="int autor-grade">
+    <figure class="autor-foto" data-rola><img src="assets/img/fundador-400.webp" srcset="assets/img/fundador-400.webp 400w, assets/img/fundador-800.webp 800w" sizes="(min-width: 900px) 40vw, 100vw" alt="Leandro Santos, fundador da LS AGI Brasil, de terno azul-marinho e braços cruzados em um escritório" width="400" height="600" loading="lazy" decoding="async"></figure>
+    <div class="autor-texto">
+      <h2 class="surge">Feito por quem vive licitação dos dois lados</h2>
+      <p class="autor-bio">A LS AGI Brasil foi fundada por Leandro Santos, especialista em contratação pública, com nove anos de atuação na área. Ele conduziu e instruiu processos licitatórios de grande porte do lado da administração e acompanha empresas na disputa e na execução de contratos. Os produtos nascem dessa prática: cada função responde a um problema que apareceu em processo real.</p>
+      <ul class="autor-numeros" role="list"><li class="surge"><strong>R$ 69,1 mi</strong><span>de relevância na área pública, em 39 processos licitatórios do acervo</span></li><li class="surge"><strong>R$ 72,6 mi</strong><span>em arremates na área privada, em 54 contratos</span></li></ul>
+      <p class="nota">Valores levantados pelo fundador. O detalhamento é apresentado em reunião.</p>
     </div>
-    <div>
-      <h2>Feito por quem vive licitação dos dois lados</h2>
-      <p>A LS AGI Brasil foi fundada por Leandro Santos, especialista em contratação pública, com nove anos de atuação na área. Ele conduziu e instruiu processos licitatórios de grande porte do lado da administração e acompanha empresas na disputa e na execução de contratos. Os produtos nascem dessa prática: cada função responde a um problema que apareceu em processo real.</p>
-      <dl class="fundador-trajetoria">
-        <div class="revela"><dt>Na administração pública</dt><dd>Funções de pregoeiro, agente de contratação, presidente de comissão de licitação e coordenador de compras e cotações. Contratações e suprimento na esfera federal, em unidade militar de suprimento, e depois em prefeituras e consórcios intermunicipais, com certames consorciados de grande porte, como gestão de frota e usina de asfalto. Elaboração de estudos técnicos preliminares, termos de referência e editais.</dd></div>
-        <div class="revela"><dt>Ao lado das empresas</dt><dd>Montagem de propostas e documentos de habilitação, recursos e impugnações, e acompanhamento de contratos: aditivo, reajuste e reequilíbrio econômico-financeiro.</dd></div>
-        <div class="revela"><dt>Ensino</dt><dd>Palestrante e coordenador técnico do 1º Congresso de Inovação e Transparência, em 2025, com o tema estudo técnico preliminar e termo de referência.</dd></div>
-        <div class="revela"><dt>Formação</dt><dd>Graduação em Gestão Pública e Processos Gerenciais. Pós-graduação em Direito Público Licitatório (Faculdade Focus) e em Contabilidade, Auditoria e Gestão Tributária (Faculdade Estratego). Estágio em Aquisições, Licitações e Contratos (IEFEx, Exército Brasileiro) e Formação de Pregoeiros e Operadores de Pregão (ENAP). Mestrado em Gestão Pública e Liderança, com especialização em Ciências Políticas, e pós-graduação em Compliance, em andamento.</dd></div>
-        <div class="revela"><dt>O que construiu</dt><dd>O <a href="produtos/ls-licitante.html">LS Licitante</a>, em produção com acesso por convite; o <a href="produtos/ciclogov.html">CicloGov</a>, pronto para piloto; e as ferramentas públicas <a href="produtos/licitacao-14133.html">licitacao-14133</a> e <a href="produtos/jurisbusca.html">JurisBusca</a>.</dd></div>
+    <dl class="trajetoria">
+        <div><dt>Na administração pública</dt><dd>Funções de pregoeiro, agente de contratação, presidente de comissão de licitação e coordenador de compras e cotações. Contratações e suprimento na esfera federal, em unidade militar de suprimento, e depois em prefeituras e consórcios intermunicipais, com certames consorciados de grande porte, como gestão de frota e usina de asfalto. Elaboração de estudos técnicos preliminares, termos de referência e editais.</dd></div>
+        <div><dt>Ao lado das empresas</dt><dd>Montagem de propostas e documentos de habilitação, recursos e impugnações, e acompanhamento de contratos: aditivo, reajuste e reequilíbrio econômico-financeiro.</dd></div>
+        <div><dt>Ensino</dt><dd>Palestrante e coordenador técnico do 1º Congresso de Inovação e Transparência, em 2025, com o tema estudo técnico preliminar e termo de referência.</dd></div>
+        <div><dt>Formação</dt><dd>Graduação em Gestão Pública e Processos Gerenciais. Pós-graduação em Direito Público Licitatório (Faculdade Focus) e em Contabilidade, Auditoria e Gestão Tributária (Faculdade Estratego). Estágio em Aquisições, Licitações e Contratos (IEFEx, Exército Brasileiro) e Formação de Pregoeiros e Operadores de Pregão (ENAP). Mestrado em Gestão Pública e Liderança, com especialização em Ciências Políticas, e pós-graduação em Compliance, em andamento.</dd></div>
+        <div><dt>O que construiu</dt><dd>O <a href="produtos/ls-licitante.html">LS Licitante</a>, em produção com acesso por convite; o <a href="produtos/ciclogov.html">CicloGov</a>, pronto para piloto; e as ferramentas <a href="produtos/licitacao-14133.html">licitacao-14133</a> e <a href="produtos/jurisbusca.html">JurisBusca</a>.</dd></div>
       </dl>
-      <p class="links-fundador">
+    <p class="autor-links">
         <a href="https://leandro2025-oficial.github.io/Site-Empresas/" rel="noopener">Assessoria para empresas licitantes</a>
         <a href="https://leandro2025-oficial.github.io/leandrosantoslicitacoes/" rel="noopener">Portfólio para órgãos públicos</a>
       </p>
-    </div>
   </div>
 </section>
 
-<section class="secao contato" id="contato">
-  <div class="int contato-caixa revela">
-    <h2>Quer ver funcionando?</h2>
+<section class="final noite" id="contato">
+  <div class="int">
+    <h2 class="surge">Quer ver funcionando?</h2>
     <p>Mostramos as soluções em uma conversa curta, com dados fictícios ou com um caso do seu órgão ou da sua empresa. Também estamos conversando com quem queira participar dos pilotos ou investir.</p>
-    <a class="botao botao-claro" href="mailto:lslicitacoes22@gmail.com?subject=Demonstra%C3%A7%C3%A3o%20LS%20AGI%20Brasil">Escrever para lslicitacoes22@gmail.com</a>
+    <a class="final-email" href="mailto:lslicitacoes22@gmail.com?subject=Demonstra%C3%A7%C3%A3o%20LS%20AGI%20Brasil">lslicitacoes22@gmail.com</a>
   </div>
 </section>
 

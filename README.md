@@ -26,12 +26,23 @@ Pedidos de convite para o LS Licitante, pilotos do CicloGov e demonstrações do
 
 Páginas estáticas, sem dependências externas e sem etapa de build.
 
-- `index.html`: página inicial, com a plataforma, os produtos e o mapa de soluções
-- `produtos/`: uma página por produto
-- `assets/site.css` e `assets/produtos.css`: estilos; `assets/site.js`: menu, filtro do mapa e entrada das seções
+- `index.html` e `en/index.html`: página inicial, com a cena da abertura, a trilha encadeada, as plataformas e o mapa de soluções
+- `produtos/` e `en/produtos/`: uma página por produto ou solução
+- `assets/site.css`: cores, topo, botões e rodapé de todas as páginas; `assets/inicio.css` e `assets/produtos.css`: o que é só da home e só das páginas de produto
+- `assets/papeis.js`: cena 3D da abertura em WebGL2; `assets/corrente.js`: cadeia SHA-256 que o visitante pode tentar adulterar; `assets/mapa.js`: constelações, filtro e busca; `assets/inicio.js`: rolagem da home
 - `sitemap.xml`, `robots.txt` e `404.html`
 
-Política de segurança de conteúdo restrita: só recursos do próprio site, sem scripts de terceiros, sem estilo embutido e sem formulário. Os caminhos são relativos, para funcionar sob `/LS-AGI-BRASIL/`.
+Com movimento reduzido, sem WebGL2 ou sem JavaScript, todo o conteúdo continua legível no fluxo normal da página.
+
+## Segurança
+
+Só recursos do próprio site, sem scripts de terceiros, código embutido, formulário, cookie ou chamada de rede. A política de conteúdo (CSP) é a mesma em todas as páginas e exige Trusted Types. Os caminhos são relativos, para funcionar sob `/LS-AGI-BRASIL/`. Regras e contato em [SECURITY.md](SECURITY.md).
+
+A trava roda a cada pull request e também no computador, sem instalar nada (Node 22 ou mais novo):
+
+```sh
+node --test testes/seguranca.test.mjs
+```
 
 Para ver localmente:
 

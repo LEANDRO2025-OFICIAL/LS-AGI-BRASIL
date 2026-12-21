@@ -23,9 +23,9 @@ body {
 @media (max-width: 1160px) {
   .menu-botao { display: block; }
   .topo .menu {
-    display: none; position: absolute; inset: 66px 0 auto; padding: 12px 20px;
+    display: none; position: absolute; inset: var(--topo-alt) 0 auto; padding: 12px 20px;
     flex-direction: column; gap: 0; align-items: stretch; background: var(--papel);
-    max-height: calc(100dvh - 66px); overflow: auto; border-bottom: 1px solid var(--linha);
+    max-height: calc(100dvh - var(--topo-alt)); overflow: auto; border-bottom: 1px solid var(--linha);
   }
   .topo .menu.aberto { display: flex; }
   .topo .menu a { padding: 10px; font-size: 16px; }

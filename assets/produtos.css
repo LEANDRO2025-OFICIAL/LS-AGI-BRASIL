@@ -1,34 +1,23 @@
 /* Páginas de produto e índice de produtos. Usa as variáveis de site.css. */
 
 .menu a[aria-current="page"] { color: var(--tinta); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
-@media (max-width: 1040px) and (min-width: 821px) { .menu { gap: 18px; } .menu a { font-size: 14.5px; } }
 
-/* Índice de produtos na página inicial */
-.prods { list-style: none; margin-top: 36px; border-bottom: 1px solid var(--linha); }
-.prod { display: grid; gap: 6px 28px; padding: 22px 0; border-top: 1px solid var(--linha); }
-@media (min-width: 860px) { .prod { grid-template-columns: 250px 1fr auto; align-items: baseline; } }
-.prod-nome { font-family: var(--serifa); font-size: 26px; line-height: 1.15; letter-spacing: -.018em; }
-.prod-nome a { color: var(--tinta); text-decoration: none; }
-.prod-nome a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
-.prod-desc { color: var(--suave); max-width: 38em; }
-.prod-desc small { display: block; font-size: 14px; color: var(--fraco); margin-top: 2px; }
-.prods-nota { margin-top: 16px; font-size: 14.5px; color: var(--fraco); max-width: 46em; }
-.sol-nome a { color: inherit; text-underline-offset: 3px; }
-.suite-mais { margin-top: 26px; font-weight: 600; }
-.suite-orgao .suite-mais a { color: #cfe0ff; }
 .selo-publico { background: var(--azul-suave); color: var(--azul); }
 
 /* Abertura da página de produto */
-.p-abertura { padding: 44px 0 40px; }
-@media (min-width: 980px) { .p-abertura { padding: 64px 0 52px; } }
+.p-abertura { padding: 36px 0 56px; background: radial-gradient(120% 140% at 88% 0, var(--faixa), var(--fundo) 62%); --faixa: #1b53b8; }
+.p-licitante .p-abertura { --fundo: #003f38; --papel: #00564c; --faixa: #00917f; }
+.p-orgao .p-abertura, .p-demos .p-abertura { --fundo: #0b2454; --papel: #14397d; }
+.p-abertura + section { padding-top: 56px; }
+@media (min-width: 980px) { .p-abertura { padding: 48px 0 84px; } }
 .p-volta { font-size: 15px; margin-bottom: 26px; }
 .p-volta a { color: var(--suave); }
 .p-grade { display: grid; gap: 36px; align-items: end; }
 @media (min-width: 980px) { .p-grade { grid-template-columns: 1.25fr .75fr; gap: 72px; } }
 .p-publico { font-weight: 600; font-size: 15px; color: var(--verde); margin-bottom: 14px; }
 .p-orgao .p-publico { color: var(--azul); }
-.p-abertura h1 { font-size: clamp(44px, 8vw, 84px); letter-spacing: -.03em; line-height: 1; margin-bottom: 24px; overflow-wrap: anywhere; }
-.p-abertura h1.longo { font-size: clamp(36px, 6.4vw, 66px); }
+.p-abertura h1 { font-size: clamp(46px, 9vw, 116px); letter-spacing: -.05em; line-height: .94; text-wrap: balance; margin-bottom: 24px; overflow-wrap: anywhere; }
+.p-abertura h1.longo { font-size: clamp(38px, 7vw, 84px); }
 .p-abertura .lead { max-width: 34em; }
 .ficha { border-bottom: 1px solid var(--linha); }
 .ficha div { display: grid; grid-template-columns: 96px 1fr; gap: 14px; padding: 12px 0; border-top: 1px solid var(--linha); }
@@ -114,7 +103,7 @@
 .resumo .dest dd { font-family: var(--serifa); font-size: 26px; line-height: 1; }
 
 /* licitacao-14133: terminal e minuta */
-.term { background: #10203a; color: #dfe6f3; border-radius: 12px; padding: 16px 18px; font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 13.5px; line-height: 1.7; white-space: pre-wrap; overflow-wrap: anywhere; }
+.term { background: #0d213d; color: #dfe6f3; border-radius: 12px; padding: 16px 18px; font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 13.5px; line-height: 1.7; white-space: pre-wrap; overflow-wrap: anywhere; }
 .term .pr { color: #8fa6d1; user-select: none; }
 .term .sai { color: #a9b6cc; }
 .minuta { border: 1px solid var(--linha); border-radius: 6px; background: var(--fundo); padding: 22px 22px 18px; }
