@@ -2,17 +2,17 @@
 
 Site institucional da LS AGI Brasil, startup brasileira de software para órgãos públicos e para empresas que vendem ao governo. Publicado pelo GitHub Pages em https://leandro2025-oficial.github.io/LS-AGI-BRASIL/
 
-Este repositório contém só o site. O código dos produtos fica nos repositórios indicados abaixo.
+Este repositório contém só o site. O código dos produtos é privado.
 
 ## Produtos
 
 | Produto | Para quem | Estágio | Página | Código |
 | --- | --- | --- | --- | --- |
 | LS Licitante | Empresas que vendem ao governo | Em produção, acesso por convite | [página](https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/ls-licitante.html) | Privado. Apresentação: [ls-busca](https://leandro2025-oficial.github.io/ls-busca/) |
-| CicloGov | Órgãos públicos | Pronto para piloto | [página](https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/ciclogov.html), [site](https://leandro2025-oficial.github.io/fiscalize/) | [fiscalize](https://github.com/LEANDRO2025-OFICIAL/fiscalize) (o repositório mantém o nome antigo) |
+| CicloGov | Órgãos públicos | Pronto para piloto | [página](https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/ciclogov.html), [site](https://leandro2025-oficial.github.io/fiscalize/) | Privado. Apresentação: [fiscalize](https://leandro2025-oficial.github.io/fiscalize/) |
 | Banco de Preços LS e Cesta Pública | Setor de compras do órgão | Funciona em ambiente privado, demonstração por convite | [página](https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/banco-de-precos.html) | Privado |
-| licitacao-14133 | Quem redige os documentos do processo | Código público, linha de comando | [página](https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/licitacao-14133.html), [site](https://leandro2025-oficial.github.io/licitacao-14133/) | [licitacao-14133](https://github.com/LEANDRO2025-OFICIAL/licitacao-14133) |
-| JurisBusca | Advocacia e procuradorias | Em desenvolvimento, base de demonstração com 24 acórdãos fictícios | [página](https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/jurisbusca.html), [site](https://leandro2025-oficial.github.io/jurisbusca/) | [jurisbusca](https://github.com/LEANDRO2025-OFICIAL/jurisbusca) |
+| licitacao-14133 | Quem redige os documentos do processo | Demonstração por convite, linha de comando | [página](https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/licitacao-14133.html), [site](https://leandro2025-oficial.github.io/licitacao-14133/) | Privado |
+| JurisBusca | Advocacia e procuradorias | Em desenvolvimento, base de demonstração com 24 acórdãos fictícios | [página](https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/jurisbusca.html), [site](https://leandro2025-oficial.github.io/jurisbusca/) | Privado |
 
 Cada página de produto diz para quem é, o que faz hoje, o que ainda não faz, o estágio e como ter acesso. O mapa completo de soluções, com o que está no ar, em construção e apenas desenhado, fica na [página inicial](https://leandro2025-oficial.github.io/LS-AGI-BRASIL/#mapa).
 

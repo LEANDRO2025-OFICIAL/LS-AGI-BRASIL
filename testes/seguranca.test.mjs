@@ -13,7 +13,8 @@ const arquivos = readdirSync(RAIZ, { recursive: true, withFileTypes: true })
   .filter((f) => !f.startsWith('.git/'));
 const ler = (f) => readFileSync(join(RAIZ, f), 'utf8');
 const paginas = arquivos.filter((f) => f.endsWith('.html'));
-const scripts = arquivos.filter((f) => /^assets\/[^/]+\.js$/.test(f));
+const scripts = arquivos.filter((f) => /\.m?js$/.test(f) && !/^(testes|assets\/vendor)\//.test(f));
+const desenhos = arquivos.filter((f) => f.endsWith('.svg'));
 const folhas = arquivos.filter((f) => f.endsWith('.css'));
 
 const CSP = "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'; upgrade-insecure-requests";
@@ -50,22 +51,29 @@ test('toda página recusa quadro de terceiros e não envia referência', () => {
 
 test('nenhum código ou estilo embutido, formulário, quadro ou endereço javascript', () => {
   cada(paginas, (s) => [
-    [/<script(?![^>]*\ssrc=)/i, 'script embutido'], [/<style\b/i, 'style embutido'], [/\sstyle\s*=/i, 'atributo style'],
-    [/<[^>]+\son[a-z]+\s*=/i, 'evento embutido'], [/<(form|iframe|object|embed|base)\b/i, 'elemento proibido'],
-    [/javascript:/i, 'javascript:'], [/http:\/\/(?!www\.w3\.org)/i, 'endereço sem https'],
+    [/<script(?![^>]*\ssrc=)/i, 'script embutido'], [/<style\b/i, 'style embutido'], [/<[^>]*[\s/"']style\s*=/i, 'atributo style'],
+    [/<[^>]*[\s/"']on[a-z]+\s*=/i, 'evento embutido'], [/<(form|iframe|object|embed|base)\b/i, 'elemento proibido'],
+    [/javascript:/i, 'javascript:'], [/http-equiv\s*=\s*["']?refresh/i, 'redirecionamento'], [/http:\/\/(?!www\.w3\.org)/i, 'endereço sem https'],
   ].map(([re, nome]) => re.test(s) && nome));
 });
 
 test('recursos só do próprio site; links externos só para destinos conhecidos', () => {
-  cada(paginas, (s) => [
-    ...[...s.matchAll(/<(?:script|img|source|video|link rel="(?:stylesheet|preload|icon)")[^>]*?(?:src|href)="(https?:|\/\/)[^"]*"/g)].map((m) => `recurso externo ${m[0]}`),
-    ...[...s.matchAll(/href="https:\/\/([^/"]+)/g)].filter((m) => !DESTINOS.has(m[1])).map((m) => `destino novo ${m[1]}`),
-  ]);
+  cada(paginas, (s) => [...s.matchAll(/<([a-z]+)\b[^>]*?[\s"'](href|src|srcset|poster|action|data)\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi)].map(([tag, nome, , valor]) => {
+    const alvo = new URL(valor.replace(/^["']|["']$/g, '').trim(), 'https://site.interno/');
+    if (alvo.host === 'site.interno' || alvo.protocol === 'mailto:') return;
+    const doProprio = alvo.href.startsWith('https://leandro2025-oficial.github.io/LS-AGI-BRASIL/');
+    if (nome.toLowerCase() === 'a' ? !DESTINOS.has(alvo.host) : !(doProprio && /rel="(canonical|alternate)"/.test(tag))) return `${nome} aponta para ${alvo.href}`;
+  }));
   cada(folhas, (s) => [...s.matchAll(/url\(["']?(?:https?:|\/\/|data:)[^)]*/g)].map((m) => m[0]));
 });
 
 test('scripts próprios não usam escrita de HTML, eval nem rede', () => {
-  cada(scripts, (s) => [...s.matchAll(/\b(innerHTML|outerHTML|insertAdjacentHTML|document\.write|eval|new Function|fetch|XMLHttpRequest|sendBeacon|WebSocket|postMessage|document\.cookie\s*=)\b/g)].map((m) => m[0]));
+  const proibido = /\b(?:innerHTML|outerHTML|insertAdjacentHTML|createContextualFragment|srcdoc|eval|importScripts|fetch|XMLHttpRequest|sendBeacon|WebSocket|EventSource|RTCPeerConnection|postMessage)\b|\bFunction\s*\(|\bimport\s*\(|\bdocument\.write|\bcookie\s*=(?!=)|\blocation(?:\.href)?\s*=(?!=|\d)|\blocation\.(?:assign|replace)|\bwindow\.open/g;
+  cada(scripts, (s) => [...s.matchAll(proibido)].map((m) => m[0]));
+});
+
+test('desenhos SVG não carregam script, evento nem endereço externo', () => {
+  cada(desenhos, (s) => /<script|<foreignObject|[\s"']on[a-z]+\s*=|javascript:|href\s*=\s*["']?(?!["']?#)/i.test(s) && 'conteúdo ativo');
 });
 
 test('bibliotecas conferem com o pacote publicado', () => {
@@ -75,9 +83,10 @@ test('bibliotecas conferem com o pacote publicado', () => {
 });
 
 test('sem segredo, documento pessoal, telefone ou e-mail que não seja o comercial', () => {
-  const textos = arquivos.filter((f) => /\.(html|css|js|mjs|md|txt|xml|svg|yml)$/.test(f) && !f.startsWith('testes/') && !f.startsWith('assets/vendor/'));
+  assert.deepEqual(arquivos.filter((f) => /(^|\/)\.env|\.(pem|key|p12|pfx)$/.test(f)), []);
+  const textos = arquivos.filter((f) => !/\.(webp|woff2|png|jpg|avif)$/.test(f) && !/^(testes|assets\/vendor)\//.test(f));
   cada(textos, (s) => [
-    ...[...s.matchAll(/AKIA[0-9A-Z]{16}|gh[pousr]_\w{30,}|github_pat_\w{20,}|sk-[\w-]{20,}|AIza[\w-]{30,}|PRIVATE KEY|postgres(?:ql)?:\/\/|\d{2}\.\d{3}\.\d{3}\/\d{4}-\d{2}|\d{3}\.\d{3}\.\d{3}-\d{2}|wa\.me\/|api\.whatsapp/g)].map(() => 'padrão sensível'),
+    ...[...s.matchAll(/AKIA[0-9A-Z]{16}|gh[pousr]_\w{30,}|github_pat_\w{20,}|sk-[\w-]{20,}|AIza[\w-]{30,}|PRIVATE KEY|postgres(?:ql)?:\/\/|\d{2}\.\d{3}\.\d{3}\/\d{4}-\d{2}|\d{3}\.\d{3}\.\d{3}-\d{2}|wa\.me\/|api\.whatsapp|(?<![\w.#-])(?:\d{14}|\d{11})(?![\w.-])|\+55[\s\d]|\(\d{2}\)\s?9?\d{4}-?\d{4}/g)].map(() => 'padrão sensível'),
     ...[...s.matchAll(/[\w.+-]+@[\w-]+(?:\.[\w-]+)+/g)].filter((m) => m[0] !== EMAIL && !/^[\w./-]*@(?:v?\d)/.test(m[0])).map((m) => `e-mail ${m[0]}`),
   ]);
 });

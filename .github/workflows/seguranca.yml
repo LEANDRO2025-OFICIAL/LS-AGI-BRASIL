@@ -1,6 +1,8 @@
 name: Segurança
 on:
   pull_request:
+  push:
+    branches: [claude/project-thread-zfoqcf] # branch padrão, a que publica
 permissions:
   contents: read
 jobs:
