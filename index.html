@@ -20,13 +20,16 @@
 <link rel="preload" href="assets/fontes/serifa-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fontes/plex-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
-<link rel="stylesheet" href="assets/inicio.css">
 <script src="assets/tema.js"></script>
 <script src="assets/site.js" defer></script>
-<script src="assets/papeis.js" defer></script>
 <script src="assets/inicio.js" defer></script>
 <script src="assets/corrente.js" defer></script>
 <script src="assets/mapa.js" defer></script>
+<link rel="stylesheet" href="assets/abertura.css">
+<link rel="stylesheet" href="assets/inicio.css">
+<script src="assets/cena3d.js" defer></script>
+<script src="assets/cena-tema.js" defer></script>
+<script src="assets/abertura.js" defer></script>
 </head>
 <body class="inicio">
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -51,10 +54,10 @@
 
 <main id="conteudo">
 
-<section class="cena noite">
-  <div class="cena-fixo">
-    <canvas class="cena-tela" aria-hidden="true"></canvas>
-    <div class="passo passo-abre int">
+<section class="palco3d noite">
+  <div class="palco3d-fixo">
+    <canvas class="palco3d-tela" aria-hidden="true"></canvas>
+    <div class="fala fala-abre">
       <p class="sobretitulo">Startup brasileira de software para governo e empresas</p>
       <h1>Obrigação vira rotina. <br>Rotina deixa prova.</h1>
       <div class="abre-pe">
@@ -65,7 +68,7 @@
         </div>
       </div>
     </div>
-    <div class="passo passo-dor int">
+    <div class="fala fala-dor">
       <h2>Muita obrigação, pouca ferramenta.</h2>
       <p>A mesma dor aparece no órgão que compra, na empresa que vende e na empresa privada: regra complexa, dado espalhado e pouca prova do que foi feito.</p>
       <ul class="dores" role="list">
@@ -75,11 +78,11 @@
           <li><strong>47%</strong><span>de 511 pequenas e médias empresas culpam a má gestão financeira pelo fechamento de empresas</span><a href="https://www.serasaexperian.com.br/sala-de-imprensa/pmes/47-das-pmes-acreditam-que-ma-gestao-financeira-e-o-principal-motivo-para-fechamento-de-empresas-percentual-superior-ao-da-falta-de-credito-e-carga-tributaria-aponta-pesquisa-da-serasa-experian/" rel="noopener">Serasa Experian, 2026</a></li>
       </ul>
     </div>
-    <div class="passo passo-ordem int">
+    <div class="fala">
       <h2>O rito é um só. A base também.</h2>
       <p>Desde a Lei 14.133/2021, União, estados e os 5.570 municípios seguem o mesmo rito: planejar, pesquisar preços, licitar, fiscalizar e registrar tudo no Portal Nacional de Contratações Públicas. O que hoje vive em planilhas soltas e pastas físicas entra em ordem.</p>
     </div>
-    <div class="passo passo-prova int">
+    <div class="fala">
       <h2>Cada ato fica preso ao anterior.</h2>
       <p>Cada ação relevante fica registrada com autor, data e um código que encadeia o registro ao anterior. Se alguém alterar o histórico, a cadeia denuncia.</p>
       <a class="botao botao-cheio" href="#prova">Tentar adulterar um registro</a>

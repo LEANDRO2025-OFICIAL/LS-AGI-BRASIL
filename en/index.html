@@ -20,13 +20,16 @@
 <link rel="preload" href="../assets/fontes/serifa-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fontes/plex-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/site.css">
-<link rel="stylesheet" href="../assets/inicio.css">
 <script src="../assets/tema.js"></script>
 <script src="../assets/site.js" defer></script>
-<script src="../assets/papeis.js" defer></script>
 <script src="../assets/inicio.js" defer></script>
 <script src="../assets/corrente.js" defer></script>
 <script src="../assets/mapa.js" defer></script>
+<link rel="stylesheet" href="../assets/abertura.css">
+<link rel="stylesheet" href="../assets/inicio.css">
+<script src="../assets/cena3d.js" defer></script>
+<script src="../assets/cena-tema.js" defer></script>
+<script src="../assets/abertura.js" defer></script>
 </head>
 <body class="inicio">
 <a class="pular" href="#conteudo">Skip to content</a>
@@ -51,10 +54,10 @@
 
 <main id="conteudo">
 
-<section class="cena noite">
-  <div class="cena-fixo">
-    <canvas class="cena-tela" aria-hidden="true"></canvas>
-    <div class="passo passo-abre int">
+<section class="palco3d noite">
+  <div class="palco3d-fixo">
+    <canvas class="palco3d-tela" aria-hidden="true"></canvas>
+    <div class="fala fala-abre">
       <p class="sobretitulo">Brazilian software startup for government and companies</p>
       <h1>Obligations become routine. <br>Routine leaves proof.</h1>
       <div class="abre-pe">
@@ -65,7 +68,7 @@
         </div>
       </div>
     </div>
-    <div class="passo passo-dor int">
+    <div class="fala fala-dor">
       <h2>Many obligations, few tools.</h2>
       <p>The same pain shows up in the public body that buys, in the company that sells and in the private company: complex rules, scattered data and little proof of what was done.</p>
       <ul class="dores" role="list">
@@ -75,11 +78,11 @@
           <li><strong>47%</strong><span>of 511 small and mid-sized companies blame poor financial management for company closures</span><a href="https://www.serasaexperian.com.br/sala-de-imprensa/pmes/47-das-pmes-acreditam-que-ma-gestao-financeira-e-o-principal-motivo-para-fechamento-de-empresas-percentual-superior-ao-da-falta-de-credito-e-carga-tributaria-aponta-pesquisa-da-serasa-experian/" rel="noopener">Serasa Experian, 2026</a></li>
       </ul>
     </div>
-    <div class="passo passo-ordem int">
+    <div class="fala">
       <h2>One procedure. One common base.</h2>
       <p>Since Law 14.133/2021, the federal government, the states and Brazil's 5,570 municipalities follow the same procedure: plan, research prices, run the tender, oversee the contract and record everything in the National Public Procurement Portal. What lives today in loose spreadsheets and physical folders falls into order.</p>
     </div>
-    <div class="passo passo-prova int">
+    <div class="fala">
       <h2>Every act is tied to the one before.</h2>
       <p>Each relevant action is recorded with author, date and a code that chains the record to the previous one. If anyone alters the history, the chain exposes it.</p>
       <a class="botao botao-cheio" href="#prova">Try to tamper with a record</a>
