@@ -20,13 +20,17 @@
 <link rel="preload" href="assets/fontes/serifa-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fontes/plex-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
-<link rel="stylesheet" href="assets/inicio.css">
 <script src="assets/tema.js"></script>
+<script src="assets/endereco.js" defer></script>
 <script src="assets/site.js" defer></script>
-<script src="assets/papeis.js" defer></script>
 <script src="assets/inicio.js" defer></script>
 <script src="assets/corrente.js" defer></script>
 <script src="assets/mapa.js" defer></script>
+<link rel="stylesheet" href="assets/abertura.css">
+<link rel="stylesheet" href="assets/inicio.css">
+<script src="assets/cena3d.js" defer></script>
+<script src="assets/cena-tema.js" defer></script>
+<script src="assets/abertura.js" defer></script>
 </head>
 <body class="inicio">
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -51,10 +55,10 @@
 
 <main id="conteudo">
 
-<section class="cena noite">
-  <div class="cena-fixo">
-    <canvas class="cena-tela" aria-hidden="true"></canvas>
-    <div class="passo passo-abre int">
+<section class="palco3d noite">
+  <div class="palco3d-fixo">
+    <canvas class="palco3d-tela" aria-hidden="true"></canvas>
+    <div class="fala fala-abre">
       <p class="sobretitulo">Startup brasileira de software para governo e empresas</p>
       <h1>Obrigação vira rotina. <br>Rotina deixa prova.</h1>
       <div class="abre-pe">
@@ -65,7 +69,7 @@
         </div>
       </div>
     </div>
-    <div class="passo passo-dor int">
+    <div class="fala fala-dor">
       <h2>Muita obrigação, pouca ferramenta.</h2>
       <p>A mesma dor aparece no órgão que compra, na empresa que vende e na empresa privada: regra complexa, dado espalhado e pouca prova do que foi feito.</p>
       <ul class="dores" role="list">
@@ -75,11 +79,11 @@
           <li><strong>47%</strong><span>de 511 pequenas e médias empresas culpam a má gestão financeira pelo fechamento de empresas</span><a href="https://www.serasaexperian.com.br/sala-de-imprensa/pmes/47-das-pmes-acreditam-que-ma-gestao-financeira-e-o-principal-motivo-para-fechamento-de-empresas-percentual-superior-ao-da-falta-de-credito-e-carga-tributaria-aponta-pesquisa-da-serasa-experian/" rel="noopener">Serasa Experian, 2026</a></li>
       </ul>
     </div>
-    <div class="passo passo-ordem int">
+    <div class="fala">
       <h2>O rito é um só. A base também.</h2>
       <p>Desde a Lei 14.133/2021, União, estados e os 5.570 municípios seguem o mesmo rito: planejar, pesquisar preços, licitar, fiscalizar e registrar tudo no Portal Nacional de Contratações Públicas. O que hoje vive em planilhas soltas e pastas físicas entra em ordem.</p>
     </div>
-    <div class="passo passo-prova int">
+    <div class="fala">
       <h2>Cada ato fica preso ao anterior.</h2>
       <p>Cada ação relevante fica registrada com autor, data e um código que encadeia o registro ao anterior. Se alguém alterar o histórico, a cadeia denuncia.</p>
       <a class="botao botao-cheio" href="#prova">Tentar adulterar um registro</a>
@@ -185,7 +189,7 @@
             <p class="selo selo-dev">ainda não</p>
             <ul class="feitos faltam" role="list">
           <li>Outros portais de compras além do PNCP</li>
-          <li>Envio real de lances: o robô faz só simulação e ensaio da disputa</li>
+          <li>Robô para lances reais: em desenvolvimento, hoje ele simula e ensaia a disputa</li>
           <li>Envio da proposta ao portal: o documento sai em Word e a empresa registra no portal</li>
           <li>Cadastro aberto ao público</li>
             </ul>
@@ -219,7 +223,7 @@
     <h3>E mais três produtos com código rodando</h3>
     <ul class="prods" role="list">
       <li class="prod"><h3 class="prod-nome"><a href="produtos/banco-de-precos.html">Banco de Preços LS</a></h3><p class="prod-desc">Pesquisa de preços para estimar o valor da contratação, com dados do PNCP e do Compras.gov.br, mediana e descarte de valores discrepantes.<small>Para o setor de compras do órgão</small></p><span class="selo selo-teste">demonstração por convite</span></li>
-      <li class="prod"><h3 class="prod-nome"><a href="produtos/licitacao-14133.html">licitacao-14133</a></h3><p class="prod-desc">Ferramenta de linha de comando que gera minutas da fase preparatória (ETP, TR e outras) a partir de dados estruturados e faz análise crítica dos documentos.<small>Para quem redige o processo no órgão</small></p><span class="selo selo-teste">demonstração por convite</span></li>
+      <li class="prod"><h3 class="prod-nome"><a href="produtos/licitacao-14133.html">CicloGov Documentos</a></h3><p class="prod-desc">Módulo que elabora as minutas da fase preparatória (estudo técnico, termo de referência, edital e outras) a partir do pedido e aponta o que falta em cada uma.<small>Para quem redige o processo no órgão</small></p><span class="selo selo-teste">demonstração por convite</span></li>
       <li class="prod"><h3 class="prod-nome"><a href="produtos/jurisbusca.html">JurisBusca</a></h3><p class="prod-desc">Pesquisa de jurisprudência com leitura do acórdão por seções e consulta ao DataJud.<small>Para advocacia e procuradorias</small></p><span class="selo selo-dev">em desenvolvimento, base de demonstração</span></li>
     </ul>
     <p class="nota">"Em produção" quer dizer sistema no ar com usuários convidados. O código de todos os produtos é privado; o que fica público no GitHub são só as páginas de apresentação.</p>
@@ -285,7 +289,7 @@
       <li class="sol" data-publico="orgao" data-status="piloto"><span class="sol-nome"><a href="produtos/ciclogov.html">Fase preparatória</a></span><span class="sol-desc">Demanda, pesquisa de preços, estudo técnico e termo de referência em sequência, como minuta</span><span class="selo selo-piloto">pronto para piloto</span></li>
       <li class="sol" data-publico="orgao" data-status="dev"><span class="sol-nome"><a href="produtos/erros-tribunal-de-contas.html">Erros de envio ao Tribunal de Contas</a></span><span class="sol-desc">Explica as mensagens de inconsistência do e-Sfinge e o que corrigir</span><span class="selo selo-dev">em construção</span></li>
       <li class="sol" data-publico="juridico" data-status="dev"><span class="sol-nome"><a href="produtos/jurisbusca.html">Pesquisa de jurisprudência</a></span><span class="sol-desc">Busca e leitura de acórdãos, sem inventar precedente. Base de demonstração fictícia</span><span class="selo selo-dev">em construção</span></li>
-      <li class="sol" data-publico="juridico" data-status="dev"><span class="sol-nome"><a href="produtos/licitacao-14133.html">Gerador de minutas da Lei 14.133</a></span><span class="sol-desc">Documentos do processo gerados a partir de dados estruturados, por linha de comando</span><span class="selo selo-teste">demonstração por convite</span></li>
+      <li class="sol" data-publico="juridico" data-status="dev"><span class="sol-nome"><a href="produtos/licitacao-14133.html">CicloGov Documentos</a></span><span class="sol-desc">Minutas do processo de contratação elaboradas a partir do pedido, até o edital</span><span class="selo selo-teste">demonstração por convite</span></li>
       <li class="sol" data-publico="juridico" data-status="dev"><span class="sol-nome">Verificador de citações</span><span class="sol-desc">Confere se o acórdão citado numa peça existe e diz o que se afirma</span><span class="selo selo-dev">em construção</span></li>
       <li class="sol" data-publico="orgao" data-status="mapa"><span class="sol-nome"><a href="produtos/prestacao-de-contas-de-transferencias.html">Prestação de contas de transferências</a></span><span class="sol-desc">Conferência antes do envio ao concedente</span><span class="selo selo-mapa">no mapa</span></li>
       <li class="sol" data-publico="orgao" data-status="mapa"><span class="sol-nome"><a href="produtos/auditor-de-portal-da-transparencia.html">Auditor de portal da transparência</a></span><span class="sol-desc">Checagem periódica dos critérios exigidos, com evidência</span><span class="selo selo-mapa">no mapa</span></li>
@@ -381,7 +385,7 @@
       <div><dt>LS Licitante</dt><dd>Em produção, com acesso por convite. Em 09/12/2026 entraram a auditoria de edital, a calculadora de exequibilidade, a impugnação a partir da licitação, a análise de concorrente por CNPJ, o radar de prazos e o checklist de habilitação. <a href="produtos/ls-licitante.html">Ver a página do produto</a>.</dd></div>
       <div><dt>CicloGov</dt><dd>Contratos, Planejamento (plano anual com matriz de risco), Determinações, fase preparatória e conferência com o PNCP com código pronto para piloto; ainda sem instalação pública para visita. <a href="produtos/ciclogov.html">Ver a página do produto</a>.</dd></div>
       <div><dt>Banco de Preços LS</dt><dd>Funciona em ambiente privado, sem demonstração pública. <a href="produtos/banco-de-precos.html">Ver a página do produto</a>.</dd></div>
-      <div><dt>Código</dt><dd>O código de todos os produtos é privado. No GitHub ficam públicas só as páginas de apresentação: <a href="https://leandro2025-oficial.github.io/fiscalize/">CicloGov</a>, <a href="https://leandro2025-oficial.github.io/jurisbusca/">pesquisa de jurisprudência</a>, <a href="https://leandro2025-oficial.github.io/licitacao-14133/">gerador de minutas da Lei 14.133</a> e <a href="https://leandro2025-oficial.github.io/ls-busca/">LS Licitante</a>.</dd></div>
+      <div><dt>Código</dt><dd>O código de todos os produtos é privado. No GitHub ficam públicas só as páginas de apresentação: <a href="https://leandro2025-oficial.github.io/fiscalize/">CicloGov</a>, <a href="https://leandro2025-oficial.github.io/jurisbusca/">pesquisa de jurisprudência</a>, <a href="https://leandro2025-oficial.github.io/licitacao-14133/">CicloGov Documentos</a> e <a href="https://leandro2025-oficial.github.io/ls-busca/">LS Licitante</a>.</dd></div>
       <div><dt>Mapa de soluções</dt><dd>Dores estudadas e soluções desenhadas, que entram em construção na ordem em que houver clientes para elas.</dd></div>
       <div><dt>Próximo passo</dt><dd>Pilotos acompanhados de perto, com órgãos e empresas que queiram usar o sistema na rotina e dizer o que falta.</dd></div>
     </dl>
@@ -392,7 +396,8 @@
   <div class="int autor-grade">
     <figure class="autor-foto" data-rola><img src="assets/img/fundador-400.webp" srcset="assets/img/fundador-400.webp 400w, assets/img/fundador-800.webp 800w" sizes="(min-width: 900px) 40vw, 100vw" alt="Leandro Santos, fundador da LS AGI Brasil, de terno azul-marinho e braços cruzados em um escritório" width="400" height="600" loading="lazy" decoding="async"></figure>
     <div class="autor-texto">
-      <h2 class="surge">Feito por quem vive licitação dos dois lados</h2>
+      <h2 class="surge">Feito por quem já esteve dos dois lados da licitação</h2>
+      <p class="lead">No órgão que compra e na empresa que vende.</p>
       <p class="autor-bio">A LS AGI Brasil foi fundada por Leandro Santos, especialista em contratação pública, com nove anos de atuação na área. Ele conduziu e instruiu processos licitatórios de grande porte do lado da administração e acompanha empresas na disputa e na execução de contratos. Os produtos nascem dessa prática: cada função responde a um problema que apareceu em processo real.</p>
       <ul class="autor-numeros" role="list"><li class="surge"><strong>R$ 69,1 mi</strong><span>de relevância na área pública, em 39 processos licitatórios do acervo</span></li><li class="surge"><strong>R$ 72,6 mi</strong><span>em arremates na área privada, em 54 contratos</span></li></ul>
       <p class="nota">Valores levantados pelo fundador. O detalhamento é apresentado em reunião.</p>
@@ -402,7 +407,7 @@
         <div><dt>Ao lado das empresas</dt><dd>Montagem de propostas e documentos de habilitação, recursos e impugnações, e acompanhamento de contratos: aditivo, reajuste e reequilíbrio econômico-financeiro.</dd></div>
         <div><dt>Ensino</dt><dd>Palestrante e coordenador técnico do 1º Congresso de Inovação e Transparência, em 2025, com o tema estudo técnico preliminar e termo de referência.</dd></div>
         <div><dt>Formação</dt><dd>Graduação em Gestão Pública e Processos Gerenciais. Pós-graduação em Direito Público Licitatório (Faculdade Focus) e em Contabilidade, Auditoria e Gestão Tributária (Faculdade Estratego). Estágio em Aquisições, Licitações e Contratos (IEFEx, Exército Brasileiro) e Formação de Pregoeiros e Operadores de Pregão (ENAP). Mestrado em Gestão Pública e Liderança, com especialização em Ciências Políticas, e pós-graduação em Compliance, em andamento.</dd></div>
-        <div><dt>O que construiu</dt><dd>O <a href="produtos/ls-licitante.html">LS Licitante</a>, em produção com acesso por convite; o <a href="produtos/ciclogov.html">CicloGov</a>, pronto para piloto; e as ferramentas <a href="produtos/licitacao-14133.html">licitacao-14133</a> e <a href="produtos/jurisbusca.html">JurisBusca</a>.</dd></div>
+        <div><dt>O que construiu</dt><dd>O <a href="produtos/ls-licitante.html">LS Licitante</a>, em produção com acesso por convite; o <a href="produtos/ciclogov.html">CicloGov</a>, pronto para piloto; e as soluções <a href="produtos/licitacao-14133.html">CicloGov Documentos</a> e <a href="produtos/jurisbusca.html">JurisBusca</a>.</dd></div>
       </dl>
     <p class="autor-links">
         <a href="https://leandro2025-oficial.github.io/Site-Empresas/" rel="noopener">Assessoria para empresas licitantes</a>

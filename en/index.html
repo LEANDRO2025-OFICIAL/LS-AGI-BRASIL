@@ -20,13 +20,17 @@
 <link rel="preload" href="../assets/fontes/serifa-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fontes/plex-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/site.css">
-<link rel="stylesheet" href="../assets/inicio.css">
 <script src="../assets/tema.js"></script>
+<script src="../assets/endereco.js" defer></script>
 <script src="../assets/site.js" defer></script>
-<script src="../assets/papeis.js" defer></script>
 <script src="../assets/inicio.js" defer></script>
 <script src="../assets/corrente.js" defer></script>
 <script src="../assets/mapa.js" defer></script>
+<link rel="stylesheet" href="../assets/abertura.css">
+<link rel="stylesheet" href="../assets/inicio.css">
+<script src="../assets/cena3d.js" defer></script>
+<script src="../assets/cena-tema.js" defer></script>
+<script src="../assets/abertura.js" defer></script>
 </head>
 <body class="inicio">
 <a class="pular" href="#conteudo">Skip to content</a>
@@ -51,10 +55,10 @@
 
 <main id="conteudo">
 
-<section class="cena noite">
-  <div class="cena-fixo">
-    <canvas class="cena-tela" aria-hidden="true"></canvas>
-    <div class="passo passo-abre int">
+<section class="palco3d noite">
+  <div class="palco3d-fixo">
+    <canvas class="palco3d-tela" aria-hidden="true"></canvas>
+    <div class="fala fala-abre">
       <p class="sobretitulo">Brazilian software startup for government and companies</p>
       <h1>Obligations become routine. <br>Routine leaves proof.</h1>
       <div class="abre-pe">
@@ -65,7 +69,7 @@
         </div>
       </div>
     </div>
-    <div class="passo passo-dor int">
+    <div class="fala fala-dor">
       <h2>Many obligations, few tools.</h2>
       <p>The same pain shows up in the public body that buys, in the company that sells and in the private company: complex rules, scattered data and little proof of what was done.</p>
       <ul class="dores" role="list">
@@ -75,11 +79,11 @@
           <li><strong>47%</strong><span>of 511 small and mid-sized companies blame poor financial management for company closures</span><a href="https://www.serasaexperian.com.br/sala-de-imprensa/pmes/47-das-pmes-acreditam-que-ma-gestao-financeira-e-o-principal-motivo-para-fechamento-de-empresas-percentual-superior-ao-da-falta-de-credito-e-carga-tributaria-aponta-pesquisa-da-serasa-experian/" rel="noopener">Serasa Experian, 2026</a></li>
       </ul>
     </div>
-    <div class="passo passo-ordem int">
+    <div class="fala">
       <h2>One procedure. One common base.</h2>
       <p>Since Law 14.133/2021, the federal government, the states and Brazil's 5,570 municipalities follow the same procedure: plan, research prices, run the tender, oversee the contract and record everything in the National Public Procurement Portal. What lives today in loose spreadsheets and physical folders falls into order.</p>
     </div>
-    <div class="passo passo-prova int">
+    <div class="fala">
       <h2>Every act is tied to the one before.</h2>
       <p>Each relevant action is recorded with author, date and a code that chains the record to the previous one. If anyone alters the history, the chain exposes it.</p>
       <a class="botao botao-cheio" href="#prova">Try to tamper with a record</a>
@@ -219,7 +223,7 @@
     <h3>And three more products with running code</h3>
     <ul class="prods" role="list">
       <li class="prod"><h3 class="prod-nome"><a href="produtos/banco-de-precos.html">Banco de Preços LS (Price Database)</a></h3><p class="prod-desc">Price research with data from PNCP and Compras.gov.br, median and exclusion of outlier values.<small>For the public body's procurement office</small></p><span class="selo selo-teste">invite-only demonstration</span></li>
-      <li class="prod"><h3 class="prod-nome"><a href="produtos/licitacao-14133.html">licitacao-14133</a></h3><p class="prod-desc">Command-line tool that generates procurement file drafts (preliminary technical study, terms of reference and others) and runs a critical review to the standard of the Court of Audit.<small>For those who draft the documents of the procurement process</small></p><span class="selo selo-teste">invite-only demonstration</span></li>
+      <li class="prod"><h3 class="prod-nome"><a href="produtos/licitacao-14133.html">CicloGov Documentos</a></h3><p class="prod-desc">Module that drafts the procurement file from the request (preliminary technical study, terms of reference and others) and runs a critical review to the standard of the Court of Audit.<small>For those who draft the documents of the procurement process</small></p><span class="selo selo-teste">invite-only demonstration</span></li>
       <li class="prod"><h3 class="prod-nome"><a href="produtos/jurisbusca.html">JurisBusca</a></h3><p class="prod-desc">Case law search with reading of the ruling by sections and queries to DataJud.<small>For law firms and public attorneys' offices</small></p><span class="selo selo-dev">in development, demonstration database</span></li>
     </ul>
     <p class="nota">"In production" means a live system with invited users. All product code is private; only the presentation pages are public on GitHub.</p>
@@ -285,7 +289,7 @@
       <li class="sol" data-publico="orgao" data-status="piloto"><span class="sol-nome"><a href="produtos/ciclogov.html">Preparatory phase</a></span><span class="sol-desc">Demand, price research, technical study and terms of reference in sequence, as drafts</span><span class="selo selo-piloto">ready for pilot</span></li>
       <li class="sol" data-publico="orgao" data-status="dev"><span class="sol-nome"><a href="produtos/erros-tribunal-de-contas.html">Submission errors to the Court of Audit</a></span><span class="sol-desc">Explains the e-Sfinge inconsistency messages and what to fix</span><span class="selo selo-dev">in development</span></li>
       <li class="sol" data-publico="juridico" data-status="dev"><span class="sol-nome"><a href="produtos/jurisbusca.html">Case law search</a></span><span class="sol-desc">Search and reading of rulings, without inventing precedent. Fictitious demonstration database</span><span class="selo selo-dev">in development</span></li>
-      <li class="sol" data-publico="juridico" data-status="dev"><span class="sol-nome"><a href="produtos/licitacao-14133.html">Law 14.133/2021 draft generator</a></span><span class="sol-desc">Process documents generated from structured data, by command line</span><span class="selo selo-teste">invite-only demonstration</span></li>
+      <li class="sol" data-publico="juridico" data-status="dev"><span class="sol-nome"><a href="produtos/licitacao-14133.html">CicloGov Documentos</a></span><span class="sol-desc">Procurement drafts prepared from the request, up to the tender notice</span><span class="selo selo-teste">invite-only demonstration</span></li>
       <li class="sol" data-publico="juridico" data-status="dev"><span class="sol-nome">Citation checker</span><span class="sol-desc">Checks that the ruling cited in a filing exists and says what is claimed</span><span class="selo selo-dev">in development</span></li>
       <li class="sol" data-publico="orgao" data-status="mapa"><span class="sol-nome"><a href="produtos/prestacao-de-contas-de-transferencias.html">Accountability for transfers</a></span><span class="sol-desc">Check before submission to the granting body</span><span class="selo selo-mapa">on the roadmap</span></li>
       <li class="sol" data-publico="orgao" data-status="mapa"><span class="sol-nome"><a href="produtos/auditor-de-portal-da-transparencia.html">Transparency portal auditor</a></span><span class="sol-desc">Periodic check of the required criteria, with evidence</span><span class="selo selo-mapa">on the roadmap</span></li>
@@ -381,7 +385,7 @@
       <div><dt>LS Licitante</dt><dd>In production, with invite-only access. On December 9, 2026, the tender notice audit, the feasibility calculator, the challenge generated from the tender, the competitor analysis by CNPJ, the deadline radar and the qualification checklist went in. <a href="produtos/ls-licitante.html">See the product page</a>.</dd></div>
       <div><dt>CicloGov</dt><dd>Contracts, Planning (annual plan with risk matrix), Determinations, preparatory phase and PNCP check, with code ready for pilot; no public installation to visit yet. <a href="produtos/ciclogov.html">See the product page</a>.</dd></div>
       <div><dt>Banco de Preços LS</dt><dd>Works in a private environment, with no public demonstration. <a href="produtos/banco-de-precos.html">See the product page</a>.</dd></div>
-      <div><dt>Code</dt><dd>All product code is private. Only the presentation pages are public on GitHub: <a href="https://leandro2025-oficial.github.io/fiscalize/">CicloGov</a>, <a href="https://leandro2025-oficial.github.io/jurisbusca/">case law search</a>, <a href="https://leandro2025-oficial.github.io/licitacao-14133/">Law 14.133/2021 draft generator</a> and <a href="https://leandro2025-oficial.github.io/ls-busca/">LS Licitante</a>.</dd></div>
+      <div><dt>Code</dt><dd>All product code is private. Only the presentation pages are public on GitHub: <a href="https://leandro2025-oficial.github.io/fiscalize/">CicloGov</a>, <a href="https://leandro2025-oficial.github.io/jurisbusca/">case law search</a>, <a href="https://leandro2025-oficial.github.io/licitacao-14133/">CicloGov Documentos</a> and <a href="https://leandro2025-oficial.github.io/ls-busca/">LS Licitante</a>.</dd></div>
       <div><dt>Solutions map</dt><dd>Pain points studied and solutions designed, which enter development in the order in which there are clients for them.</dd></div>
       <div><dt>Next step</dt><dd>Closely supported pilots with public bodies and companies that want to use the system in their daily work and tell us what is missing.</dd></div>
     </dl>
@@ -392,7 +396,8 @@
   <div class="int autor-grade">
     <figure class="autor-foto" data-rola><img src="../assets/img/fundador-400.webp" srcset="../assets/img/fundador-400.webp 400w, ../assets/img/fundador-800.webp 800w" sizes="(min-width: 900px) 40vw, 100vw" alt="Leandro Santos, founder of LS AGI Brasil, in a navy suit with arms crossed in an office" width="400" height="600" loading="lazy" decoding="async"></figure>
     <div class="autor-texto">
-      <h2 class="surge">Made by someone who lives procurement from both sides</h2>
+      <h2 class="surge">Made by someone who has been on both sides of public procurement</h2>
+      <p class="lead">In the public body that buys and in the company that sells.</p>
       <p class="autor-bio">LS AGI Brasil was founded by Leandro Santos, a public procurement specialist with nine years in the field. He has run and prepared large tender processes on the government side and supports companies in bidding and in contract execution. The products come from that practice: each function answers a problem that came up in a real process.</p>
       <ul class="autor-numeros" role="list"><li class="surge"><strong>R$ 69.1 million</strong><span>of relevance in the public sector, across 39 tender processes in the portfolio</span></li><li class="surge"><strong>R$ 72.6 million</strong><span>in winning bids in the private sector, across 54 contracts</span></li></ul>
       <p class="nota">Figures compiled by the founder. The detail is presented in a meeting.</p>
@@ -402,7 +407,7 @@
         <div><dt>Alongside companies</dt><dd>Assembling proposals and qualification documents, appeals and challenges, and contract follow-up: amendments, price adjustments and economic-financial rebalancing.</dd></div>
         <div><dt>Teaching</dt><dd>Speaker and technical coordinator of the 1st Congress on Innovation and Transparency, in 2025, on the topic of the preliminary technical study and terms of reference.</dd></div>
         <div><dt>Education</dt><dd>Undergraduate degree in Public Management and Management Processes. Postgraduate studies in Public Procurement Law (Faculdade Focus) and in Accounting, Auditing and Tax Management (Faculdade Estratego). Internship in Acquisitions, Tenders and Contracts (IEFEx, Brazilian Army) and training for Pregoeiros and Auction Operators (ENAP). Master's in Public Management and Leadership, with a specialization in Political Science, and postgraduate studies in Compliance, both in progress.</dd></div>
-        <div><dt>What he built</dt><dd><a href="produtos/ls-licitante.html">LS Licitante</a>, in production with invite-only access; <a href="produtos/ciclogov.html">CicloGov</a>, ready for pilot; and the tools <a href="produtos/licitacao-14133.html">licitacao-14133</a> and <a href="produtos/jurisbusca.html">JurisBusca</a>.</dd></div>
+        <div><dt>What he built</dt><dd><a href="produtos/ls-licitante.html">LS Licitante</a>, in production with invite-only access; <a href="produtos/ciclogov.html">CicloGov</a>, ready for pilot; and the tools <a href="produtos/licitacao-14133.html">CicloGov Documentos</a> and <a href="produtos/jurisbusca.html">JurisBusca</a>.</dd></div>
       </dl>
     <p class="autor-links">
         <a href="https://leandro2025-oficial.github.io/Site-Empresas/" rel="noopener">Advisory for bidding companies</a>
