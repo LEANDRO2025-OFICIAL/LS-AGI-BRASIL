@@ -248,6 +248,7 @@ html:not(.js) :is(.mapa-controles, .atlas, .corrente-pe, .elo-hash, .medidor) { 
 .autor-foto { margin: 0; overflow: hidden; border-radius: 22px; aspect-ratio: 4 / 5; }
 .autor-foto img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; }
 html.cena-mov .autor-foto img { transform: scale(calc(1.22 - var(--p, 0) * .2)); }
+h2:has(+ .lead + .autor-bio) { margin-bottom: 20px !important; }
 .autor-bio { margin: 28px 0 0; color: var(--suave); font-size: 18px; max-width: 58ch; }
 .autor-numeros { display: grid; gap: 28px; margin: 44px 0 20px; }
 .autor-numeros strong { display: block; font: 600 clamp(48px, 5.6vw, 92px)/.95 var(--serifa); letter-spacing: -.055em; color: var(--azul); }

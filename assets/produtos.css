@@ -102,10 +102,7 @@
 .resumo dd { font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .resumo .dest dd { font-family: var(--serifa); font-size: 26px; line-height: 1; }
 
-/* licitacao-14133: terminal e minuta */
-.term { background: #0d213d; color: #dfe6f3; border-radius: 12px; padding: 16px 18px; font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 13.5px; line-height: 1.7; white-space: pre-wrap; overflow-wrap: anywhere; }
-.term .pr { color: #8fa6d1; user-select: none; }
-.term .sai { color: #a9b6cc; }
+/* CicloGov Documentos: minuta */
 .minuta { border: 1px solid var(--linha); border-radius: 6px; background: var(--fundo); padding: 22px 22px 18px; }
 .minuta-tipo { font-size: 13.5px; color: var(--fraco); }
 .minuta-titulo { font-family: var(--serifa); font-size: 21px; line-height: 1.2; margin: 4px 0 4px; }
