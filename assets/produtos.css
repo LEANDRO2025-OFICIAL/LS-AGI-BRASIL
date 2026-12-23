@@ -153,3 +153,6 @@
 .p-outros p { color: var(--suave); }
 .secao.produtos { padding-bottom: 0; }
 @media (max-width: 600px) { .cesta-svg text { font-size: 19px; } .cesta-svg .t-med { font-size: 21px; } }
+
+/* Sobre o trecho claro do degradê, o tom fraco ficava em 3:1. */
+.p-abertura.noite { --fraco: var(--tinta); }
