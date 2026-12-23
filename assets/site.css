@@ -58,13 +58,49 @@ h1, h2, h3 { font-family: var(--serifa); font-weight: 600; letter-spacing: -.018
 .menu a:hover { color: var(--tinta); }
 .menu .menu-cta { color: var(--fundo); background: var(--tinta); padding: 9px 16px; border-radius: 999px; }
 .menu .menu-cta:hover { color: var(--fundo); background: var(--azul); }
-.menu-botao { display: none; font: inherit; font-size: 15px; font-weight: 500; background: none; border: 1px solid var(--linha); color: var(--tinta); padding: 7px 14px; border-radius: 999px; cursor: pointer; }
+.menu-botao { display: none; align-items: center; gap: 9px; font: inherit; font-size: 15px; font-weight: 500; background: none; border: 1px solid var(--linha); color: var(--tinta); padding: 7px 14px; border-radius: 999px; cursor: pointer; }
+.menu-botao::before { content: ""; width: 15px; height: 9px; background: linear-gradient(currentColor, currentColor) 0 0 / 100% 1.6px no-repeat, linear-gradient(currentColor, currentColor) 0 100% / 100% 1.6px no-repeat; }
+.menu-botao[aria-expanded="true"]::before { height: 1.6px; }
+.menu-botao:hover { border-color: currentColor; }
+@media (min-width: 1201px) {
+  .menu { position: relative; isolation: isolate; }
+  .menu a:not(.menu-cta) { padding: 8px 10px; margin-inline: -10px; border-radius: 8px; }
+  .menu a:active { scale: .96; }
+  /* A marca desliza da seção atual até o item apontado. Sem âncora em CSS, ficam a cor e o traço de sempre. */
+  @supports (anchor-name: --x) {
+    .menu:not(:has(a:not(.menu-cta):is(:hover, :focus-visible))) a[aria-current]:not(.menu-cta), .menu a:not(.menu-cta):is(:hover, :focus-visible) { anchor-name: --item; }
+    .menu::before { content: ""; position: absolute; z-index: -1; opacity: 0; border-radius: 8px; background: color-mix(in srgb, var(--tinta) 10%, transparent); }
+    .menu:has(a:not(.menu-cta):is(:hover, :focus-visible, [aria-current]))::before { position-anchor: --item; inset: anchor(top) anchor(right) anchor(bottom) anchor(left); opacity: 1; }
+  }
+}
 @media (max-width: 1200px) {
-  .menu-botao { display: inline-block; }
-  .menu { display: none; position: absolute; top: var(--topo-alt); left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; background: var(--papel); border-bottom: 1px solid var(--linha); padding: 8px 20px 18px; box-shadow: var(--sombra); }
+  .menu-botao { display: inline-flex; }
+  .menu { display: none; position: absolute; top: var(--topo-alt); left: 0; right: 0; max-height: calc(100dvh - var(--topo-alt)); overflow-y: auto; overscroll-behavior: contain; flex-direction: column; align-items: stretch; gap: 0; background: var(--papel); border-bottom: 1px solid var(--linha); padding: 8px 20px 18px; box-shadow: var(--sombra); }
   .menu.aberto { display: flex; }
-  .menu a { padding: 12px 0; border-bottom: 1px solid var(--linha); font-size: 16px; }
+  .menu a { padding: 14px 10px; border-bottom: 1px solid var(--linha); font-size: 16px; }
+  .menu a:not(.menu-cta):is(:hover, :active) { background: color-mix(in srgb, var(--tinta) 8%, transparent); }
   .menu .menu-cta { margin-top: 14px; text-align: center; border-bottom: 0; }
+  body::after { content: ""; position: fixed; inset: 0; z-index: 19; background: rgb(4 10 20 / .55); opacity: 0; pointer-events: none; }
+  .menu-aberto body::after { opacity: 1; pointer-events: auto; }
+  .menu-aberto { overflow: hidden; }
+}
+@media (max-width: 359px) { .menu-botao::before { display: none; } }
+@media (scripting: none) { .menu-botao { display: none; } .menu { display: flex; flex-wrap: wrap; } }
+@media (prefers-reduced-motion: no-preference) {
+  .menu::before { transition: inset .24s cubic-bezier(.2, .7, .2, 1), opacity .2s; }
+  .menu a { transition: color .2s, background-color .2s, scale .12s; }
+  /* Entre páginas, o cabeçalho fica parado e a marca do menu desliza até o item novo. */
+  @view-transition { navigation: auto; }
+  .topo { view-transition-name: topo; }
+  .menu::before { view-transition-name: menu-marca; }
+  ::view-transition-group(*) { animation-duration: .24s; }
+  .menu-botao, .menu-botao::before { transition: border-color .2s, height .2s; }
+  body::after { transition: opacity .22s; }
+  @media (max-width: 1200px) {
+    .menu { opacity: 0; translate: 0 -10px; transition: opacity .2s, translate .24s cubic-bezier(.2, .7, .2, 1), display .24s allow-discrete; }
+    .menu.aberto { opacity: 1; translate: 0 0; }
+    @starting-style { .menu.aberto { opacity: 0; translate: 0 -10px; } }
+  }
 }
 
 /* Botões */
@@ -124,7 +160,7 @@ html.mov .mov-item { opacity: 0; }
 .topo { transition: border-color .25s, background-color .25s; }
 .marca, .menu a { white-space: nowrap; }
 @media (min-width: 1201px) { .menu { gap: 16px; } .topo-linha { gap: 14px; } }
-.menu a[aria-current="location"] { color: var(--tinta); box-shadow: 0 2px 0 var(--verde); }
+.menu a[aria-current="location"] { color: var(--tinta); box-shadow: inset 0 -2px 0 var(--verde); }
 .menu a[aria-current="page"] { color: var(--tinta); }
 .menu .menu-cta[aria-current] { box-shadow: none; color: var(--fundo); }
 @media (max-width: 1200px) { .menu a[aria-current="location"] { box-shadow: none; border-left: 3px solid var(--verde); padding-left: 10px; } }
