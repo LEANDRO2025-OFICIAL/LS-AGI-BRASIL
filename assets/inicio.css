@@ -2,7 +2,7 @@
 .inicio { --respiro: clamp(84px, 11vw, 176px); font-size: 17px; }
 .inicio .int { max-width: 1520px; padding-inline: clamp(20px, 5vw, 80px); }
 .inicio :is(h1, h2, h3, h4) { margin: 0; text-wrap: balance; }
-.inicio h2 { font-size: clamp(38px, 5.7vw, 92px); line-height: 1; letter-spacing: -.04em; }
+.inicio h2 { font-size: clamp(32px, 4vw, 64px); line-height: 1.04; letter-spacing: -.04em; }
 .inicio section > .int > p, .abre-secao p, .passo p { max-width: 60ch; }
 .inicio section { position: relative; }
 .inicio main { overflow-x: clip; }
@@ -17,7 +17,7 @@
 html.sobre-cena .inicio .topo.noite-atras { background: linear-gradient(var(--fundo), transparent); }
 
 /* Abertura: a cena vem de abertura.css; aqui só o que é desta página */
-.palco3d h1 { font-size: clamp(42px, 7.4vw, 128px) !important; max-width: none !important; }
+.palco3d h1 { font-size: clamp(38px, 5vw, 84px) !important; max-width: none !important; }
 .fala .sobretitulo { margin: 0 0 clamp(14px, 2vh, 26px) !important; color: var(--verde) !important; }
 .fala-abre { justify-content: flex-end !important; }
 .abre-pe { display: grid; gap: 24px 64px; align-items: end; margin-top: clamp(22px, 4vh, 44px); width: 100%; }
@@ -91,7 +91,7 @@ html.cena-mov .elo[data-situacao="solto"]:nth-child(even) { transform: translate
 .plat-licitante { --fundo: #00544b; --papel: #00463f; --suave: #cfe9e2; --fraco: #a9d3c9; --linha: #ffffff33; background: var(--fundo); }
 .plat-orgao { --fundo: #123a86; --papel: #0d2c69; --suave: #d6e2fa; --fraco: #b3c8f0; --linha: #ffffff33; background: var(--fundo); border-radius: 36px 36px 0 0; }
 .plat-topo { display: grid; gap: 40px clamp(32px, 6vw, 110px); align-items: center; }
-.plat h3 { font-size: clamp(58px, 9vw, 156px); line-height: .88; letter-spacing: -.055em; margin: 12px 0 26px; }
+.plat h3 { font-size: clamp(44px, 5.4vw, 92px); line-height: .95; letter-spacing: -.055em; margin: 12px 0 26px; }
 .plat-publico { font-weight: 600; color: var(--suave); }
 .plat-resumo { font-size: clamp(17px, 1.35vw, 21px); color: var(--suave); max-width: 46ch; }
 .plat .selo { background: #ffffff1f; color: #fff; }
@@ -263,7 +263,7 @@ h2:has(+ .lead + .autor-bio) { margin-bottom: 20px !important; }
 
 /* Fecho */
 .final { background: var(--fundo); padding: clamp(100px, 16vw, 240px) 0 clamp(70px, 9vw, 140px); }
-.final h2 { font-size: clamp(52px, 10.4vw, 180px); line-height: .9; letter-spacing: -.055em; }
+.final h2 { font-size: clamp(42px, 6vw, 100px); line-height: .96; letter-spacing: -.055em; }
 .inicio .final p { margin: 34px 0 44px; font-size: clamp(17px, 1.35vw, 21px); color: var(--suave); }
 .final-email { display: inline-block; font: 600 clamp(21px, 4.3vw, 72px)/1.15 var(--serifa); letter-spacing: -.045em; color: var(--verde); text-decoration: none; background: linear-gradient(currentColor, currentColor) 0 100% / 100% 2px no-repeat; padding-bottom: .1em; transition: background-size .6s cubic-bezier(.16, .8, .24, 1); }
 .final-email:hover { background-size: 0 2px; background-position: 100% 100%; }
