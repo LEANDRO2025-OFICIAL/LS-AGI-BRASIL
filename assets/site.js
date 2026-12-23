@@ -29,13 +29,20 @@
   var menu = document.getElementById('menu');
 
   if (botao && menu) {
-    botao.addEventListener('click', function () {
-      var aberto = menu.classList.toggle('aberto');
-      botao.setAttribute('aria-expanded', aberto ? 'true' : 'false');
+    var alternarMenu = function (abrir) {
+      menu.classList.toggle('aberto', abrir);
+      doc.classList.toggle('menu-aberto', abrir);
+      botao.setAttribute('aria-expanded', abrir ? 'true' : 'false');
+    };
+    var foraDoMenu = function (e) { if (!menu.contains(e.target) && !botao.contains(e.target)) alternarMenu(false); };
+    botao.addEventListener('click', function () { alternarMenu(!menu.classList.contains('aberto')); });
+    menu.addEventListener('click', function (e) { if (e.target.closest('a')) alternarMenu(false); });
+    document.addEventListener('click', foraDoMenu);
+    document.addEventListener('focusin', foraDoMenu);
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && menu.classList.contains('aberto')) { alternarMenu(false); botao.focus(); }
     });
-    menu.addEventListener('click', function (e) {
-      if (e.target.tagName === 'A') { menu.classList.remove('aberto'); botao.setAttribute('aria-expanded', 'false'); }
-    });
+    window.addEventListener('resize', function () { if (!botao.offsetWidth) alternarMenu(false); });
   }
 
   function aoRolar() { if (topo) topo.classList.toggle('rolou', window.scrollY > 8); }
