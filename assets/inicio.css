@@ -18,11 +18,13 @@ html.sobre-cena .inicio .topo.noite-atras { background: linear-gradient(var(--fu
 
 /* Abertura: a cena vem de abertura.css; aqui só o que é desta página */
 .palco3d h1 { font-size: clamp(38px, 5vw, 84px) !important; max-width: none !important; }
+.palco3d h1:lang(en) { font-size: clamp(34px, 3.9vw, 66px) !important; }
 .fala .sobretitulo { margin: 0 0 clamp(14px, 2vh, 26px) !important; color: var(--verde) !important; }
 .fala-abre { justify-content: flex-end !important; }
 .abre-pe { display: grid; gap: 24px 64px; align-items: end; margin-top: clamp(22px, 4vh, 44px); width: 100%; }
 .abre-pe .acoes { margin: 0; flex-wrap: nowrap; }
 .fala .abre-pe .lead { margin: 0; max-width: 60ch; }
+.fala .abre-pe .lead:lang(en) { max-width: 52ch; }
 .fala .botao { margin-top: 30px; } .abre-pe .botao { margin-top: 0; }
 @media (min-width: 1100px) { .abre-pe { grid-template-columns: 1fr auto; } }
 @media (max-width: 759px) { .abre-pe .acoes { flex-wrap: wrap; } .abre-pe .botao { padding: 9px 18px; font-size: 15px; } .fala .abre-pe .lead { font-size: 15px; } .fala-dor h2 { font-size: 32px !important; } }
@@ -90,6 +92,8 @@ html.cena-mov .elo[data-situacao="solto"]:nth-child(even) { transform: translate
 .plat { position: sticky; top: var(--sobra, 0px); min-height: 100dvh; padding: calc(var(--topo-alt) + clamp(28px, 4vw, 64px)) 0 clamp(40px, 5vw, 80px); color: var(--tinta); }
 .plat-licitante { --fundo: #00544b; --papel: #00463f; --suave: #cfe9e2; --fraco: #a9d3c9; --linha: #ffffff33; background: var(--fundo); }
 .plat-orgao { --fundo: #123a86; --papel: #0d2c69; --suave: #d6e2fa; --fraco: #b3c8f0; --linha: #ffffff33; background: var(--fundo); border-radius: 36px 36px 0 0; }
+/* Pelo teclado, o painel sai da pilha: senão o painel seguinte cobre o link com foco. */
+.plats:has(:focus-visible) .plat { position: relative; top: 0; }
 .plat-topo { display: grid; gap: 40px clamp(32px, 6vw, 110px); align-items: center; }
 .plat h3 { font-size: clamp(44px, 5.4vw, 92px); line-height: .95; letter-spacing: -.055em; margin: 12px 0 26px; }
 .plat-publico { font-weight: 600; color: var(--suave); }
