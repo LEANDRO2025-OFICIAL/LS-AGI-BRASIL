@@ -8,7 +8,7 @@ Este repositório contém só o site. O código dos produtos é privado.
 
 | Produto | Para quem | Estágio | Página | Código |
 | --- | --- | --- | --- | --- |
-| LS Licitante | Empresas que vendem ao governo | Em produção, acesso por convite | [página](https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/ls-licitante.html) | Privado. Apresentação: [ls-busca](https://leandro2025-oficial.github.io/ls-busca/) |
+| LS Licitante | Empresas que vendem ao governo | Em produção, acesso por convite | [página](https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/ls-licitante.html) | Privado. |
 | CicloGov | Órgãos públicos | Pronto para piloto | [página](https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/ciclogov.html), [site](https://leandro2025-oficial.github.io/fiscalize/) | Privado. Apresentação: [fiscalize](https://leandro2025-oficial.github.io/fiscalize/) |
 | Banco de Preços LS e Cesta Pública | Setor de compras do órgão | Funciona em ambiente privado, demonstração por convite | [página](https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/banco-de-precos.html) | Privado |
 | licitacao-14133 | Quem redige os documentos do processo | Demonstração por convite, linha de comando | [página](https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/licitacao-14133.html), [site](https://leandro2025-oficial.github.io/licitacao-14133/) | Privado |
