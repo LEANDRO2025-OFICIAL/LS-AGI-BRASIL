@@ -1,6 +1,6 @@
 # Segurança
 
-Achou uma falha neste site? Escreva para lslicitacoes22@gmail.com com o endereço da página e os passos para reproduzir. Não abra issue pública com o detalhe da falha.
+Achou uma falha neste site? Escreva para contato@lsagi.com.br com o endereço da página e os passos para reproduzir. Não abra issue pública com o detalhe da falha.
 
 **O que este repositório contém.** Só as páginas de apresentação da LS AGI Brasil. Não há servidor, banco de dados, login, formulário nem chave de acesso. O código das plataformas fica em repositórios privados.
 

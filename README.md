@@ -18,7 +18,7 @@ Cada página de produto diz para quem é, o que faz hoje, o que ainda não faz, 
 
 ## Contato
 
-lslicitacoes22@gmail.com
+contato@lsagi.com.br
 
 Pedidos de convite para o LS Licitante, pilotos do CicloGov e demonstrações do Banco de Preços LS são atendidos por esse e-mail.
 
