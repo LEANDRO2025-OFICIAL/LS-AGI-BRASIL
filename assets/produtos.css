@@ -6,6 +6,9 @@
 
 /* Abertura da página de produto */
 .p-abertura { padding: 36px 0 56px; background: radial-gradient(120% 140% at 88% 0, var(--faixa), var(--fundo) 62%); --faixa: #1b53b8; }
+.p-licitante { --noite: #00463f; --noite-2: #00564c; }
+.p-licitante .selo-publico { background: var(--verde-suave); color: var(--verde); }
+:where(.p-licitante) a { color: var(--verde); }
 .p-licitante .p-abertura { --fundo: #003f38; --papel: #00564c; --faixa: #00917f; }
 .p-orgao .p-abertura, .p-demos .p-abertura { --fundo: #0b2454; --papel: #14397d; }
 .p-abertura + section { padding-top: 56px; }

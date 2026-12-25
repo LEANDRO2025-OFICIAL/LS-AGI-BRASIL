@@ -6,7 +6,7 @@ body {
   --corpo: 18cqi;
   --curva: cubic-bezier(.2,.72,.19,1);
 }
-[data-vitrine="radar"], [data-vitrine="fechamento"], [data-vitrine="secretariado"] { --acento: var(--verde); }
+.p-licitante { --acento: var(--verde); }
 [data-vitrine="tribunal"], [data-vitrine="emergencia"] { --acento: var(--glosa); }
 [data-vitrine="tribunal"] { --corpo: 14.9cqi; }
 [data-vitrine="tribunal"]:lang(en) { --corpo: 12cqi; }
