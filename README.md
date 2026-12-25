@@ -1,6 +1,6 @@
 # LS AGI Brasil
 
-Site institucional da LS AGI Brasil, startup brasileira de software para órgãos públicos e para empresas que vendem ao governo. Publicado pelo GitHub Pages em https://leandro2025-oficial.github.io/LS-AGI-BRASIL/
+Site institucional da LS AGI Brasil, startup brasileira de software para órgãos públicos e para empresas que vendem ao governo. Publicado pelo GitHub Pages em https://lsagi.com.br/
 
 Este repositório contém só o site. O código dos produtos é privado.
 
@@ -8,13 +8,13 @@ Este repositório contém só o site. O código dos produtos é privado.
 
 | Produto | Para quem | Estágio | Página | Código |
 | --- | --- | --- | --- | --- |
-| LS Licitante | Empresas que vendem ao governo | Em produção, acesso por convite | [página](https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/ls-licitante.html) | Privado. |
-| CicloGov | Órgãos públicos | Pronto para piloto | [página](https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/ciclogov.html), [site](https://leandro2025-oficial.github.io/fiscalize/) | Privado. Apresentação: [fiscalize](https://leandro2025-oficial.github.io/fiscalize/) |
-| Banco de Preços LS e Cesta Pública | Setor de compras do órgão | Funciona em ambiente privado, demonstração por convite | [página](https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/banco-de-precos.html) | Privado |
-| licitacao-14133 | Quem redige os documentos do processo | Demonstração por convite, linha de comando | [página](https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/licitacao-14133.html), [site](https://leandro2025-oficial.github.io/licitacao-14133/) | Privado |
-| JurisBusca | Advocacia e procuradorias | Em desenvolvimento, base de demonstração com 24 acórdãos fictícios | [página](https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/jurisbusca.html), [site](https://leandro2025-oficial.github.io/jurisbusca/) | Privado |
+| LS Licitante | Empresas que vendem ao governo | Em produção, acesso por convite | [página](https://lsagi.com.br/produtos/ls-licitante.html) | Privado. |
+| CicloGov | Órgãos públicos | Pronto para piloto | [página](https://lsagi.com.br/produtos/ciclogov.html), [site](https://leandro2025-oficial.github.io/fiscalize/) | Privado. Apresentação: [fiscalize](https://leandro2025-oficial.github.io/fiscalize/) |
+| Banco de Preços LS e Cesta Pública | Setor de compras do órgão | Funciona em ambiente privado, demonstração por convite | [página](https://lsagi.com.br/produtos/banco-de-precos.html) | Privado |
+| licitacao-14133 | Quem redige os documentos do processo | Demonstração por convite, linha de comando | [página](https://lsagi.com.br/produtos/licitacao-14133.html), [site](https://leandro2025-oficial.github.io/licitacao-14133/) | Privado |
+| JurisBusca | Advocacia e procuradorias | Em desenvolvimento, base de demonstração com 24 acórdãos fictícios | [página](https://lsagi.com.br/produtos/jurisbusca.html), [site](https://leandro2025-oficial.github.io/jurisbusca/) | Privado |
 
-Cada página de produto diz para quem é, o que faz hoje, o que ainda não faz, o estágio e como ter acesso. O mapa completo de soluções, com o que está no ar, em construção e apenas desenhado, fica na [página inicial](https://leandro2025-oficial.github.io/LS-AGI-BRASIL/#mapa).
+Cada página de produto diz para quem é, o que faz hoje, o que ainda não faz, o estágio e como ter acesso. O mapa completo de soluções, com o que está no ar, em construção e apenas desenhado, fica na [página inicial](https://lsagi.com.br/#mapa).
 
 ## Contato
 
@@ -36,7 +36,7 @@ Com movimento reduzido, sem WebGL2 ou sem JavaScript, todo o conteúdo continua 
 
 ## Segurança
 
-Só recursos do próprio site, sem scripts de terceiros, código embutido, formulário, cookie ou chamada de rede. A política de conteúdo (CSP) é a mesma em todas as páginas e exige Trusted Types. Os caminhos são relativos, para funcionar sob `/LS-AGI-BRASIL/`. Regras e contato em [SECURITY.md](SECURITY.md).
+Só recursos do próprio site, sem scripts de terceiros, código embutido, formulário, cookie ou chamada de rede. A política de conteúdo (CSP) é a mesma em todas as páginas e exige Trusted Types. Os caminhos são relativos, menos na página 404, que o GitHub serve em qualquer endereço. Regras e contato em [SECURITY.md](SECURITY.md).
 
 A trava roda a cada pull request e também no computador, sem instalar nada (Node 22 ou mais novo):
 

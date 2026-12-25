@@ -18,7 +18,7 @@ const desenhos = arquivos.filter((f) => f.endsWith('.svg'));
 const folhas = arquivos.filter((f) => f.endsWith('.css'));
 
 const CSP = "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'; upgrade-insecure-requests";
-const DESTINOS = new Set(['leandro2025-oficial.github.io', 'portal.tcu.gov.br', 'www.serasaexperian.com.br']);
+const DESTINOS = new Set(['leandro2025-oficial.github.io', 'lsagi.com.br', 'orgaos.lsagi.com.br', 'empresas.lsagi.com.br', 'portal.tcu.gov.br', 'www.serasaexperian.com.br']);
 const EMAIL = 'lslicitacoes22@gmail.com';
 // Iguais aos arquivos do pacote gsap@3.15.1 no npm.
 const BIBLIOTECAS = {
@@ -61,7 +61,7 @@ test('recursos só do próprio site; links externos só para destinos conhecidos
   cada(paginas, (s) => [...s.matchAll(/<([a-z]+)\b[^>]*?[\s"'](href|src|srcset|poster|action|data)\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi)].map(([tag, nome, , valor]) => {
     const alvo = new URL(valor.replace(/^["']|["']$/g, '').trim(), 'https://site.interno/');
     if (alvo.host === 'site.interno' || alvo.protocol === 'mailto:') return;
-    const doProprio = alvo.href.startsWith('https://leandro2025-oficial.github.io/LS-AGI-BRASIL/');
+    const doProprio = alvo.href.startsWith('https://lsagi.com.br/');
     if (nome.toLowerCase() === 'a' ? !DESTINOS.has(alvo.host) : !(doProprio && /rel="(canonical|alternate)"/.test(tag))) return `${nome} aponta para ${alvo.href}`;
   }));
   cada(folhas, (s) => [...s.matchAll(/url\(["']?(?:https?:|\/\/|data:)[^)]*/g)].map((m) => m[0]));
@@ -95,7 +95,7 @@ test('links internos e âncoras existem', () => {
   cada(paginas, (s, f) => [...s.matchAll(/(?:href|src)="([^"]+)"/g)].map((m) => {
     if (/^(https:|mailto:)/.test(m[1])) return;
     const [caminho, ancora] = m[1].split('#');
-    let alvo = caminho.startsWith('/LS-AGI-BRASIL/') ? caminho.slice(15) : caminho ? join(dirname(f), caminho) : f;
+    let alvo = caminho.startsWith('/') ? caminho.slice(1) : caminho ? join(dirname(f), caminho) : f;
     if (alvo === '' || alvo === '.' || alvo.endsWith('/')) alvo = join(alvo, 'index.html');
     if (!existsSync(join(RAIZ, alvo))) return `não existe ${m[1]}`;
     if (ancora && !ler(alvo).includes(`id="${ancora}"`)) return `sem âncora ${m[1]}`;
