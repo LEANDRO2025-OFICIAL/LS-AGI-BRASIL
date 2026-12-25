@@ -1,0 +1,8 @@
+/* Cada contrato concluído aponta para um atestado em forma de folha com fita; o que não tem fica âmbar. */
+.caixa { fill: var(--papel); stroke: var(--azul); stroke-width: 2; }
+.folha { fill: var(--papel); stroke: var(--linha); stroke-width: 1.5; }
+.folha.ambar { stroke: var(--ambar); stroke-width: 2; }
+.fita { fill: none; stroke: var(--verde); stroke-width: 3; stroke-linecap: round; }
+.fita-no { fill: var(--verde); stroke: var(--papel); stroke-width: 2; }
+.alerta { fill: none; stroke: var(--ambar); stroke-width: 3; stroke-dasharray: 6 4; }
+.peq { font-size: 14px; }

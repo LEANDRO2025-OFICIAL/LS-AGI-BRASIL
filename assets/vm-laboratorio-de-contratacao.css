@@ -1,0 +1,12 @@
+/* A folha do exercício recebe marcas na margem e a turma aparece com o progresso de cada um. */
+.folha { fill: var(--papel); stroke: var(--azul); stroke-width: 2; }
+.trilha { fill: var(--linha); }
+.barra { fill: var(--azul); }
+.barra.meio { fill: var(--verde); }
+.barra.baixo { fill: var(--ambar); }
+.sublinha { fill: none; stroke: var(--ambar); stroke-width: 2.5; stroke-linecap: round; }
+.ponto { fill: none; stroke: var(--ambar); stroke-width: 3; }
+.peq { font-size: 14px; }
+html.mov .vm-ativo .sublinha { stroke-dasharray: 1; stroke-dashoffset: 0; transition: stroke-dashoffset .8s ease; }
+html.mov .vm-ativo [data-etapa="0"] .sublinha { stroke-dashoffset: 1; }
+.vm-palco .titulo-f { font-weight: 600; }

@@ -1,0 +1,5 @@
+/* A marca de vez passa de um credenciado ao seguinte. */
+.cartao { fill: var(--papel); stroke: var(--linha); stroke-width: 1.5; }
+.falta { fill: none; stroke: var(--ambar); stroke-width: 2; stroke-dasharray: 5 3; }
+.vez { transform: translateX(150px); }
+html.mov .vm-ativo [data-etapa="2"] .vez { transform: none; }

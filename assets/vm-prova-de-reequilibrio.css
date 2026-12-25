@@ -1,0 +1,8 @@
+/* Três elos encadeados formam o dossiê; o elo sem documento fica âmbar. */
+.elo { fill: var(--papel); stroke: var(--azul); stroke-width: 2.5; }
+.anel { fill: none; stroke: var(--verde); stroke-width: 3; }
+.alerta { fill: none; stroke: var(--ambar); stroke-width: 3; stroke-dasharray: 6 4; }
+.colchete { fill: none; stroke: var(--azul); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 0; }
+.peq { font-size: 14px; }
+html.mov .vm-ativo .colchete { transition: stroke-dashoffset .9s ease; }
+html.mov .vm-ativo [data-etapa="0"] .colchete { stroke-dashoffset: 1; }

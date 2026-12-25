@@ -1,0 +1,27 @@
+.vr-corpo { display: grid; gap: 20px;  }
+@media (min-width: 860px) { .vr-corpo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center;  gap: 36px; } }
+.vr-svg { display: block; width: 100%; max-width: 490px; height: auto; margin: 0 auto; background: var(--noite); border-radius: 50%; }
+.vr-aneis circle, .vr-aneis line { stroke: #8eacbc; stroke-opacity: .8; stroke-width: 1; }
+.vr-aneis circle { stroke-dasharray: 3 5; }
+.vr-rot { transform-origin: 170px 170px; transform-box: view-box; }
+.vr-feixe { fill: #83f2d6; fill-opacity: .28; }
+.vr-braco { stroke: #83f2d6; stroke-width: 1.5; }
+.vr-centro { fill: #83f2d6; }
+.vr-lado p { margin: 0 0 12px; font-size: 16px; line-height: 1.45; color: var(--suave); }
+.vr-lado b { color: var(--tinta); font-weight: 600; }
+.vr-perfil { padding: 10px 12px; border-left: 3px solid var(--azul); background: var(--azul-suave); border-radius: 0 8px 8px 0; }
+.vr-lista { list-style: none; counter-reset: v; display: grid; gap: 0; margin: 0 0 12px; border-top: 1px solid var(--linha); }
+.radar .vr-lista li { display: block; border-top: none; counter-increment: v; position: relative; padding: 10px 0 10px 40px; border-bottom: 1px solid var(--linha); font-size: 16px; color: var(--suave); }
+.vr-lista li::before { content: counter(v); position: absolute; left: 0; top: 9px; width: 26px; height: 26px; border-radius: 50%; background: var(--verde); color: var(--papel); font-size: 13px; font-weight: 600; text-align: center; line-height: 26px; }
+.vr-lista b { color: var(--tinta); }
+.vr-nota { font-size: 13.5px !important; }
+.vr-rot { transform: rotate(var(--angulo, 0deg)); }
+.vr-escala { stroke: #acbccf; stroke-width: 6; stroke-dasharray: 1 5; }
+.pt { transform-box: fill-box; transform-origin: center; --origem: scale(.35); }
+.pt circle { r: 13px; fill: #f3c176; stroke: var(--noite); stroke-width: 2; }
+.pt text { font: 600 13px var(--sans); fill: #081526; }
+.pt.casa circle { fill: #81ebce; }
+.pt:is(:hover,.realce) circle { stroke: white; stroke-width: 3; r: 16px; }
+.vr-lista li { --origem: translateX(16px); }
+html.mov [data-cena] .radar:is([data-fase="0"],[data-fase="1"]) .pt circle { fill: #f3c176; }
+html.mov [data-cena] .radar:is([data-fase="0"],[data-fase="1"]) .vr-perfil { background: transparent; border-color: var(--linha); }

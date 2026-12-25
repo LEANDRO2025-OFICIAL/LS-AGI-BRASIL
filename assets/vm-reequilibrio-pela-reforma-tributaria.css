@@ -1,0 +1,10 @@
+/* Planilha com duas colunas de tributação; a diferença por item vira a minuta. */
+.grade { fill: var(--papel); stroke: var(--azul); stroke-width: 2; }
+.folha { fill: var(--papel); stroke: var(--ambar); stroke-width: 2; }
+.b-ant { fill: var(--azul); }
+.b-nov { fill: var(--verde); }
+.b-dif { fill: var(--ambar); }
+.peq { font-size: 14px; }
+html.mov .vm-ativo .b-ant, html.mov .vm-ativo .b-nov, html.mov .vm-ativo .b-dif { transform-box: fill-box; transform-origin: left; transition: transform .7s ease; }
+html.mov .vm-ativo [data-etapa="1"] .b-ant { transform: scaleX(0); }
+.liga { fill: none; stroke: var(--ambar); stroke-width: 2; stroke-linecap: round; }

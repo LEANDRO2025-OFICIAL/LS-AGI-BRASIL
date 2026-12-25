@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<title>Stalled works | From the cause of the stoppage to resuming the project | LS AGI Brasil</title>
+<meta name="description" content="Stalled works: a per-project dashboard for public bodies showing the cause of the stoppage, the open issues and the path to resuming. On the map, still being designed.">
+<link rel="canonical" href="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/en/produtos/obras-paralisadas.html">
+<link rel="alternate" hreflang="pt-BR" href="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/obras-paralisadas.html">
+<link rel="alternate" hreflang="en" href="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/en/produtos/obras-paralisadas.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Stalled works | From the cause of the stoppage to resuming the project">
+<meta property="og:description" content="Stalled works: a per-project dashboard for public bodies showing the cause of the stoppage, the open issues and the path to resuming. On the map, still being designed.">
+<meta property="og:url" content="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/en/produtos/obras-paralisadas.html">
+<meta property="og:locale" content="en_US">
+<meta name="theme-color" content="#08162b">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fontes/serifa-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fontes/plex-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/produtos.css">
+<link rel="stylesheet" href="../../assets/vm-cena.css">
+<link rel="stylesheet" href="../../assets/vm-obras.css">
+<script src="../../assets/tema.js"></script>
+<script src="../../assets/endereco.js" defer></script>
+<script src="../../assets/vendor/gsap.min.js" defer></script>
+<script src="../../assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../../assets/site.js" defer></script>
+<script src="../../assets/movimento.js" defer></script>
+<script src="../../assets/vm-cena.js" defer></script>
+</head>
+<body data-vitrine="obras" class="p-orgao">
+<a class="pular" href="#conteudo">Skip to content</a>
+
+<header class="topo" id="topo">
+  <div class="int topo-linha">
+    <a class="marca" href="../index.html" aria-label="LS AGI Brasil, home page">LS AGI <span>Brasil</span></a>
+    <div class="controles">
+      <button class="tema-botao" type="button" data-rotulo-escuro="Dark mode" data-rotulo-claro="Light mode">Dark mode</button>
+      <a class="idioma" href="../../produtos/obras-paralisadas.html" hreflang="pt-BR" lang="pt-BR" aria-label="PT, versão em português">PT</a>
+    </div>
+    <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" class="menu" aria-label="Products">
+      <a href="ls-licitante.html">LS Licitante</a>
+      <a href="ciclogov.html">CicloGov</a>
+      <a href="banco-de-precos.html">Price Bank</a>
+      <a href="licitacao-14133.html">CicloGov Documentos</a>
+      <a href="jurisbusca.html">JurisBusca</a>
+      <a href="demonstracoes.html">Walkthroughs</a>
+      <a class="menu-cta" href="../index.html#contato">Contact us</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<section class="p-abertura noite">
+  <div class="int">
+    <p class="p-volta"><a href="../index.html#produtos">All products</a></p>
+    <div class="p-grade">
+      <div>
+        <p class="p-publico">For public bodies with stalled works</p>
+        <h1 class="longo"><span class="linha">Stalled</span> <span class="linha">works</span></h1>
+        <p class="lead">A per-project dashboard for the public body: it shows why the work stopped, what is still pending and the path to resuming it.</p>
+      </div>
+      <div class="gravura" aria-hidden="true" data-inicial="S">
+        <svg viewBox="0 0 560 420" focusable="false">
+          <use class="fundo" href="../../assets/vm-gravuras.svg#obras-fundo"/>
+          <use class="frente" href="../../assets/vm-gravuras.svg#obras-frente"/>
+        </svg>
+      </div>
+      <dl class="ficha">
+        <div><dt>Status</dt><dd><span class="selo selo-mapa">on the map</span> Solution being designed, no pilot yet</dd></div>
+        <div><dt>For whom</dt><dd>Project managers, engineering, legal and internal control</dd></div>
+        <div><dt>Delivers</dt><dd>One dashboard per project</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="o-cena" aria-labelledby="o-cena-t">
+  <div class="int">
+    <figure class="obra" id="obra" data-fase="4">
+      <div class="obra-topo"><h2 id="o-cena-t">The timeline of one project</h2><span class="obra-aviso">illustration, fictitious project</span></div>
+      <svg class="fio" viewBox="0 0 1000 42" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <use href="#percurso"/>
+        <path id="percurso" pathLength="1" d="M0 32H377L401 8H586L610 32H1000"/>
+        <rect width="1000" height="42"/>
+      </svg>
+      <ol class="trilha">
+        <li class="no no-1" data-f="1"><span class="pino" aria-hidden="true"></span><div class="no-txt"><h3>Contract signed</h3><p>The project enters the dashboard with scope and deadline.</p></div></li>
+        <li class="no no-2" data-f="1"><span class="pino" aria-hidden="true"></span><div class="no-txt"><h3>Works under way</h3><p>Measurements follow the expected pace.</p></div></li>
+        <li class="no no-3 no-trava" data-f="2"><span class="pino" aria-hidden="true"></span><div class="no-txt"><h3>The work stops</h3><p class="causa"><b>Cause recorded:</b> the design did not account for the real condition of the ground.</p></div></li>
+        <li class="no no-4 no-pend" data-f="3"><span class="pino" aria-hidden="true"></span><div class="no-txt"><h3>Open issues</h3>
+          <p class="pend"><span class="marca-p" aria-hidden="true"></span>Design revised and accepted by the body.</p>
+          <p class="pend"><span class="marca-p" aria-hidden="true"></span>Amendment formalized with the contractor.</p>
+          <p class="pend"><span class="marca-p" aria-hidden="true"></span>Authorization from the responsible body issued.</p>
+        </div></li>
+        <li class="no no-5" data-f="4"><span class="pino" aria-hidden="true"></span><div class="no-txt"><h3>Work resumed</h3><p>Issues resolved, the line reconnects and measurements resume.</p></div></li>
+      </ol>
+      <figcaption class="obra-legenda">Scroll to watch the project advance, stall and come back. The names, causes and steps above are invented for illustration.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="p-fatos">
+  <div class="int">
+    <dl class="estagio-lista">
+      <div><dt>The problem</dt><dd><p>A stalled project rarely stops for a single reason, and the explanation tends to be scattered across letters, spreadsheets and the memory of whoever followed it. The scale is large: 11,469 of 22,621 federal works were stalled, according to a survey by the TCU (TCU, news item of 07/30/2025).</p></dd></div>
+      <div><dt>How it will work</dt><dd>
+        <p><b>1. Register the project.</b> The body provides what it already has: contract, scope, measurements, documents.</p>
+        <p><b>2. Record the cause of the stoppage.</b> One main cause, with a date and the evidence behind it, in place of several loose versions.</p>
+        <p><b>3. List the open issues.</b> Each issue gets an owner, a deadline and a status, and stays tied to the cause.</p>
+        <p><b>4. Follow the path to resuming.</b> The dashboard shows what is left to close and what depends on another sector or another body.</p>
+      </dd></div>
+      <div><dt>What the body gets</dt><dd><p>A dashboard per project, with the cause of the stoppage, the list of open issues and the likely order for clearing them. It serves the follow-up meeting, the reply to oversight and whoever takes over a project midway and needs to understand its history without rebuilding it.</p></dd></div>
+      <div><dt>Honest limits</dt><dd><p>The solution is on the map and still being designed: there is no live system, no client and no pilot. The dashboard organizes and shows what the body provides; the responsible team decides the cause, the amendment and the resumption, and the dashboard does not replace a technical report or a legal opinion. The timeline above is an illustration with a fictitious project.</p></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="secao contato p-acesso" id="acesso">
+  <div class="int contato-caixa">
+    <h2>Contact</h2>
+    <p>If your body has stalled works and wants to help shape this dashboard, write telling us how many projects you follow and what blocks you most today: paperwork, contract or permits.</p>
+    <div class="p-acesso-links">
+      <a class="botao botao-claro" href="mailto:lslicitacoes22@gmail.com?subject=Stalled%20works">Write to lslicitacoes22@gmail.com</a>
+    </div>
+  </div>
+</section>
+
+<section class="p-outros">
+  <div class="int">
+    <p>Other LS AGI Brasil products</p>
+    <ul>
+        <li><a href="ciclogov.html">CicloGov</a></li>
+        <li><a href="ls-licitante.html">LS Licitante</a></li>
+        <li><a href="banco-de-precos.html">Price Bank</a></li>
+        <li><a href="../index.html#mapa">Solutions map</a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="int rodape-linha">
+    <p><span class="marca marca-rodape">LS AGI <span>Brasil</span></span> Solutions for public bodies and companies.</p>
+    <p class="rodape-nota">Examples and dashboards on this page use fictitious data. © LS AGI Brasil. All rights reserved. Texts, screens and code may not be copied without written permission.</p>
+  </div>
+</footer>
+</body>
+</html>

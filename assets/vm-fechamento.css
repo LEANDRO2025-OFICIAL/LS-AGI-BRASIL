@@ -1,0 +1,40 @@
+/* A cinta envolve só os três pares conferidos. Os recibos continuam legíveis. */
+.vm-palco { height: 548px; }
+.vm-palco .papel {
+  width: 43%; padding: 9px 7px; min-height: 68px; top: 0; left: 0;
+  transform: translate(var(--x),var(--y));
+}
+.p-a1, .p-b1, .p-c1, .p-x1 { --x: 5cqi; }
+.p-a2, .p-b2, .p-c2, .p-x2 { --x: 52cqi; }
+.vm-palco :is(.p-a2,.p-b2,.p-c2) { border-left-color: var(--verde); }
+.p-a1, .p-a2 { --y: 94px; --r: -5deg; }
+.p-b1, .p-b2 { --y: 196px; --r: 4deg; }
+.p-c1, .p-c2 { --y: 298px; --r: -3deg; }
+.papel:nth-child(even) { --desvio: -20px; }
+.vm-palco .pendente { --y: 436px; --r: 3deg; background: var(--ambar-suave); border-left: 4px dashed var(--ambar); }
+.pacote {
+  position: absolute; inset: 0 0 auto; height: 401px; padding: 14px 5%;
+  background: var(--noite); box-shadow: 0 7px 0 var(--sinal); color: #fffdf9;
+  font: 600 clamp(19px,4cqi,26px)/1.1 var(--serifa); transform-origin: bottom;
+}
+.pacote::after { content: ""; display: block; height: 6px; margin-top: 12px; background: repeating-linear-gradient(120deg,#f2b669 0 2px,transparent 2px 5px); }
+.vm-pend { position: absolute; top: 520px; width: 100%; text-align: center; color: var(--ambar); font-size: 14px; font-weight: 600; }
+.par {
+  position: absolute; left: calc(50% - 11px); height: 22px; width: 22px; z-index: 2;
+  border-radius: 50%; background: var(--verde); border: 1px solid var(--papel);
+}
+.par::after { content: ""; display: block; margin: 3px 7px; width: 5px; height: 10px; border: solid var(--papel); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.par-a { top: 118px; }
+.par-b { top: 220px; }
+.par-c { top: 322px; }
+html.mov [data-cena] [data-etapa="0"] .papel { transform: translate(var(--x),calc(var(--y) - 42px + var(--desvio,0px))) rotate(var(--r)); }
+html.mov [data-cena] [data-etapa="0"] :is(.par,.vm-pend) { opacity: 0; transform: scale(.7); }
+html.mov [data-cena] .vm-gesto:not([data-etapa="3"]) .pacote { opacity: 0; transform: scaleY(.05); }
+html.mov [data-cena] [data-etapa="2"] .papel:not(.pendente) { transform: translate(28cqi,calc(100px + var(--y) * .34)) rotate(var(--r)); }
+html.mov [data-cena] [data-etapa="2"] .par { opacity: 0; }
+html.mov [data-cena] .vm-palco :is(.p-b1,.p-b2,.par-b) { transition-delay: .06s; }
+html.mov [data-cena] .vm-palco :is(.p-c1,.p-c2,.par-c) { transition-delay: .12s; }
+@media (max-width: 450px) {
+  .vm-palco .papel { padding: 7px 5px; font-size: 12px; }
+  .vm-palco .barras { height: 5px; }
+}

@@ -1,0 +1,9 @@
+/* Duas versões lado a lado, caso a caso, e a cancela de publicação. */
+.vazio { fill: none; stroke: var(--linha); stroke-width: 1.5; }
+.ok { fill: var(--verde); }
+.mau { fill: var(--ambar); }
+.divisor { stroke: var(--linha); stroke-width: 1.5; stroke-dasharray: 4 4; }
+.poste { stroke: var(--azul); stroke-width: 4; stroke-linecap: round; }
+.braco { stroke: var(--ambar); stroke-width: 6; stroke-linecap: round; }
+.braco.aberta { stroke: var(--verde); }
+.peq { font-size: 14px; }

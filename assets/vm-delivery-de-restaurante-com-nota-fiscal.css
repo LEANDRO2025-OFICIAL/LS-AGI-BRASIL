@@ -1,0 +1,7 @@
+/* O pedido vira nota, o XML segue para a pasta do contador e o pedido sem nota fica em âmbar. */
+.sacola { fill: var(--papel); stroke: var(--azul); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.sacola.ambar { stroke: var(--ambar); }
+.seta { fill: none; stroke: var(--azul); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 0; }
+.alerta { fill: none; stroke: var(--ambar); stroke-width: 3; stroke-dasharray: 6 4; }
+.peq { font-size: 14px; }
+html.mov .vm-ativo .seta { transition: stroke-dashoffset .9s ease; }

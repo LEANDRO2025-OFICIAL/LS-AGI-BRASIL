@@ -1,0 +1,50 @@
+/* Cada pilar sustenta o trecho de pista até o próximo. */
+.trilha { margin: 0; padding: 0; border: 0; list-style: none; }
+.no { position: relative; display: grid; grid-template-columns: 34px 1fr; gap: 14px; padding-bottom: 32px; }
+.no:last-child { padding-bottom: 0; }
+.no:not(:last-child)::before {
+  content: ""; position: absolute; top: 17px; left: 15px; width: 4px; height: 100%;
+  background: var(--verde); transform-origin: top;
+}
+.pino {
+  position: relative; display: block; width: 34px; height: 34px; border: 2px solid var(--verde);
+  border-radius: 50%; background: var(--papel); padding: 6px;
+}
+.pino::after { content: ""; display: block; height: 100%; border-radius: 50%; background: var(--verde); }
+.no-trava .pino { border-color: var(--glosa); }
+.no-trava .pino::after { border-radius: 0; background: repeating-linear-gradient(120deg,var(--glosa) 0 3px,transparent 3px 5px); }
+.no-5 .pino { background: var(--verde); }
+.no-5 .pino::after { background: var(--papel); }
+.no-txt h3 { font-size: 23px; line-height: 1.12; margin: 3px 0 10px; color: var(--tinta); }
+.no-txt p { font-size: 16px; line-height: 1.48; }
+.causa { border-left: 3px solid var(--glosa); padding-left: 10px; }
+.causa b { color: var(--glosa); }
+.pend { display: grid; grid-template-columns: 18px 1fr; gap: 8px; margin-top: 10px; }
+.marca-p { width: 17px; height: 17px; margin-top: 3px; border: 2px solid var(--verde); background: var(--verde); }
+.marca-p::after { content: ""; display: block; margin-left: 4px; width: 4px; height: 9px; border: solid var(--papel); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.no:is(:focus-visible,:hover) .pino { outline: 2px solid var(--tinta); outline-offset: 4px; }
+@media (min-width: 980px) {
+  .trilha { display: grid; grid-template-columns: 1fr 1fr 1fr 1.38fr 1fr; }
+  .no { display: block; padding: 0 20px 0 0; }
+  .no:not(:last-child)::before { left: 17px; top: 15px; width: 100%; height: 4px; transform-origin: left; }
+  .no-txt { margin-top: 22px; }
+}
+html.mov [data-cena] .no::before, html.mov [data-cena] .pino { transition: transform .48s var(--curva); }
+html.mov [data-cena] .no:has(+ .no .no-txt:not(.visivel))::before { transform: scale(.04); }
+html.mov [data-cena] .obra:not([data-fase="4"]) .no-trava::before { background: repeating-linear-gradient(45deg,var(--glosa) 0 4px,transparent 4px 8px); }
+html.mov [data-cena] .obra:not([data-fase="4"]) .marca-p { border-color: var(--glosa); background: var(--papel); }
+html.mov [data-cena] .obra:is([data-fase="2"],[data-fase="3"]) .no-trava .pino { transform: scale(1.32) rotate(90deg); }
+html.mov [data-cena] .obra:not([data-fase="4"]) .no-5 .pino { background: var(--papel); }
+.no .no-txt { --origem: translateY(16px); }
+
+/* O vão sobre a parada desce até encaixar nos dois pilares. */
+@media (min-width: 980px) {
+  .no-trava::after {
+    content: ""; position: absolute; top: 4px; left: 38px; right: 4px; height: 11px;
+    border-block: 2px solid var(--verde);
+    background: repeating-linear-gradient(55deg,transparent 0 8px,var(--verde) 8px 10px);
+  }
+  html.mov [data-cena] .no-trava::after { transition: transform .54s var(--curva), opacity .34s; }
+  html.mov [data-cena] .obra:not([data-fase="4"]) .no-trava::after { transform: translateY(-24px); }
+  html.mov [data-cena] .obra:is([data-fase="0"],[data-fase="1"]) .no-trava::after { opacity: 0; }
+}

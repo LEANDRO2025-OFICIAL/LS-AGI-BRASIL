@@ -1,0 +1,11 @@
+/* O briefing vira planta e itens, e a minuta termina na mão de quem assina. */
+.quadro { fill: var(--papel); stroke: var(--linha); stroke-width: 1.5; }
+.texto { fill: var(--linha); }
+.planta { fill: none; stroke: var(--azul); stroke-width: 2.5; stroke-linejoin: round; }
+.item { fill: var(--verde); }
+.seta { fill: none; stroke: var(--suave); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.selo-min { fill: var(--ambar-suave); stroke: var(--ambar); stroke-width: 2; stroke-dasharray: 6 4; }
+.peq { font-size: 14px; }
+.vm-palco .planta { stroke-dasharray: 1; stroke-dashoffset: 0; }
+html.mov .vm-ativo .planta { transition: stroke-dashoffset .9s ease; }
+html.mov .vm-ativo :is([data-etapa="0"], [data-etapa="1"]) .planta { stroke-dashoffset: 1; }

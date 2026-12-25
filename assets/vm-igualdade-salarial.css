@@ -1,0 +1,7 @@
+/* As barras de cada cargo crescem lado a lado e a diferença é medida. */
+.g1 { fill: var(--azul); }
+.g2 { fill: var(--verde); }
+.peq { font-size: 14px; }
+.vm-palco .g1, .vm-palco .g2 { transform-box: fill-box; transform-origin: left; }
+html.mov .vm-ativo [data-etapa="0"] .segunda .g1,
+html.mov .vm-ativo [data-etapa="0"] .segunda .g2 { transform: scaleX(.2); }

@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<title>Ordem cronológica de pagamentos | Fila por fonte e categoria | LS AGI Brasil</title>
+<meta name="description" content="Ordem cronológica de pagamentos: fila por fonte de recurso e por categoria de contrato, com exceções justificadas e publicação mensal, para órgãos públicos. Solução no mapa, ainda em desenho.">
+<link rel="canonical" href="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/ordem-cronologica.html">
+<link rel="alternate" hreflang="pt-BR" href="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/ordem-cronologica.html">
+<link rel="alternate" hreflang="en" href="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/en/produtos/ordem-cronologica.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ordem cronológica de pagamentos | Fila por fonte e categoria">
+<meta property="og:description" content="Ordem cronológica de pagamentos: fila por fonte de recurso e por categoria de contrato, com exceções justificadas e publicação mensal, para órgãos públicos. Solução no mapa, ainda em desenho.">
+<meta property="og:url" content="https://leandro2025-oficial.github.io/LS-AGI-BRASIL/produtos/ordem-cronologica.html">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#08162b">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fontes/serifa-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fontes/plex-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/produtos.css">
+<link rel="stylesheet" href="../assets/vm-cena.css">
+<link rel="stylesheet" href="../assets/vm-ordem.css">
+<script src="../assets/tema.js"></script>
+<script src="../assets/endereco.js" defer></script>
+<script src="../assets/vendor/gsap.min.js" defer></script>
+<script src="../assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="../assets/site.js" defer></script>
+<script src="../assets/movimento.js" defer></script>
+<script src="../assets/vm-cena.js" defer></script>
+</head>
+<body data-vitrine="ordem" class="p-orgao">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo" id="topo">
+  <div class="int topo-linha">
+    <a class="marca" href="../index.html" aria-label="LS AGI Brasil, página inicial">LS AGI <span>Brasil</span></a>
+    <div class="controles">
+      <button class="tema-botao" type="button" data-rotulo-escuro="Modo escuro" data-rotulo-claro="Modo claro">Modo escuro</button>
+      <a class="idioma" href="../en/produtos/ordem-cronologica.html" hreflang="en" lang="en" aria-label="EN, English version">EN</a>
+    </div>
+    <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" class="menu" aria-label="Produtos">
+      <a href="ls-licitante.html">LS Licitante</a>
+      <a href="ciclogov.html">CicloGov</a>
+      <a href="banco-de-precos.html">Banco de Preços</a>
+      <a href="licitacao-14133.html">CicloGov Documentos</a>
+      <a href="jurisbusca.html">JurisBusca</a>
+      <a href="demonstracoes.html">Demonstrações</a>
+      <a class="menu-cta" href="../index.html#contato">Falar conosco</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<section class="p-abertura noite">
+  <div class="int">
+    <p class="p-volta"><a href="../index.html#produtos">Todos os produtos</a></p>
+    <div class="p-grade">
+      <div>
+        <p class="p-publico">Para órgãos públicos que pagam fornecedores</p>
+        <h1 class="longo"><span class="linha">Ordem</span> <span class="linha">cronológica</span> <span class="linha">de pagamentos</span></h1>
+        <p class="lead">Fila de pagamentos do órgão público organizada por fonte de recurso e por categoria de contrato, com as exceções justificadas e a publicação mensal da ordem.</p>
+      </div>
+      <div class="gravura" aria-hidden="true" data-inicial="O">
+        <svg viewBox="0 0 560 420" focusable="false">
+          <use class="fundo" href="../assets/vm-gravuras.svg#ordem-fundo"/>
+          <use class="frente" href="../assets/vm-gravuras.svg#ordem-frente"/>
+        </svg>
+      </div>
+      <dl class="ficha">
+        <div><dt>Status</dt><dd><span class="selo selo-mapa">no mapa</span> Solução em desenho, ainda sem piloto</dd></div>
+        <div><dt>Para quem</dt><dd>Tesouraria, contabilidade, gestão de contratos e controle interno</dd></div>
+        <div><dt>Entrega</dt><dd>A fila por fonte e categoria e a lista mensal para publicação</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="q-cena" aria-labelledby="q-cena-t">
+  <div class="int">
+    <figure class="fila" id="fila" data-fase="4">
+      <div class="fila-topo"><h2 id="q-cena-t">A fila de uma semana de pagamentos</h2><span class="fila-aviso">ilustração, notas fictícias</span></div>
+      <svg class="fio" viewBox="0 0 1000 42" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <use href="#percurso"/>
+        <path id="percurso" pathLength="1" d="M0 34H252C362 34 303 8 424 8H642C750 8 707 34 801 34H1000"/>
+        <rect width="1000" height="42"/>
+      </svg>
+      <div class="trilhos">
+        <div class="trilho t1">
+          <p class="t-nome"><b>Recurso próprio</b> prestação de serviços</p>
+          <ol class="t-fila">
+            <li class="nt ced"><span class="nt-l">A</span></li>
+            <li class="nt ced"><span class="nt-l">B</span></li>
+            <li class="nt ced"><span class="nt-l">C</span></li>
+            <li class="nt fura"><span class="nt-l">D</span><span class="et et-nao">sem justificativa, fica na fila</span><span class="et et-sim">justificativa registrada</span></li>
+          </ol>
+        </div>
+        <div class="trilho t2">
+          <p class="t-nome"><b>Transferência</b> realização de obras</p>
+          <ol class="t-fila"><li class="nt"><span class="nt-l">E</span></li><li class="nt"><span class="nt-l">F</span></li><li class="nt"><span class="nt-l">G</span></li></ol>
+        </div>
+        <div class="trilho t3">
+          <p class="t-nome"><b>Convênio</b> fornecimento de bens</p>
+          <ol class="t-fila"><li class="nt"><span class="nt-l">H</span></li><li class="nt"><span class="nt-l">I</span></li></ol>
+        </div>
+      </div>
+      <div class="pub" role="group" aria-label="Publicação mensal (ilustração)">
+        <p class="pub-t">Publicação mensal (ilustração)</p>
+        <p class="pub-l"><b>Recurso próprio, prestação de serviços:</b> D, A, B, C</p>
+        <p class="pub-l"><b>Transferência, realização de obras:</b> E, F, G</p>
+        <p class="pub-l"><b>Convênio, fornecimento de bens:</b> H, I</p>
+        <p class="pub-l pub-j"><b>Alteração de ordem:</b> a nota D passou à frente com justificativa da autoridade competente, comunicada ao controle interno e ao tribunal de contas.</p>
+      </div>
+      <ol class="fases">
+        <li class="fs" data-f="1"><b>A fila.</b> Cada fonte de recurso tem o seu trilho, e cada trilho separa as categorias de contrato.</li>
+        <li class="fs" data-f="2"><b>A tentativa.</b> A nota D tenta passar à frente das outras e não passa: falta a justificativa.</li>
+        <li class="fs" data-f="3"><b>A exceção.</b> Com a justificativa registrada, a nota D passa, e a etiqueta fica colada a ela.</li>
+        <li class="fs" data-f="4"><b>A publicação.</b> A fila, com a ordem final e a justificativa, vira a lista do mês.</li>
+      </ol>
+      <figcaption class="fila-legenda">Role a página para ver a fila andar, a nota tentar furá-la e a lista virar publicação. Fontes, categorias e notas acima são inventadas para ilustrar.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="p-fatos">
+  <div class="int">
+    <dl class="estagio-lista">
+      <div><dt>A dor</dt><dd>
+        <p>A Lei 14.133/2021, no art. 141, caput, manda que, no dever de pagamento pela Administração, seja observada a ordem cronológica para cada fonte diferenciada de recursos, subdividida nas categorias fornecimento de bens, locações, prestação de serviços e realização de obras. Na prática, a ordem costuma viver em planilhas de cada setor, e quando um pagamento precisa mudar de lugar a justificativa fica em um ofício que ninguém liga à fila.</p>
+        <p>O art. 141, § 1º, admite a alteração da ordem apenas com prévia justificativa da autoridade competente e posterior comunicação ao controle interno e ao tribunal de contas, exclusivamente nas situações listadas na lei. E o § 3º determina que o órgão disponibilize mensalmente, em seção específica de acesso à informação no seu sítio, a ordem cronológica dos pagamentos e as justificativas de eventual alteração.</p>
+      </dd></div>
+      <div><dt>Como vai funcionar</dt><dd>
+        <p><b>1. Separar as filas.</b> O órgão informa suas fontes de recurso, e cada uma ganha uma fila dividida nas quatro categorias de contrato.</p>
+        <p><b>2. Entrar na fila.</b> Cada obrigação exigível entra na posição que a ordem cronológica indica, com a data que a fundamenta.</p>
+        <p><b>3. Justificar a exceção.</b> Se um pagamento precisa passar à frente, o sistema só aceita a mudança com a justificativa da autoridade competente anexada, e registra a comunicação ao controle interno e ao tribunal de contas.</p>
+        <p><b>4. Gerar a lista do mês.</b> A ordem dos pagamentos e as justificativas saem juntas, em formato pronto para a seção de acesso à informação do sítio do órgão.</p>
+      </dd></div>
+      <div><dt>O que o órgão recebe</dt><dd><p>Uma fila por fonte e categoria que mostra, a qualquer momento, o que vem antes de quê e por quê, e uma lista mensal montada a partir dela, sem recopiar dados. Serve ao tesoureiro que precisa decidir o próximo pagamento, ao controle interno que confere a ordem e a quem atende o fornecedor que pergunta onde está o seu.</p></dd></div>
+      <div><dt>Limites honestos</dt><dd><p>A solução está no mapa e ainda em desenho: não existe sistema no ar, cliente nem piloto. A fila organiza o que o órgão informa; quem enquadra uma exceção nas situações previstas em lei e assina a justificativa é a autoridade competente, e o texto gerado é minuta para conferência de quem assina. A fila e a lista desta página são uma ilustração com dados fictícios.</p></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="secao contato p-acesso" id="acesso">
+  <div class="int contato-caixa">
+    <h2>Contato</h2>
+    <p>Se o seu órgão quer ajudar a moldar esta solução, escreva dizendo quantas fontes de recurso controla e onde a ordem de pagamentos é registrada hoje: planilha, sistema contábil ou papel.</p>
+    <div class="p-acesso-links">
+      <a class="botao botao-claro" href="mailto:lslicitacoes22@gmail.com?subject=Ordem%20cronol%C3%B3gica%20de%20pagamentos">Escrever para lslicitacoes22@gmail.com</a>
+    </div>
+  </div>
+</section>
+
+<section class="p-outros">
+  <div class="int">
+    <p>Outros produtos da LS AGI Brasil</p>
+    <ul>
+        <li><a href="ciclogov.html">CicloGov</a></li>
+        <li><a href="ls-licitante.html">LS Licitante</a></li>
+        <li><a href="banco-de-precos.html">Banco de Preços</a></li>
+        <li><a href="../index.html#mapa">Mapa de soluções</a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="int rodape-linha">
+    <p><span class="marca marca-rodape">LS AGI <span>Brasil</span></span> Soluções para órgãos públicos e empresas.</p>
+    <p class="rodape-nota">Exemplos e painéis desta página usam dados fictícios. © LS AGI Brasil. Todos os direitos reservados. É proibido copiar textos, telas ou código sem autorização escrita.</p>
+  </div>
+</footer>
+</body>
+</html>

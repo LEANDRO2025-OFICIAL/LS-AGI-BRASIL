@@ -1,0 +1,9 @@
+/* A demanda atravessa as etapas, a fila se forma antes de uma delas e um segundo cenário a alivia. */
+.caixa { fill: var(--papel); stroke: var(--azul); stroke-width: 2; }
+.caixa.ok { stroke: var(--verde); }
+.demanda { fill: var(--azul); }
+.fila { fill: var(--ambar); }
+.alerta { fill: none; stroke: var(--ambar); stroke-width: 3; stroke-dasharray: 6 4; }
+.peq { font-size: 14px; }
+html.mov .vm-ativo .alerta { transition: stroke-dashoffset .9s ease; }
+html.mov .vm-ativo [data-etapa="2"] .alerta { stroke-dashoffset: 0; }

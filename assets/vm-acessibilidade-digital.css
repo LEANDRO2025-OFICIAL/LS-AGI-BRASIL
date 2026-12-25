@@ -1,0 +1,8 @@
+/* O foco salta de elemento em elemento até parar na imagem sem alternativa. */
+.janela { fill: var(--papel); stroke: var(--linha); stroke-width: 1.5; }
+.linha { fill: var(--fundo); stroke: var(--linha); }
+.alerta { fill: var(--ambar-suave); stroke: var(--ambar); stroke-dasharray: 5 3; }
+.foco { fill: none; stroke: var(--azul); stroke-width: 3; transform: translateY(128px); }
+.peq { font-size: 15px; }
+html.mov .vm-ativo :is([data-etapa="0"], [data-etapa="1"]) .foco { transform: none; }
+html.mov .vm-ativo [data-etapa="2"] .foco { transform: translateY(64px); }

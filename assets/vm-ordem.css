@@ -1,0 +1,63 @@
+.fila { --w: clamp(44px, 14vw, 62px); --g: 10px; --q-ok: var(--verde); --q-no: var(--glosa); --q-fio: var(--linha); }
+.trilho { max-width: none; display: block; margin: 0; padding: 12px 0 14px; border-top: 1px solid var(--linha); }
+.trilho:first-child { border-top: 0; padding-top: 0; }
+.t1 { padding-bottom: 80px; }
+.t-nome { font-size: 14.5px; color: var(--suave); margin-bottom: 10px; }
+.t-nome b { color: var(--tinta); font-weight: 600; }
+.t-fila { overflow: clip; list-style: none; margin: -14px 0 -70px; padding: 14px 0 70px; display: flex; gap: var(--g); position: relative; min-height: var(--w); }
+.t-fila::before { content: ""; position: absolute; left: 0; right: 0; top: calc(14px + var(--w) / 2); height: 3px; margin-top: -1px; background: var(--q-fio); border-radius: 2px; }
+.nt { position: relative; z-index: 1; width: var(--w); height: var(--w); flex: none; display: grid; place-items: center; background: var(--azul-suave); border: 2px solid var(--azul); border-radius: 2px; }
+.nt-l { font-family: var(--serifa); font-size: 30px; color: var(--azul); line-height: 1; }
+
+/* Etiquetas da nota que tenta furar a fila. */
+.et { position: absolute; top: calc(100% + 8px); font-size: 13px; line-height: 1.25; padding: 4px 8px; border-radius: 6px; white-space: nowrap; }
+.et-nao { left: 0; text-decoration: line-through; color: var(--q-no); border: 1px dashed var(--q-no); }
+.et-sim { top: calc(100% + 38px); left: 0; color: var(--q-ok); background: var(--verde-suave); border: 1px solid var(--q-ok); }
+
+/* Estado final (e padrão sem JS ou com movimento reduzido): D passou com justificativa, a lista saiu. */
+.fura { border-color: var(--q-ok); background: var(--verde-suave); transform: translateX(calc(-3 * (var(--w) + var(--g)))); }
+.fura .nt-l { color: var(--q-ok); }
+.ced { transform: translateX(calc(var(--w) + var(--g))); }
+.fila .et-sim { opacity: 1; }
+
+.pub { margin-top: 22px; border: 1px solid var(--linha); border-left: 4px solid var(--azul); border-radius: 2px; padding: 14px 16px; background: var(--fundo); }
+.pub-t { font-family: var(--serifa); font-size: 19px; margin-bottom: 8px; }
+.pub-l { font-size: 15px; color: var(--suave); line-height: 1.45; }
+.pub-l + .pub-l { margin-top: 6px; }
+.pub-l b { color: var(--tinta); font-weight: 600; }
+.pub-j { border-top: 1px solid var(--linha); padding-top: 8px; margin-top: 10px; }
+.pub-j b { color: var(--q-ok); }
+
+.fases { list-style: none; margin: 22px 0 0; padding: 0; display: grid; gap: 10px; }
+.fs { font-size: 15px; color: var(--suave); line-height: 1.45; padding-left: 12px; border-left: 3px solid var(--linha); }
+.fs b { color: var(--tinta); font-weight: 600; }
+
+@media (min-width: 760px) {
+  .fila { --w: 64px; --g: 14px;  }
+  .trilho { display: grid; grid-template-columns: 250px 1fr; gap: 0 20px; align-items: center; }
+  .t-nome { margin-bottom: 0; }
+  .fases { grid-template-columns: repeat(4, 1fr); gap: 18px; }
+}
+@media (min-width: 1024px) {
+  .fila { display: grid; grid-template-columns: 1.3fr 1fr; column-gap: 5%; }
+  .fila > :not(.trilhos,.pub) { grid-column: 1/-1; }
+  .trilho { grid-template-columns: minmax(132px,1fr) 302px; }
+  .pub { margin: 0; padding: 26px; align-self: center; }
+  .pub-t { font-size: 26px; }
+}
+.trilho:is(:hover,:focus-visible) .t-fila::before { background: var(--azul); }
+html.mov [data-cena] .nt { transition: transform .55s var(--curva); }
+html.mov [data-cena] .fila:is([data-fase="0"],[data-fase="1"],[data-fase="2"]) :is(.ced,.fura) { transform: none; border-color: var(--azul); background: var(--azul-suave); }
+html.mov [data-cena] .fila:is([data-fase="0"],[data-fase="1"],[data-fase="2"]) .fura .nt-l { color: var(--azul); }
+html.mov [data-cena] .fila[data-fase="2"] .nt.fura { transform: translateY(-12px); border-color: var(--glosa); border-style: dashed; background: var(--papel); }
+html.mov [data-cena] .fila[data-fase="2"] .nt.fura .nt-l { color: var(--glosa); }
+html.mov [data-cena] .fila .et { transition: opacity .22s; left: 0; top: calc(100% + 8px); }
+html.mov [data-cena] .fila:not([data-fase="2"]) .et-nao,
+html.mov [data-cena] .fila:is([data-fase="0"],[data-fase="1"],[data-fase="2"]) .et-sim { opacity: 0; }
+html.mov [data-cena] .fila .et-nao { left: auto; right: 0; top: calc(100% + 20px); text-decoration: none; }
+html.mov [data-cena] .fila:not([data-fase="4"]) .pub:not(:focus-within) { opacity: 0; transform: translateY(16px); }
+html.mov [data-cena] .pub { transition: transform .5s var(--curva), opacity .4s; }
+html.mov [data-cena] .fila[data-fase="1"] .fs[data-f="1"],
+html.mov [data-cena] .fila[data-fase="2"] .fs[data-f="2"],
+html.mov [data-cena] .fila[data-fase="3"] .fs[data-f="3"],
+html.mov [data-cena] .fila[data-fase="4"] .fs[data-f="4"] { color: var(--tinta); border-color: var(--azul); }

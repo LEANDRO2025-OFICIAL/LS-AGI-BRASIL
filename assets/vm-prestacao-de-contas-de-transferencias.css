@@ -1,0 +1,8 @@
+/* Os documentos descem para as vagas do pacote e uma vaga fica aberta. */
+.caixa { fill: var(--azul-suave); stroke: var(--azul); stroke-width: 1.5; }
+.vaga { fill: var(--papel); stroke: var(--linha); stroke-dasharray: 4 3; }
+.pend { fill: var(--ambar-suave); stroke: var(--ambar); }
+.doc rect { fill: var(--papel); stroke: var(--azul); stroke-width: 1.5; }
+.peq { font-size: 15px; }
+html.mov .vm-ativo [data-etapa="0"] .d1,
+html.mov .vm-ativo :is([data-etapa="0"], [data-etapa="1"]) :is(.d2, .d3) { transform: translateY(-34px); }
