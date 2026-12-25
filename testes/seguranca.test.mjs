@@ -19,7 +19,7 @@ const folhas = arquivos.filter((f) => f.endsWith('.css'));
 
 const CSP = "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'; upgrade-insecure-requests";
 const DESTINOS = new Set(['leandro2025-oficial.github.io', 'lsagi.com.br', 'orgaos.lsagi.com.br', 'empresas.lsagi.com.br', 'portal.tcu.gov.br', 'www.serasaexperian.com.br']);
-const EMAIL = 'lslicitacoes22@gmail.com';
+const EMAIL = 'contato@lsagi.com.br';
 // Iguais aos arquivos do pacote gsap@3.15.1 no npm.
 const BIBLIOTECAS = {
   'assets/vendor/gsap.min.js': '3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b',
