@@ -9,7 +9,15 @@
 .palco3d-fixo:has(> .palco3d-tela[hidden])::before { content: ""; position: absolute; right: max(-6vw, -90px); top: 50%; width: min(58vw, 860px); aspect-ratio: 1; translate: 0 -50%; background: url("abertura-parada.svg") center / contain no-repeat; opacity: .85; }
 .cena-pronta .palco3d-tela { opacity: 1; }
 /* Véu só onde o texto fica */
-.palco3d-fixo::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, var(--cena-fundo) 24%, color-mix(in srgb, var(--cena-fundo) 78%, transparent) 42%, transparent 60%), linear-gradient(0deg, var(--cena-fundo), transparent 26%); }
+.palco3d-fixo::after { --folga: max(0px, 50vw - 760px); content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, var(--cena-fundo) calc(24% + var(--folga)), color-mix(in srgb, var(--cena-fundo) 82%, transparent) calc(45% + var(--folga)), transparent calc(63% + var(--folga))), linear-gradient(0deg, var(--cena-fundo), transparent 26%); }
+/* Véu que acompanha os textos de largura inteira: nenhuma folha clara passa atrás deles sem escurecer.
+   --t0 e --t1 são o topo do primeiro e do segundo texto; --v0 e --v1, a presença de cada um (abertura.js). */
+.palco3d-fixo { overflow: clip; }
+.veu, .veu::before, .veu::after { position: absolute; inset: 0 0 auto; height: 100vh; height: 100lvh; pointer-events: none; }
+.veu::before, .veu::after { --forte: color-mix(in srgb, var(--cena-fundo) 88%, transparent); content: ""; background: linear-gradient(transparent calc(var(--t) - 130px), var(--forte) calc(var(--t) - 14px), var(--forte)); }
+.veu::before { --t: var(--t0, 50vh); opacity: var(--v0, 1); }
+/* No segundo texto as folhas já chegam apagadas pela metade */
+.veu::after { --forte: color-mix(in srgb, var(--cena-fundo) 66%, transparent); --t: var(--t1, 20vh); opacity: var(--v1, 0); }
 .fala { position: relative; z-index: 1; width: min(100% - 2 * clamp(20px, 5vw, 80px), 1360px); margin-inline: auto; padding-block: 48px; }
 .fala-abre { min-height: calc(100vh - 80px); display: flex; flex-direction: column; justify-content: center; }
 .palco3d .fala :is(h1, h2) { margin: 0; color: #fff; font-family: var(--serifa); font-weight: 600; text-wrap: balance; }
@@ -57,3 +65,4 @@ html.cena-mov .assenta { transform: perspective(1500px) rotateX(calc((1 - var(--
   .cena-acoes a { min-height: 46px; padding: 8px 18px; font-size: 15px; }
 }
 @media (prefers-reduced-motion: reduce) { .palco3d-tela { transition: none; } .cena-acoes a { transition: none; } }
+@media (max-width: 759px) { html.cena-mov .palco3d { height: 330vh; } }

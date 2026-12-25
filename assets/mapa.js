@@ -230,6 +230,10 @@
         aplicar();
       });
     });
+    // As frentes da abertura levam ao mapa com o público já escolhido.
+    Array.prototype.forEach.call(d.querySelectorAll('a[data-frente]'), function (a) {
+      a.addEventListener('click', function () { d.querySelector('.filtro[data-filtro="' + a.getAttribute('data-frente') + '"]').click(); });
+    });
     busca.addEventListener('input', aplicar);
     mais.addEventListener('click', function () { aberta = !aberta; aplicar(); });
     revelar = function () { aberta = true; aplicar(); };

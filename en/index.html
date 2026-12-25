@@ -28,9 +28,11 @@
 <script src="../assets/mapa.js" defer></script>
 <link rel="stylesheet" href="../assets/abertura.css">
 <link rel="stylesheet" href="../assets/inicio.css">
+<link rel="stylesheet" href="../assets/lados.css">
 <script src="../assets/cena3d.js" defer></script>
 <script src="../assets/cena-tema.js" defer></script>
 <script src="../assets/abertura.js" defer></script>
+<script src="../assets/lados.js" defer></script>
 </head>
 <body class="inicio">
 <a class="pular" href="#conteudo">Skip to content</a>
@@ -58,14 +60,21 @@
 <section class="palco3d noite">
   <div class="palco3d-fixo">
     <canvas class="palco3d-tela" aria-hidden="true"></canvas>
+    <div class="veu" aria-hidden="true"></div>
     <div class="fala fala-abre">
       <p class="sobretitulo">Brazilian software startup for government and companies</p>
-      <h1>Obligations become routine. <br>Routine leaves proof.</h1>
+      <h1>78 solutions for government and companies. <br>One common base.</h1>
+      <ul class="frentes" role="list">
+        <li><a href="#mapa" data-frente="orgao"><strong>30</strong> for public bodies</a></li>
+        <li><a href="#mapa" data-frente="licitante"><strong>16</strong> for those who sell to government</a></li>
+        <li><a href="#mapa" data-frente="juridico"><strong>3</strong> for legal teams</a></li>
+        <li><a href="#mapa" data-frente="empresa"><strong>29</strong> for private companies</a></li>
+      </ul>
       <div class="abre-pe">
-        <p class="lead">LS AGI Brasil builds an ecosystem of solutions for public bodies, companies that bid on public tenders and private companies: purchasing and contracts, public accounts, legal, finance and engineering. We start with public procurement, with <strong class="nome-licitante">LS Licitante</strong> live and <strong class="nome-orgao">CicloGov</strong> ready for a pilot.</p>
+        <p class="lead">Public purchasing, accounts, legal, finance and engineering. 21 already have code and 57 are on the roadmap. We start with public tenders: <strong class="nome-licitante">LS Licitante</strong> live by invitation and <strong class="nome-orgao">CicloGov</strong> ready for a pilot.</p>
         <div class="acoes">
           <a class="botao botao-cheio" href="#contato">Request a demonstration</a>
-          <a class="botao botao-linha" href="#mapa">Explore the 78 solutions</a>
+          <a class="botao botao-linha" href="#mapa">Explore the solutions</a>
         </div>
       </div>
     </div>
@@ -73,7 +82,7 @@
       <h2>Many obligations, few tools.</h2>
       <p>The same pain shows up in the public body that buys, in the company that sells and in the private company: complex rules, scattered data and little proof of what was done.</p>
       <ul class="dores" role="list">
-          <li><strong>11,469</strong><span>federally funded public works stalled, out of 22,621 mapped</span><a href="https://portal.tcu.gov.br/imprensa/noticias/metade-das-obras-financiadas-com-recursos-federais-estao-paradas" rel="noopener">TCU, Federal Court of Accounts, July 2025</a></li>
+          <li><strong>11,469</strong><span>federally funded public works stalled, out of 22,621 mapped</span><a href="https://portal.tcu.gov.br/imprensa/noticias/metade-das-obras-financiadas-com-recursos-federais-estao-paradas" rel="noopener">TCU, Federal Court of Accounts, April 2025 data</a></li>
           <li><strong>86.4%</strong><span>of the PNCP procurement records examined had inconsistencies or errors</span><a href="https://portal.tcu.gov.br/imprensa/noticias/aplicacao-da-nova-lei-de-licitacoes-pela-administracao-publica-apresenta-falhas" rel="noopener">TCU, Ruling 53/2025, Plenary</a></li>
           <li><strong>9.4 mi</strong><span>companies in default, with R$ 247.8 billion in registered debt</span><a href="https://www.serasaexperian.com.br/sala-de-imprensa/indicadores/novo-recorde-inadimplencia-das-empresas-chegou-a-94-milhoes-em-setembro-revela-serasa-experian/" rel="noopener">Serasa Experian, September 2026</a></li>
           <li><strong>47%</strong><span>of 511 small and mid-sized companies blame poor financial management for company closures</span><a href="https://www.serasaexperian.com.br/sala-de-imprensa/pmes/47-das-pmes-acreditam-que-ma-gestao-financeira-e-o-principal-motivo-para-fechamento-de-empresas-percentual-superior-ao-da-falta-de-credito-e-carga-tributaria-aponta-pesquisa-da-serasa-experian/" rel="noopener">Serasa Experian, 2026</a></li>
@@ -81,13 +90,61 @@
     </div>
     <div class="fala">
       <h2>One procedure. One common base.</h2>
-      <p>Since Law 14.133/2021, the federal government, the states and Brazil's 5,570 municipalities follow the same procedure: plan, research prices, run the tender, oversee the contract and record everything in the National Public Procurement Portal. What lives today in loose spreadsheets and physical folders falls into order.</p>
+      <p>Since Law 14.133/2021, the federal government, the states and Brazil's 5,569 municipalities follow the same procedure: plan, research prices, run the tender, oversee the contract and record everything in the National Public Procurement Portal. What lives today in loose spreadsheets and physical folders falls into order.</p>
     </div>
     <div class="fala">
       <h2>Every act is tied to the one before.</h2>
       <p>Each relevant action is recorded with author, date and a code that chains the record to the previous one. If anyone alters the history, the chain exposes it.</p>
       <a class="botao botao-cheio" href="#prova">Try to tamper with a record</a>
     </div>
+  </div>
+</section>
+
+<section class="lados noite" id="como-funciona" aria-labelledby="lados-titulo">
+  <div class="lados-fixo">
+    <div class="lados-cor" aria-hidden="true"></div>
+    <div class="int">
+      <div class="lados-topo"><h2 id="lados-titulo">Where we start: the public tender, seen from both sides</h2></div>
+      <ol class="passos-lados" role="list">
+        <li data-p="0" data-lado="orgao"><p class="lado-mesa">On the public body's desk, with CicloGov</p><h3>A request becomes a procedure.</h3><p>The department says what it needs. Technical study, price research and terms of reference follow in sequence, as drafts for the team to review.</p></li>
+        <li data-p="1" data-lado="orgao"><p class="lado-mesa">On the public body's desk, with CicloGov</p><h3>The tender notice goes out and changes desks.</h3><p>The document the public body publishes is the same one the company has to understand. Nobody along the way translates one to the other.</p></li>
+        <li data-p="2" data-lado="empresa"><p class="lado-mesa">On the company's desk, with LS Licitante</p><h3>The platform reads the notice.</h3><p>Deadlines, certificates that expire before the session and requirements to check stand out on the page. The company knows early whether it is worth bidding.</p></li>
+        <li data-p="3" data-lado="empresa"><p class="lado-mesa">On the company's desk, with LS Licitante</p><h3>The price gets checked.</h3><p>Price per item, cost sheet and an alert when the amount is too low. The bid comes out in Word, for the person who signs to review.</p></li>
+        <li data-p="4" data-lado="orgao"><p class="lado-mesa">Back at the public body, with CicloGov</p><h3>Obligations become routine. Routine leaves proof.</h3><p>Delivery, incident and payment are recorded and tied to each other, ready for oversight bodies to check.</p></li>
+      </ol>
+      <div class="lados-palco" aria-hidden="true">
+        <div class="folha3d">
+          <div class="face">
+            <div class="quadro" data-p="0"><b>Purchase request</b><small>Education Department, Sample Municipality</small><hr><p>Cleaning supplies for 12 schools</p><div class="linhas"><i></i><i></i><i></i></div><hr><ul role="list"><li class="visto-item">Technical study</li><li class="visto-item">Price research</li><li class="visto-item">Terms of reference</li></ul></div>
+            <div class="quadro" data-p="1"><b>Tender notice</b><small>Electronic auction, Sample Municipality</small><hr><p>Cleaning supplies for 12 schools</p><div class="linhas"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="carimbo-pub">Published</span></div>
+            <div class="quadro" data-p="4"><b>Contract</b><small>Contract trail, fictitious example</small><hr><ul class="elos-mini" role="list"><li>Delivery received<code>7c1e 90ab</code></li><li>3 damaged boxes<code>e24f 7c1e</code></li><li>Payment authorized<code>51d8 e24f</code></li></ul></div>
+          </div>
+          <div class="face face-verso">
+            <div class="quadro" data-p="2"><b>Tender notice</b><small>Electronic auction, Sample Municipality</small><hr><p>Cleaning supplies for 12 schools</p><div class="linhas"><i></i><i class="marca-texto tom-a"></i><i></i><i></i><i class="marca-texto tom-b"></i><i></i><i></i><i></i><i class="marca-texto tom-c"></i><i></i><i></i><i></i></div></div>
+            <div class="quadro" data-p="3"><b>Bid</b><small>Price per item, fictitious example</small><hr><p>Lot 1, for 12 schools</p><div class="linhas"><i></i><i></i></div><ul role="list"><li>Detergent 5 L<span>R$ 18.40</span></li><li>Paper towels<span>R$ 12.90</span></li><li class="baixo">Gloves, pair<span>R$ 3.10</span></li><li>Bags 100 L<span>R$ 21.75</span></li></ul></div>
+          </div>
+        </div>
+        <span class="ficha ficha-1 tom-a" data-p="2">Session in 11 business days<small>deadline on the calendar</small></span>
+        <span class="ficha ficha-2 tom-b" data-p="2">Certificate expires first<small>renew by Jan 14</small></span>
+        <span class="ficha ficha-3 tom-c" data-p="2">Requirement to check<small>under Law 14.133</small></span>
+        <span class="ficha ficha-1 tom-b" data-p="3">Gloves: price too low<small>check whether you can deliver</small></span>
+        <span class="ficha ficha-3 tom-c" data-p="4">Trail intact<small>all 3 records match</small></span>
+      </div>
+      <div class="lados-fases" aria-hidden="true"><span data-p="0">Plan</span><span data-p="1">Publish</span><span data-p="2">Read</span><span data-p="3">Bid</span><span data-p="4">Prove</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="minuto" id="em-um-minuto">
+  <div class="int">
+    <h2 class="surge">The startup in one minute</h2>
+    <dl>
+      <div class="surge"><dt>The problem</dt><dd>TCU, Brazil's Federal Court of Accounts, found inconsistencies or errors in 86.4% of the procurement records it examined in the national portal. <a href="https://portal.tcu.gov.br/imprensa/noticias/aplicacao-da-nova-lei-de-licitacoes-pela-administracao-publica-apresenta-falhas" rel="noopener">See at TCU</a></dd></div>
+      <div class="surge"><dt>What we do</dt><dd>A set of solutions for public bodies, companies that sell to government, legal teams and private companies, on the same base. We start with public tenders, with CicloGov for the public body and LS Licitante for the company.</dd></div>
+      <div class="surge"><dt>Where we are</dt><dd>LS Licitante is live, with access by invitation. CicloGov is ready for a pilot. Of the 78 solutions on the map, 21 already have code.</dd></div>
+      <div class="surge"><dt>Who builds it</dt><dd>Leandro Santos, with nine years in public procurement, in the public body that buys and alongside the company that sells.</dd></div>
+      <div class="surge"><dt>What we are looking for</dt><dd>Public bodies and companies for the pilots, and investors. <a href="#contato">Contact us</a></dd></div>
+    </dl>
   </div>
 </section>
 
