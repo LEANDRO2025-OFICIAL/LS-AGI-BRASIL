@@ -28,9 +28,11 @@
 <script src="assets/mapa.js" defer></script>
 <link rel="stylesheet" href="assets/abertura.css">
 <link rel="stylesheet" href="assets/inicio.css">
+<link rel="stylesheet" href="assets/lados.css">
 <script src="assets/cena3d.js" defer></script>
 <script src="assets/cena-tema.js" defer></script>
 <script src="assets/abertura.js" defer></script>
+<script src="assets/lados.js" defer></script>
 </head>
 <body class="inicio">
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -58,14 +60,21 @@
 <section class="palco3d noite">
   <div class="palco3d-fixo">
     <canvas class="palco3d-tela" aria-hidden="true"></canvas>
+    <div class="veu" aria-hidden="true"></div>
     <div class="fala fala-abre">
       <p class="sobretitulo">Startup brasileira de software para governo e empresas</p>
-      <h1>Obrigação vira rotina. <br>Rotina deixa prova.</h1>
+      <h1>78 soluções para governo e empresas. <br>Uma só base.</h1>
+      <ul class="frentes" role="list">
+        <li><a href="#mapa" data-frente="orgao"><strong>30</strong> para órgãos públicos</a></li>
+        <li><a href="#mapa" data-frente="licitante"><strong>16</strong> para quem vende ao governo</a></li>
+        <li><a href="#mapa" data-frente="juridico"><strong>3</strong> para o jurídico</a></li>
+        <li><a href="#mapa" data-frente="empresa"><strong>29</strong> para empresas privadas</a></li>
+      </ul>
       <div class="abre-pe">
-        <p class="lead">A LS AGI Brasil constrói um ecossistema de soluções para órgãos públicos, empresas que disputam licitações e empresas privadas: compras e contratos, contas públicas, jurídico, finanças e engenharia. Começamos pela contratação pública, com o <strong class="nome-licitante">LS Licitante</strong> no ar e o <strong class="nome-orgao">CicloGov</strong> pronto para piloto.</p>
+        <p class="lead">Compras públicas, contas, jurídico, finanças e engenharia. 21 já têm código e 57 estão no mapa. Começamos pela licitação: <strong class="nome-licitante">LS Licitante</strong> no ar por convite e <strong class="nome-orgao">CicloGov</strong> pronto para piloto.</p>
         <div class="acoes">
           <a class="botao botao-cheio" href="#contato">Pedir uma demonstração</a>
-          <a class="botao botao-linha" href="#mapa">Explorar as 78 soluções</a>
+          <a class="botao botao-linha" href="#mapa">Explorar as soluções</a>
         </div>
       </div>
     </div>
@@ -73,7 +82,7 @@
       <h2>Muita obrigação, pouca ferramenta.</h2>
       <p>A mesma dor aparece no órgão que compra, na empresa que vende e na empresa privada: regra complexa, dado espalhado e pouca prova do que foi feito.</p>
       <ul class="dores" role="list">
-          <li><strong>11.469</strong><span>obras com recursos federais paralisadas, de 22.621 mapeadas</span><a href="https://portal.tcu.gov.br/imprensa/noticias/metade-das-obras-financiadas-com-recursos-federais-estao-paradas" rel="noopener">TCU, julho de 2025</a></li>
+          <li><strong>11.469</strong><span>obras com recursos federais paralisadas, de 22.621 mapeadas</span><a href="https://portal.tcu.gov.br/imprensa/noticias/metade-das-obras-financiadas-com-recursos-federais-estao-paradas" rel="noopener">TCU, dados de abril de 2025</a></li>
           <li><strong>86,4%</strong><span>dos registros de contratações do PNCP examinados tinham inconsistência ou falha</span><a href="https://portal.tcu.gov.br/imprensa/noticias/aplicacao-da-nova-lei-de-licitacoes-pela-administracao-publica-apresenta-falhas" rel="noopener">TCU, Acórdão 53/2025, Plenário</a></li>
           <li><strong>9,4 mi</strong><span>de CNPJs inadimplentes, com R$ 247,8 bilhões em dívidas negativadas</span><a href="https://www.serasaexperian.com.br/sala-de-imprensa/indicadores/novo-recorde-inadimplencia-das-empresas-chegou-a-94-milhoes-em-setembro-revela-serasa-experian/" rel="noopener">Serasa Experian, setembro de 2026</a></li>
           <li><strong>47%</strong><span>de 511 pequenas e médias empresas culpam a má gestão financeira pelo fechamento de empresas</span><a href="https://www.serasaexperian.com.br/sala-de-imprensa/pmes/47-das-pmes-acreditam-que-ma-gestao-financeira-e-o-principal-motivo-para-fechamento-de-empresas-percentual-superior-ao-da-falta-de-credito-e-carga-tributaria-aponta-pesquisa-da-serasa-experian/" rel="noopener">Serasa Experian, 2026</a></li>
@@ -81,13 +90,61 @@
     </div>
     <div class="fala">
       <h2>O rito é um só. A base também.</h2>
-      <p>Desde a Lei 14.133/2021, União, estados e os 5.570 municípios seguem o mesmo rito: planejar, pesquisar preços, licitar, fiscalizar e registrar tudo no Portal Nacional de Contratações Públicas. O que hoje vive em planilhas soltas e pastas físicas entra em ordem.</p>
+      <p>Desde a Lei 14.133/2021, União, estados e os 5.569 municípios seguem o mesmo rito: planejar, pesquisar preços, licitar, fiscalizar e registrar tudo no Portal Nacional de Contratações Públicas. O que hoje vive em planilhas soltas e pastas físicas entra em ordem.</p>
     </div>
     <div class="fala">
       <h2>Cada ato fica preso ao anterior.</h2>
       <p>Cada ação relevante fica registrada com autor, data e um código que encadeia o registro ao anterior. Se alguém alterar o histórico, a cadeia denuncia.</p>
       <a class="botao botao-cheio" href="#prova">Tentar adulterar um registro</a>
     </div>
+  </div>
+</section>
+
+<section class="lados noite" id="como-funciona" aria-labelledby="lados-titulo">
+  <div class="lados-fixo">
+    <div class="lados-cor" aria-hidden="true"></div>
+    <div class="int">
+      <div class="lados-topo"><h2 id="lados-titulo">Por onde começamos: a licitação, vista dos dois lados</h2></div>
+      <ol class="passos-lados" role="list">
+        <li data-p="0" data-lado="orgao"><p class="lado-mesa">Na mesa do órgão, com o CicloGov</p><h3>O pedido vira processo.</h3><p>A secretaria diz o que precisa. Estudo técnico, pesquisa de preços e termo de referência saem em sequência, como minuta para a equipe revisar.</p></li>
+        <li data-p="1" data-lado="orgao"><p class="lado-mesa">Na mesa do órgão, com o CicloGov</p><h3>O edital sai e muda de mesa.</h3><p>O documento que o órgão publica é o mesmo que a empresa precisa entender. Ninguém no meio do caminho traduz um para o outro.</p></li>
+        <li data-p="2" data-lado="empresa"><p class="lado-mesa">Na mesa da empresa, com o LS Licitante</p><h3>A plataforma lê o edital.</h3><p>Prazo, certidão que vence antes da sessão e exigência para conferir saltam da página. A empresa sabe cedo se vale a pena disputar.</p></li>
+        <li data-p="3" data-lado="empresa"><p class="lado-mesa">Na mesa da empresa, com o LS Licitante</p><h3>O preço ganha conferência.</h3><p>Preço por item, planilha de custos e alerta quando o valor fica baixo demais. A proposta sai em Word, para revisão de quem assina.</p></li>
+        <li data-p="4" data-lado="orgao"><p class="lado-mesa">De volta ao órgão, com o CicloGov</p><h3>Obrigação vira rotina. Rotina deixa prova.</h3><p>Entrega, ocorrência e pagamento ficam registrados e presos um ao outro, prontos para o controle conferir.</p></li>
+      </ol>
+      <div class="lados-palco" aria-hidden="true">
+        <div class="folha3d">
+          <div class="face">
+            <div class="quadro" data-p="0"><b>Pedido de compra</b><small>Secretaria de Educação, Município Exemplo</small><hr><p>Material de limpeza para 12 escolas</p><div class="linhas"><i></i><i></i><i></i></div><hr><ul role="list"><li class="visto-item">Estudo técnico</li><li class="visto-item">Pesquisa de preços</li><li class="visto-item">Termo de referência</li></ul></div>
+            <div class="quadro" data-p="1"><b>Edital</b><small>Pregão eletrônico, Município Exemplo</small><hr><p>Material de limpeza para 12 escolas</p><div class="linhas"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="carimbo-pub">Publicado</span></div>
+            <div class="quadro" data-p="4"><b>Contrato</b><small>Trilha do contrato, exemplo fictício</small><hr><ul class="elos-mini" role="list"><li>Entrega recebida<code>7c1e 90ab</code></li><li>3 caixas avariadas<code>e24f 7c1e</code></li><li>Pagamento autorizado<code>51d8 e24f</code></li></ul></div>
+          </div>
+          <div class="face face-verso">
+            <div class="quadro" data-p="2"><b>Edital</b><small>Pregão eletrônico, Município Exemplo</small><hr><p>Material de limpeza para 12 escolas</p><div class="linhas"><i></i><i class="marca-texto tom-a"></i><i></i><i></i><i class="marca-texto tom-b"></i><i></i><i></i><i></i><i class="marca-texto tom-c"></i><i></i><i></i><i></i></div></div>
+            <div class="quadro" data-p="3"><b>Proposta</b><small>Preço por item, exemplo fictício</small><hr><p>Lote 1, para 12 escolas</p><div class="linhas"><i></i><i></i></div><ul role="list"><li>Detergente 5 L<span>R$ 18,40</span></li><li>Papel toalha<span>R$ 12,90</span></li><li class="baixo">Luva, par<span>R$ 3,10</span></li><li>Saco 100 L<span>R$ 21,75</span></li></ul></div>
+          </div>
+        </div>
+        <span class="ficha ficha-1 tom-a" data-p="2">Sessão em 11 dias úteis<small>prazo no calendário</small></span>
+        <span class="ficha ficha-2 tom-b" data-p="2">Certidão vence antes<small>renovar até 14/01</small></span>
+        <span class="ficha ficha-3 tom-c" data-p="2">Exigência para conferir<small>pela Lei 14.133</small></span>
+        <span class="ficha ficha-1 tom-b" data-p="3">Luva: preço baixo demais<small>confira se dá para entregar</small></span>
+        <span class="ficha ficha-3 tom-c" data-p="4">Trilha íntegra<small>os 3 registros conferem</small></span>
+      </div>
+      <div class="lados-fases" aria-hidden="true"><span data-p="0">Planejar</span><span data-p="1">Publicar</span><span data-p="2">Ler</span><span data-p="3">Propor</span><span data-p="4">Provar</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="minuto" id="em-um-minuto">
+  <div class="int">
+    <h2 class="surge">A startup em um minuto</h2>
+    <dl>
+      <div class="surge"><dt>O problema</dt><dd>O TCU encontrou inconsistência ou falha em 86,4% dos registros de contratação que examinou no portal nacional. <a href="https://portal.tcu.gov.br/imprensa/noticias/aplicacao-da-nova-lei-de-licitacoes-pela-administracao-publica-apresenta-falhas" rel="noopener">Ver no TCU</a></dd></div>
+      <div class="surge"><dt>O que fazemos</dt><dd>Um conjunto de soluções para órgãos públicos, empresas que vendem ao governo, jurídico e empresas privadas, sobre a mesma base. Começamos pela licitação, com o CicloGov para o órgão e o LS Licitante para a empresa.</dd></div>
+      <div class="surge"><dt>Em que ponto estamos</dt><dd>LS Licitante no ar, com acesso por convite. CicloGov pronto para piloto. Das 78 soluções do mapa, 21 já têm código.</dd></div>
+      <div class="surge"><dt>Quem faz</dt><dd>Leandro Santos, com nove anos em contratação pública, no órgão que compra e ao lado da empresa que vende.</dd></div>
+      <div class="surge"><dt>O que buscamos</dt><dd>Órgãos e empresas para os pilotos, e investidores. <a href="#contato">Falar conosco</a></dd></div>
+    </dl>
   </div>
 </section>
 

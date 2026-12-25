@@ -14,7 +14,7 @@
 
 .inicio .menu { gap: clamp(14px, 1.6vw, 28px); }
 .inicio .topo.noite-atras { background: var(--fundo); border-color: transparent; backdrop-filter: none; }
-html.sobre-cena .inicio .topo.noite-atras { background: linear-gradient(var(--fundo), transparent); }
+html.sobre-cena .inicio .topo.noite-atras { background: linear-gradient(color-mix(in srgb, var(--fundo) 94%, transparent) 50%, color-mix(in srgb, var(--fundo) 78%, transparent) 78%, transparent); }
 
 /* Abertura: a cena vem de abertura.css; aqui só o que é desta página */
 .palco3d h1 { font-size: clamp(38px, 5vw, 84px) !important; max-width: none !important; }
@@ -28,6 +28,12 @@ html.sobre-cena .inicio .topo.noite-atras { background: linear-gradient(var(--fu
 .fala .botao { margin-top: 30px; } .abre-pe .botao { margin-top: 0; }
 @media (min-width: 1100px) { .abre-pe { grid-template-columns: 1fr auto; } }
 @media (max-width: 759px) { .abre-pe .acoes { flex-wrap: wrap; } .abre-pe .botao { padding: 9px 18px; font-size: 15px; } .fala .abre-pe .lead { font-size: 15px; } .fala-dor h2 { font-size: 32px !important; } }
+/* As quatro frentes, com a conta de soluções de cada uma; o toque abre o mapa já filtrado */
+.frentes { display: flex; flex-wrap: wrap; gap: 10px clamp(20px, 2.6vw, 44px); margin-top: clamp(18px, 3vh, 32px); }
+.frentes a { display: flex; align-items: baseline; gap: 9px; min-height: 44px; color: var(--cena-texto); font-size: 16px; text-decoration: none; border-bottom: 1px solid #ffffff40; padding-bottom: 6px; transition: color .2s, border-color .2s; }
+.frentes strong { font: 600 clamp(28px, 2.5vw, 40px)/1 var(--serifa); color: #fff; letter-spacing: -.03em; }
+.frentes a:hover { color: #fff; border-color: var(--cena-acento); }
+@media (max-width: 759px) { .frentes { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 18px; } .frentes a { font-size: 14px; line-height: 1.2; align-items: center; } .frentes strong { font-size: 27px; } }
 .dores { display: grid; gap: 28px clamp(20px, 3vw, 48px); margin-top: clamp(28px, 5vh, 60px); }
 .dores li { display: flex; flex-direction: column; gap: 8px; border-top: 1px solid var(--fraco); padding-top: 14px; font-size: 16px; line-height: 1.45; }
 .dores strong { font: 600 clamp(40px, 5vw, 84px)/1 var(--serifa); letter-spacing: -.045em; }

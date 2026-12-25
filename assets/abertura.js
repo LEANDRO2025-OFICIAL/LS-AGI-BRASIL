@@ -9,7 +9,7 @@
   function $$(s, c) { return Array.prototype.slice.call((c || d).querySelectorAll(s)); }
   function faixa(v, a, b) { return Math.max(0, Math.min(1, (v - a) / (b - a))); }
 
-  var secao = d.querySelector('.palco3d'), tela = d.querySelector('.palco3d-tela'), passos = $$('.fala', secao), N = passos.length;
+  var secao = d.querySelector('.palco3d'), tela = d.querySelector('.palco3d-tela'), veu = d.querySelector('.veu'), passos = $$('.fala', secao), N = passos.length;
   var cena = null, topoCena = 0, curso = 1, alt = 1, alvo = 0, pos = 0, velho = 0, laco = 0, visivel = true, pintou = false, sujo = true, andava = false, noTopo = null;
   // Parada a página, o movimento desacelera e para antes de 5 s (WCAG 2.2.2); rolar ou mover o mouse retoma.
   var relogio = 8, mexeu = 0;
@@ -24,6 +24,7 @@
     alt = window.innerHeight;
     topoCena = secao.getBoundingClientRect().top + window.scrollY; curso = Math.max(1, secao.offsetHeight - alt);
     rolam.forEach(function (r) { var y = 0, e = r.el; while (e) { y += e.offsetTop; e = e.offsetParent; } r.y = y; r.h = r.el.offsetHeight; });
+    passos.slice(0, 2).forEach(function (el, i) { veu.style.setProperty('--t' + i, el.offsetTop + el.firstElementChild.offsetTop + 'px'); });
     sujo = true; acordar();
   }
 
@@ -34,6 +35,8 @@
       if (i === N - 1 && f >= 0) v = saida;
       if (el._v === v && (v === 0 || v === 1)) return;
       el._v = v;
+      // O véu entra antes e sai depois do texto, para a leitura valer também no meio da troca.
+      if (i < 2) veu.style.setProperty('--v' + i, faixa(v, 0, .3).toFixed(3));
       el.style.opacity = v.toFixed(3);
       el.style.transform = 'translate3d(0,' + (-f * 90 * (1 - v)).toFixed(1) + 'px,0)';
       el.style.pointerEvents = v > .5 ? '' : 'none';
@@ -73,7 +76,7 @@
     h.classList.toggle('cena-mov', !parado.matches);
     if (parado.matches) {
       h.classList.remove('sobre-cena'); noTopo = null;
-      passos.forEach(function (el) { el.removeAttribute('style'); el._v = null; });
+      veu.removeAttribute('style'); passos.forEach(function (el) { el.removeAttribute('style'); el._v = null; });
       rolam.forEach(function (r) { r.el.style.removeProperty('--p'); r.v = -1; });
       (function parada() { if (parado.matches && cena) { if (cena.quadro(0, 8, 0)) h.classList.add('cena-pronta'); else requestAnimationFrame(parada); } })();
     }
