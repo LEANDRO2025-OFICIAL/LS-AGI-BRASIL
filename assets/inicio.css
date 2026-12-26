@@ -215,7 +215,7 @@ html.cena-mov .pilha i { --s: var(--p, 0); }
 .filtro:hover { border-color: var(--tinta); }
 .filtro[aria-pressed="true"] { background: var(--tinta); color: var(--fundo); border-color: var(--tinta); }
 .mapa-contagem { margin: 18px 0; color: var(--suave); min-height: 1.6em; }
-html:not(.js) :is(.mapa-controles, .atlas, .corrente-pe, .elo-hash, .medidor) { display: none; }
+html:not(.js) :is(.mapa-controles, .atlas, .corrente-pe, .elo-hash) { display: none; }
 .sols { display: grid; }
 .sol { display: grid; gap: 4px 20px; grid-template-columns: 1fr auto; padding: 17px 0; border-top: 1px solid var(--linha); scroll-margin: 120px; }
 .sol[hidden] { display: none; }
@@ -228,21 +228,20 @@ html:not(.js) :is(.mapa-controles, .atlas, .corrente-pe, .elo-hash, .medidor) { 
 .mapa-mais[hidden] { display: none; }
 @media (max-width: 480px) { .sol { grid-template-columns: 1fr; } .sol .selo { grid-area: auto; justify-self: start; } }
 
-/* Como trabalhamos e medidor do próprio site */
+/* Como trabalhamos e segurança */
 .metodo { padding: var(--respiro) 0; }
 .principios { display: grid; margin-top: clamp(36px, 5vw, 80px); }
 .principios > div { border-top: 1px solid var(--linha); padding: 26px 0 40px; display: grid; gap: 10px 32px; }
 .principios h3 { font-size: clamp(27px, 2.9vw, 46px); letter-spacing: -.04em; line-height: 1.05; }
 .principios p { color: var(--suave); max-width: 58ch; }
 @media (min-width: 900px) { .principios > div { grid-template-columns: 1fr 1.3fr; } }
-.medidor { color-scheme: light dark; background: var(--papel); border: 1px solid var(--linha); border-radius: 26px; padding: clamp(24px, 4vw, 64px); display: grid; gap: 30px 60px; margin-top: 30px; }
-.medidor h3 { font-size: clamp(28px, 3.2vw, 50px); letter-spacing: -.04em; line-height: 1.04; margin-bottom: 14px; }
-.medidor p { color: var(--suave); max-width: 52ch; }
-.medidor dl { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
-.medidor dl div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 8px; }
-.medidor dd { font: 600 clamp(56px, 6vw, 100px)/.9 var(--serifa); letter-spacing: -.05em; color: var(--verde); }
-.medidor dt { font-size: 15px; line-height: 1.4; color: var(--suave); }
-@media (min-width: 900px) { .medidor > div:first-child { grid-area: 1 / 1; } .medidor { grid-template-columns: 1fr 1.1fr; } .medidor dl { grid-area: 1 / 2 / 3; } .medidor .nota { align-self: end; } }
+.protecao { color-scheme: light dark; background: var(--papel); border: 1px solid var(--linha); border-radius: 26px; padding: clamp(24px, 4vw, 64px); display: grid; gap: 30px 60px; margin-top: 30px; }
+.protecao h3 { font-size: clamp(28px, 3.2vw, 50px); letter-spacing: -.04em; line-height: 1.04; margin-bottom: 14px; }
+.protecao p { color: var(--suave); max-width: 52ch; }
+.protecao dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: 26px; }
+.protecao dt { font: 600 clamp(20px, 1.7vw, 25px)/1.15 var(--serifa); letter-spacing: -.02em; color: var(--verde); }
+.protecao dd { margin: 8px 0 0; font-size: 15.5px; line-height: 1.45; color: var(--suave); }
+@media (min-width: 900px) { .protecao > div:first-child { grid-area: 1 / 1; } .protecao { grid-template-columns: 1fr 1.1fr; } .protecao dl { grid-area: 1 / 2 / 3; } .protecao .nota { align-self: end; } }
 
 /* Estágio */
 .estagio { background: var(--papel); padding: var(--respiro) 0; }

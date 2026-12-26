@@ -29,22 +29,4 @@
   window.addEventListener('resize', medir);
   new ResizeObserver(medir).observe(d.body);
 
-  /* O site mede a si mesmo no navegador de quem visita. */
-  var painel = d.querySelector('.medidor');
-  function medirSite() {
-    var fora = 0, dentro = 0;
-    performance.getEntriesByType('resource').forEach(function (r) {
-      if (!/^https?:/.test(r.name)) return;
-      if (new URL(r.name).origin === location.origin) dentro++; else fora++;
-    });
-    var valores = {
-      cookies: d.cookie ? d.cookie.split(';').length : 0,
-      terceiros: fora,
-      formularios: d.forms.length,
-      arquivos: dentro
-    };
-    $$('[data-mede]', painel).forEach(function (el) { el.textContent = valores[el.dataset.mede]; });
-  }
-  new IntersectionObserver(function (es) { if (es[es.length - 1].isIntersecting) medirSite(); }).observe(painel);
-
 })();
