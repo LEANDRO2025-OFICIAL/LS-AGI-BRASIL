@@ -279,3 +279,7 @@ h2:has(+ .lead + .autor-bio) { margin-bottom: 20px !important; }
 .inicio .rodape { border: 0; }
 
 @media (prefers-reduced-motion: reduce) { .inicio *, .inicio *::before, .inicio *::after { transition: none !important; animation: none !important; } }
+
+.acessos { padding: clamp(70px, 9vw, 140px) 0; }
+.prod-acesso { display: flex; flex-wrap: wrap; gap: 10px; }
+@media (min-width: 900px) { .acessos .prod { grid-template-columns: 1fr 1.1fr 330px; } .acessos .prod-acesso { justify-content: flex-end; } }
