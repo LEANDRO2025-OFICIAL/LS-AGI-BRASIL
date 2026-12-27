@@ -159,3 +159,5 @@
 
 /* Sobre o trecho claro do degradê, o tom fraco ficava em 3:1. */
 .p-abertura.noite { --fraco: var(--tinta); }
+
+.p-entrar { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
