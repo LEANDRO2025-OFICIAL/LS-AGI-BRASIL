@@ -203,11 +203,19 @@
     var mais = d.querySelector('.mapa-mais');
     var publico = 'todos', aberta = false;
 
-    function plano(t) { return t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
+    // Sem acento nem pontuação: "14.133/21" e "14133" acham o mesmo texto.
+    function plano(t) { return t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9\s]+/g, ''); }
+    // Singular e plural pelo começo da palavra; o ano da lei e as palavras de ligação não contam.
+    function termosDe(q) {
+      return plano(q.replace(/(\d\.\d{3}|\d{5})\/\d{2,4}(?!\d)/g, '$1').replace(/\bn[º°.o]+\s*(?=\d)/gi, '').replace(/[-\/]/g, function (s, i, tudo) { return /\d/.test(tudo.charAt(i + 1)) ? s : ' '; }))
+        .split(/\s+/)
+        .filter(function (p) { return p && !/^([aeo]s?|d[aeo]s?|n[ao]s?|em|para|com|por)$/.test(p); })
+        .map(function (p) { return p.length > 4 ? p.replace(/(oes|ao|is|l|ns|m|es|s)$/, '') : p; });
+    }
     itens.forEach(function (s) { s.texto = plano(s.li.textContent); });
 
     function aplicar() {
-      var termos = plano(busca.value).split(/\s+/).filter(Boolean);
+      var termos = termosDe(busca.value);
       var solto = publico === 'todos' && !termos.length;
       var total = 0, codigo = 0;
       itens.forEach(function (s) {
