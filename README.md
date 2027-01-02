@@ -12,7 +12,7 @@ Este repositório contém só o site. O código dos produtos é privado.
 | CicloGov | Órgãos públicos | Pronto para piloto | [página](https://lsagi.com.br/produtos/ciclogov.html), [site](https://leandro2025-oficial.github.io/fiscalize/) | Privado. Apresentação: [fiscalize](https://leandro2025-oficial.github.io/fiscalize/) |
 | Banco de Preços LS e Cesta Pública | Setor de compras do órgão | Funciona em ambiente privado, demonstração por convite | [página](https://lsagi.com.br/produtos/banco-de-precos.html) | Privado |
 | licitacao-14133 | Quem redige os documentos do processo | Demonstração por convite, linha de comando | [página](https://lsagi.com.br/produtos/licitacao-14133.html), [site](https://leandro2025-oficial.github.io/licitacao-14133/) | Privado |
-| JurisBusca | Advocacia e procuradorias | Em desenvolvimento, base de demonstração com 24 acórdãos fictícios | [página](https://lsagi.com.br/produtos/jurisbusca.html), [site](https://leandro2025-oficial.github.io/jurisbusca/) | Privado |
+| JurisBusca | Advocacia e procuradorias | Em desenvolvimento, com demonstração sobre 72.671 itens de fontes públicas | [página](https://lsagi.com.br/produtos/jurisbusca.html), [site](https://leandro2025-oficial.github.io/jurisbusca/) | Privado |
 
 Cada página de produto diz para quem é, o que faz hoje, o que ainda não faz, o estágio e como ter acesso. O mapa completo de soluções, com o que está no ar, em construção e apenas desenhado, fica na [página inicial](https://lsagi.com.br/#mapa).
 
